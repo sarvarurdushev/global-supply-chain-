@@ -1,0 +1,29 @@
+{
+ "author": "Shakhriyor",
+ "shakemap": {
+  "event_id": "20150425061125",
+  "version": "5",
+  "processed": "2017-03-21T20:20:02Z",
+  "nlon": 301,
+  "nlat": 265
+ },
+ "gridPoints": 79765,
+ "originalSites": 4583,
+ "excludedPossible": 95,
+ "cleanSites": 4488,
+ "byClass": {
+  "Destroyed": 2084,
+  "Severe Damage": 1347,
+  "Moderate Damage": 1057
+ },
+ "cells": 71,
+ "matchDistanceKm": {
+  "min": 0.027,
+  "mean": 1.167,
+  "max": 2.437
+ },
+ "sitesPerCell": {
+  "median": 18.0,
+  "max": 452
+ }
+}

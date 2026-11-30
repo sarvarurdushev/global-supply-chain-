@@ -1,0 +1,239 @@
+{
+ "author": "Madaminov Sardorbek",
+ "checks": 36,
+ "pass": 28,
+ "info": 8,
+ "fail": 0,
+ "verdict": "PASS",
+ "sitesByDistrict": {
+  "Gorkha": 1798,
+  "Dhading": 926,
+  "Bhaktapur": 458,
+  "Kavrepalanchok": 420,
+  "Lamjung": 420,
+  "Kathmandu": 300,
+  "Tanahu": 93,
+  "Lalitpur": 73
+ },
+ "districtsCovered": 8,
+ "maxPossibleMatchKm": 2.47,
+ "uncertainSites": 96,
+ "checkList": [
+  {
+   "check_id": 1,
+   "part": "A. damage",
+   "check": "rows traced to UNOSAT_Damage_Sites.shp (same coordinates and same label)",
+   "status": "PASS"
+  },
+  {
+   "check_id": 2,
+   "part": "A. damage",
+   "check": "original count: Destroyed",
+   "status": "PASS"
+  },
+  {
+   "check_id": 3,
+   "part": "A. damage",
+   "check": "original count: Severe Damage",
+   "status": "PASS"
+  },
+  {
+   "check_id": 4,
+   "part": "A. damage",
+   "check": "original count: Moderate Damage",
+   "status": "PASS"
+  },
+  {
+   "check_id": 5,
+   "part": "A. damage",
+   "check": "original count: Possible Damage",
+   "status": "PASS"
+  },
+  {
+   "check_id": 6,
+   "part": "A. damage",
+   "check": "original total",
+   "status": "PASS"
+  },
+  {
+   "check_id": 7,
+   "part": "A. damage",
+   "check": "Possible Damage excluded from the primary dataset",
+   "status": "PASS"
+  },
+  {
+   "check_id": 8,
+   "part": "A. damage",
+   "check": "retained observations",
+   "status": "PASS"
+  },
+  {
+   "check_id": 9,
+   "part": "A. damage",
+   "check": "retained count equals original: Destroyed",
+   "status": "PASS"
+  },
+  {
+   "check_id": 10,
+   "part": "A. damage",
+   "check": "retained count equals original: Severe Damage",
+   "status": "PASS"
+  },
+  {
+   "check_id": 11,
+   "part": "A. damage",
+   "check": "retained count equals original: Moderate Damage",
+   "status": "PASS"
+  },
+  {
+   "check_id": 12,
+   "part": "A. damage",
+   "check": "missing values (all columns)",
+   "status": "PASS"
+  },
+  {
+   "check_id": 13,
+   "part": "A. damage",
+   "check": "unexpected damage labels",
+   "status": "PASS"
+  },
+  {
+   "check_id": 14,
+   "part": "A. damage",
+   "check": "duplicate site_id values",
+   "status": "PASS"
+  },
+  {
+   "check_id": 15,
+   "part": "A. damage",
+   "check": "duplicate coordinates",
+   "status": "PASS"
+  },
+  {
+   "check_id": 16,
+   "part": "A. damage",
+   "check": "original SiteID field usable as an identifier?",
+   "status": "INFO"
+  },
+  {
+   "check_id": 17,
+   "part": "A. damage",
+   "check": "coordinates inside the original UNOSAT extent",
+   "status": "PASS"
+  },
+  {
+   "check_id": 18,
+   "part": "A. damage",
+   "check": "sites inside Nepal's district polygons",
+   "status": "PASS"
+  },
+  {
+   "check_id": 19,
+   "part": "A. damage",
+   "check": "districts covered by the damage sites",
+   "status": "INFO"
+  },
+  {
+   "check_id": 20,
+   "part": "A. damage",
+   "check": "field validation status (original file)",
+   "status": "INFO"
+  },
+  {
+   "check_id": 21,
+   "part": "A. damage",
+   "check": "analyst confidence (original file)",
+   "status": "INFO"
+  },
+  {
+   "check_id": 22,
+   "part": "A. damage",
+   "check": "satellite image dates (original file)",
+   "status": "INFO"
+  },
+  {
+   "check_id": 23,
+   "part": "B. shaking",
+   "check": "grid.xml is the USGS ShakeMap for event 20150425061125",
+   "status": "PASS"
+  },
+  {
+   "check_id": 24,
+   "part": "B. shaking",
+   "check": "shaking_cell_id equals my independent nearest grid point",
+   "status": "PASS"
+  },
+  {
+   "check_id": 25,
+   "part": "B. shaking",
+   "check": "MMI equals the USGS value at the nearest grid point",
+   "status": "PASS"
+  },
+  {
+   "check_id": 26,
+   "part": "B. shaking",
+   "check": "PGA equals the USGS value at the nearest grid point",
+   "status": "PASS"
+  },
+  {
+   "check_id": 27,
+   "part": "B. shaking",
+   "check": "PGV equals the USGS value at the nearest grid point",
+   "status": "PASS"
+  },
+  {
+   "check_id": 28,
+   "part": "B. shaking",
+   "check": "PGA / PGV units",
+   "status": "PASS"
+  },
+  {
+   "check_id": 29,
+   "part": "B. shaking",
+   "check": "missing shaking values",
+   "status": "PASS"
+  },
+  {
+   "check_id": 30,
+   "part": "B. shaking",
+   "check": "match distance min / mean / max (km)",
+   "status": "INFO"
+  },
+  {
+   "check_id": 31,
+   "part": "B. shaking",
+   "check": "his distances equal my recomputed distances",
+   "status": "PASS"
+  },
+  {
+   "check_id": 32,
+   "part": "B. shaking",
+   "check": "unusually distant matches (> half cell diagonal)",
+   "status": "PASS"
+  },
+  {
+   "check_id": 33,
+   "part": "B. shaking",
+   "check": "sites outside the ShakeMap coverage",
+   "status": "PASS"
+  },
+  {
+   "check_id": 34,
+   "part": "B. shaking",
+   "check": "unique shaking_cell_id values",
+   "status": "INFO"
+  },
+  {
+   "check_id": 35,
+   "part": "B. shaking",
+   "check": "MMI range at damage sites",
+   "status": "INFO"
+  },
+  {
+   "check_id": 36,
+   "part": "B. shaking",
+   "check": "visual inspection of a random sample of 40 matches",
+   "status": "PASS"
+  }
+ ]
+}

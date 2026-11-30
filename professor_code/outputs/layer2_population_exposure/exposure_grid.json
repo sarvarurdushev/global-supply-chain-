@@ -1,0 +1,274 @@
+{
+ "author": "Madaminov Sardorbek",
+ "grid2017": {
+  "shakemap": {
+   "event_id": "20150425061125",
+   "version": "5",
+   "processed": "2017-03-21T20:20:02Z"
+  },
+  "byBand": {
+   "below6": 14254967,
+   "6_7": 6755392,
+   "7_8": 5399990,
+   "8plus": 438932,
+   "no_shaking_data": 115955
+  },
+  "mmi6plus": 12594314,
+  "mmi7plus": 5838922,
+  "mmi8plus": 438932,
+  "peopleInDistricts": 26965236,
+  "noShakingData": {
+   "people": 115955,
+   "districts": [
+    "Dadeldhura",
+    "Kanchanpur"
+   ]
+  },
+  "sensitivity": [
+   {
+    "band": "below6",
+    "nearest": 14254967,
+    "bilinear": 14277685,
+    "differencePct": 0.2
+   },
+   {
+    "band": "6_7",
+    "nearest": 6755392,
+    "bilinear": 6790661,
+    "differencePct": 0.5
+   },
+   {
+    "band": "7_8",
+    "nearest": 5399990,
+    "bilinear": 5352744,
+    "differencePct": -0.9
+   },
+   {
+    "band": "8plus",
+    "nearest": 438932,
+    "bilinear": 413970,
+    "differencePct": -5.7
+   }
+  ],
+  "topDistricts": [
+   {
+    "district": "Kathmandu",
+    "total_population": 2789410,
+    "pop_mmi7plus": 2745916,
+    "pct_mmi7plus": 98.4,
+    "pop_mmi_8plus": 1158,
+    "max_mmi_in_district": 8.16
+   },
+   {
+    "district": "Lalitpur",
+    "total_population": 482486,
+    "pop_mmi7plus": 444814,
+    "pct_mmi7plus": 92.2,
+    "pop_mmi_8plus": 0,
+    "max_mmi_in_district": 7.83
+   },
+   {
+    "district": "Chitawan",
+    "total_population": 553228,
+    "pop_mmi7plus": 375552,
+    "pct_mmi7plus": 67.9,
+    "pop_mmi_8plus": 0,
+    "max_mmi_in_district": 7.86
+   },
+   {
+    "district": "Dhading",
+    "total_population": 294832,
+    "pop_mmi7plus": 294832,
+    "pct_mmi7plus": 100.0,
+    "pop_mmi_8plus": 76871,
+    "max_mmi_in_district": 8.58
+   },
+   {
+    "district": "Bhaktapur",
+    "total_population": 318197,
+    "pop_mmi7plus": 290764,
+    "pct_mmi7plus": 91.4,
+    "pop_mmi_8plus": 0,
+    "max_mmi_in_district": 7.68
+   },
+   {
+    "district": "Sindhupalchok",
+    "total_population": 256026,
+    "pop_mmi7plus": 255414,
+    "pct_mmi7plus": 99.8,
+    "pop_mmi_8plus": 112659,
+    "max_mmi_in_district": 8.68
+   },
+   {
+    "district": "Nuwakot",
+    "total_population": 240067,
+    "pop_mmi7plus": 239958,
+    "pct_mmi7plus": 100.0,
+    "pop_mmi_8plus": 156668,
+    "max_mmi_in_district": 8.55
+   },
+   {
+    "district": "Makwanpur",
+    "total_population": 378395,
+    "pop_mmi7plus": 232445,
+    "pct_mmi7plus": 61.4,
+    "pop_mmi_8plus": 0,
+    "max_mmi_in_district": 7.95
+   },
+   {
+    "district": "Gorkha",
+    "total_population": 233399,
+    "pop_mmi7plus": 223425,
+    "pct_mmi7plus": 95.7,
+    "pop_mmi_8plus": 67182,
+    "max_mmi_in_district": 8.59
+   },
+   {
+    "district": "Kavrepalanchok",
+    "total_population": 221957,
+    "pop_mmi7plus": 217734,
+    "pct_mmi7plus": 98.1,
+    "pop_mmi_8plus": 13204,
+    "max_mmi_in_district": 8.41
+   }
+  ]
+ },
+ "grid2020": {
+  "shakemap": {
+   "event_id": "us20002926",
+   "version": "1",
+   "processed": "2020-06-03T05:37:03"
+  },
+  "byBand": {
+   "below6": 11357525,
+   "6_7": 6427191,
+   "7_8": 7257683,
+   "8plus": 400295,
+   "no_shaking_data": 1522543
+  },
+  "mmi6plus": 14085169,
+  "mmi7plus": 7657978,
+  "mmi8plus": 400295,
+  "peopleInDistricts": 26965236,
+  "noShakingData": {
+   "people": 1522543,
+   "districts": [
+    "Baitadi",
+    "Bajhang",
+    "Dadeldhura",
+    "Darchula",
+    "Doti",
+    "Kailali",
+    "Kanchanpur"
+   ]
+  },
+  "sensitivity": [
+   {
+    "band": "below6",
+    "nearest": 11357525,
+    "bilinear": 11426411,
+    "differencePct": 0.6
+   },
+   {
+    "band": "6_7",
+    "nearest": 6427191,
+    "bilinear": 6668882,
+    "differencePct": 3.8
+   },
+   {
+    "band": "7_8",
+    "nearest": 7257683,
+    "bilinear": 7016127,
+    "differencePct": -3.3
+   },
+   {
+    "band": "8plus",
+    "nearest": 400295,
+    "bilinear": 317191,
+    "differencePct": -20.8
+   }
+  ],
+  "topDistricts": [
+   {
+    "district": "Kathmandu",
+    "total_population": 2789410,
+    "pop_mmi7plus": 2609153,
+    "pct_mmi7plus": 93.5,
+    "pop_mmi_8plus": 333,
+    "max_mmi_in_district": 8.1
+   },
+   {
+    "district": "Chitawan",
+    "total_population": 553228,
+    "pop_mmi7plus": 533553,
+    "pct_mmi7plus": 96.4,
+    "pop_mmi_8plus": 0,
+    "max_mmi_in_district": 7.7
+   },
+   {
+    "district": "Lalitpur",
+    "total_population": 482486,
+    "pop_mmi7plus": 475677,
+    "pct_mmi7plus": 98.6,
+    "pop_mmi_8plus": 0,
+    "max_mmi_in_district": 7.6
+   },
+   {
+    "district": "Makwanpur",
+    "total_population": 378395,
+    "pop_mmi7plus": 377549,
+    "pct_mmi7plus": 99.8,
+    "pop_mmi_8plus": 0,
+    "max_mmi_in_district": 7.7
+   },
+   {
+    "district": "Dhading",
+    "total_population": 294832,
+    "pop_mmi7plus": 294548,
+    "pct_mmi7plus": 99.9,
+    "pop_mmi_8plus": 58616,
+    "max_mmi_in_district": 8.5
+   },
+   {
+    "district": "Sarlahi",
+    "total_population": 726059,
+    "pop_mmi7plus": 285609,
+    "pct_mmi7plus": 39.3,
+    "pop_mmi_8plus": 0,
+    "max_mmi_in_district": 7.8
+   },
+   {
+    "district": "Sindhupalchok",
+    "total_population": 256026,
+    "pop_mmi7plus": 256026,
+    "pct_mmi7plus": 100.0,
+    "pop_mmi_8plus": 139837,
+    "max_mmi_in_district": 8.7
+   },
+   {
+    "district": "Bhaktapur",
+    "total_population": 318197,
+    "pop_mmi7plus": 244640,
+    "pct_mmi7plus": 76.9,
+    "pop_mmi_8plus": 0,
+    "max_mmi_in_district": 7.6
+   },
+   {
+    "district": "Tanahu",
+    "total_population": 286391,
+    "pop_mmi7plus": 244528,
+    "pct_mmi7plus": 85.4,
+    "pop_mmi_8plus": 0,
+    "max_mmi_in_district": 7.8
+   },
+   {
+    "district": "Nuwakot",
+    "total_population": 240067,
+    "pop_mmi7plus": 240067,
+    "pct_mmi7plus": 100.0,
+    "pop_mmi_8plus": 40807,
+    "max_mmi_in_district": 8.7
+   }
+  ]
+ }
+}

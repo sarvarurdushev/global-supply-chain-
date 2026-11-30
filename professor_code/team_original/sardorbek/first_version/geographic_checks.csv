@@ -1,0 +1,10 @@
+check,result,expected / note
+districts: number of rows,75,expected 75
+districts: duplicate names,0,0 is good
+districts: missing names,0,0 is good
+population: total people (valid cells),27015033,close to 27 million
+population: no-data cells (excluded),28542878,outside Nepal
+population: negative cells,0,0 is good
+shaking: grid rows,79765,nlon x nlat
+shaking: missing values,0,0 is good
+shaking: ShakeMap version,5,5

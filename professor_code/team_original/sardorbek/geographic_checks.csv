@@ -1,0 +1,38 @@
+section,item,result,status,evidence_or_note
+sources,"WorldPop 2015 population (publisher, version, date)",WorldPop / Univ. of Southampton; Global 2000-2020 UN-adjusted; produced 2020-02-11,documented,data_sources.csv
+sources,"USGS ShakeMap (publisher, version, date)",USGS; event 20150425061125; version 5; processed 2017-03-21T20:20:02Z,documented,grid.xml header
+sources,"District boundaries (publisher, version, date)",UC Berkeley MVZ (GADM 2.8) via Stanford; published 2015-11-01,documented,purl.stanford.edu/xf104pk7913
+sources,"UNOSAT damage sites (publisher, version, date)",UNITAR-UNOSAT via HDX; EQ20150425NPL_shp.zip modified 2015-08-10,documented,HDX dataset page
+sources,Licenses,WorldPop CC BY 4.0; USGS public domain; GADM and UNOSAT: do not redistribute raw files,documented,GADM metadata says CC BY 3.0 but GADM site says no redistribution: stricter rule followed
+crs,District boundaries CRS,EPSG:4326,completed check,Part 2
+crs,WorldPop CRS / resolution,EPSG:4326 / 0.000833 deg (~100 m),completed check,Part 3
+crs,USGS grid CRS / resolution,WGS84 lon/lat / 0.03333 x 0.03337 deg,completed check,same system as districts and WorldPop
+crs,UNOSAT sites CRS,EPSG:4326,completed check,Part 5
+boundaries,Number of districts,75,completed check,expected 75
+boundaries,Missing / duplicate names,0 / 0,completed check,0 / 0 is good
+boundaries,Invalid polygons,0,completed check,0 is good
+boundaries,"Older structure (Rukum, Nawalparasi unsplit)",True,completed check,split in 2017
+boundaries,Exact 25 April 2015 boundary coordinates,not independently authenticated,not verified,file is consistent with the pre-2017 structure only
+worldpop,Estimated total population (valid cells),"27,015,033",completed check,about 27 million expected
+worldpop,No-data cells excluded (not treated as zero),"28,542,878",completed check,value -99999.0
+worldpop,Negative / NaN cells,0 / 0,completed check,0 / 0 is good
+worldpop,Adjustment,UN-adjusted (file 'UNadj'),documented,team brief said 'unadjusted'; the file is UN-adjusted
+worldpop,Population raster never resized or interpolated,yes,completed check,each pixel keeps its own count
+usgs,Grid rows / missing values,79765 / 0,completed check,"nlon x nlat = 79,765"
+usgs,grid.xml equals USGS raster mi.fit,largest difference 0.000000,completed check,Part 4
+usgs,Points inside Nepal's rectangle (old method),"29,520",completed check,included India and China
+usgs,Points inside Nepal's border (corrected),"12,165",completed check,used for nepal_shaking_map.png
+usgs,Points removed by the correction,"17,355",completed check,"full 79,765-point grid kept for exposure"
+unosat,Independent QA of UNOSAT_damage_shaking_clean.csv,"PASS (36 checks, 0 failed)",completed check,UNOSAT_independent_QA.csv
+unosat,Retained observations,"4,488 (95 Possible Damage excluded from 4,583)",completed check,counts match the original exactly
+unosat,Distinct shaking cells for the sites,71,limitation,sites in one cell share shaking values (not independent)
+unosat,Field validation,all sites 'Not yet field validated',limitation,satellite interpretation only
+exposure,MMI bands,"<6 | 6-7 | 7-8 | >=8 (lower edge included, upper excluded)",assumption,to be confirmed by the team
+exposure,Shaking assigned to pixels,shaking cell containing the pixel centre (= nearest grid point),assumption,bilinear check changes band totals only slightly (Part 6e)
+exposure,Pixels on district borders,assigned to the district containing the pixel centre,assumption,no pixel counted twice
+exposure,Population preserved,"27,014,715 of 27,015,033",completed check,318 people in pixels with centre outside all districts
+exposure,Missing shaking coverage,"116,084 people (Kanchanpur, Dadeldhura)",limitation,west of the USGS grid; edge MMI about 4.2
+exposure,People at MMI >= 7,"5,840,293 (21.6% of Nepal)",completed check,nepal_district_population_exposure.csv
+exposure,People at MMI >= 6,"12,614,302 (46.7% of Nepal)",completed check,same file
+exposure,Meaning of exposure,lived where the shaking occurred,limitation,"not injured, displaced or killed"
+exposure,Population year vs event,WorldPop 2015 estimate (mid-year modelled),limitation,not a census count on 25 April 2015

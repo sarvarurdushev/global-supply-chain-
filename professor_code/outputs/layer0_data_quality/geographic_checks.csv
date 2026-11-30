@@ -1,0 +1,25 @@
+section,item,result,status,evidence_or_note
+boundaries,Number of districts,75,completed check,expected 75
+boundaries,Missing / duplicate names,0 / 0,completed check,0 / 0 is good
+boundaries,Invalid polygons,2,completed check,0 is good
+boundaries,"Older structure (Rukum, Nawalparasi unsplit)",True,completed check,split in 2017
+boundaries,Source,"OCHA COD-AB, current divisions merged back to the 75 of 2015, simplified to 100 m",documented,GADM 2.8 (the team's file) may not be redistributed
+worldpop,CRS / cell size,EPSG:4326 / 0.000833 deg (~100 m),completed check,
+worldpop,Valid / no-data cells,"19,525,590 / 28,542,878",completed check,no-data value -99999.0
+worldpop,Negative / NaN cells,0 / 0,completed check,0 / 0 is good
+worldpop,Estimated total population (valid cells),"27,015,033",completed check,about 27 million expected
+worldpop,Largest single cell,603.7 people,completed check,plausible for a dense city block
+worldpop,Raster covers every district,True,completed check,
+worldpop,Adjustment,UN-adjusted (file 'UNadj'),documented,
+usgs,2017 grid (team): event / version / processed,20150425061125 / v5 / 2017-03-21T20:20:02Z,documented,grid.xml header
+usgs,2017 grid (team): rows = nlon x nlat,"79,765 = 301 x 265",completed check,
+usgs,2017 grid (team): missing values,0,completed check,0 is good
+usgs,2017 grid (team): MMI between 1 and 10 everywhere,True,completed check,
+usgs,2017 grid (team): points inside Nepal's rectangle (old method),"29,520",completed check,also covers India and China
+usgs,2017 grid (team): points inside Nepal's border,"12,165",completed check,MMI inside Nepal 3.42 to 8.68
+usgs,2020 grid (app): event / version / processed,us20002926 / v1 / 2020-06-03T05:37:03,documented,grid.xml header
+usgs,2020 grid (app): rows = nlon x nlat,"267,282 = 558 x 479",completed check,
+usgs,2020 grid (app): missing values,0,completed check,0 is good
+usgs,2020 grid (app): MMI between 1 and 10 everywhere,True,completed check,
+usgs,2020 grid (app): points inside Nepal's rectangle (old method),"108,732",completed check,also covers India and China
+usgs,2020 grid (app): points inside Nepal's border,"46,156",completed check,MMI inside Nepal 3.40 to 8.70

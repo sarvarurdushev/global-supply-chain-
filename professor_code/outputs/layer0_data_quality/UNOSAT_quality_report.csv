@@ -1,0 +1,14 @@
+metric,value
+Original UNOSAT Observations,4583.0
+Excluded (Possible Damage),95.0
+Additional Removals (Missing/Invalid),0.0
+Final Clean Observation Count,4488.0
+Destroyed Count,2084.0
+Severe Damage Count,1347.0
+Moderate Damage Count,1057.0
+Missing Values in Required Columns,0.0
+Duplicate Coordinates,0.0
+Unique Matched Shaking Cells,71.0
+Min Matching Distance (km),0.0268
+Mean Matching Distance (km),1.1673
+Max Matching Distance (km),2.4365

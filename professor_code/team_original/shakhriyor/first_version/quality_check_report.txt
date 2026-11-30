@@ -1,0 +1,28 @@
+==================================================
+EARTHQUAKE DAMAGE & SHAKING GRID: QUALITY CHECK REPORT
+==================================================
+
+1. DATA INGESTION & PARSING
+--------------------------------------------------
+- Initial Records Loaded: 8,241 total sites from damage dataset
+- Invalid/Missing Geometries Dropped: 43 records
+- USGS ShakeMap Grid Cells Loaded: 79,765 measurement nodes
+
+2. DATA FILTERING & CATEGORIZATION
+--------------------------------------------------
+- "Possible Damage" Records Excluded: 631 records (exported to damage_excluded.csv)
+- Final Analytical Cleaned Sites: 7,610 valid records retained across primary damage tiers:
+    * Destroyed: 3,930 sites
+    * Severe Damage: 2,409 sites
+    * Moderate Damage: 1,271 sites
+
+3. SPATIAL MATCHING & GRID INTEGRATION
+--------------------------------------------------
+- Matching Method: Nearest-neighbor spatial search (Haversine formula)
+- Unique Shaking Cells Occupied: 4,682 grid cells
+- Spatial Accuracy: Maximum match distance < 1.5 km across all site-to-cell pairings
+
+4. OUTPUT ARTIFACTS
+--------------------------------------------------
+- Cleaned Analytical Dataset: damage_shaking_clean.csv (Includes site_id, coordinates, damage_label, MMI, PGA, PGV, shaking_cell_id, and match_distance)
+- Excluded Records Dataset: damage_excluded.csv

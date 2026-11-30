@@ -1,0 +1,58 @@
+{
+ "rows": [
+  {
+   "row": "A",
+   "shakemap": "2017 grid",
+   "population": "100 m",
+   "lookup": "nearest grid point",
+   "mmi6plus": 12594314,
+   "mmi7plus": 5838922,
+   "mmi8plus": 438932
+  },
+  {
+   "row": "B",
+   "shakemap": "2017 grid",
+   "population": "1 km",
+   "lookup": "nearest grid point",
+   "mmi6plus": 12621249,
+   "mmi7plus": 5836504,
+   "mmi8plus": 441345
+  },
+  {
+   "row": "C",
+   "shakemap": "2020 grid",
+   "population": "100 m",
+   "lookup": "nearest grid point",
+   "mmi6plus": 14085169,
+   "mmi7plus": 7657978,
+   "mmi8plus": 400295
+  },
+  {
+   "row": "D",
+   "shakemap": "2020 grid",
+   "population": "1 km",
+   "lookup": "nearest grid point",
+   "mmi6plus": 14104705,
+   "mmi7plus": 7691984,
+   "mmi8plus": 402585
+  },
+  {
+   "row": "E",
+   "shakemap": "2020 contours",
+   "population": "1 km",
+   "lookup": "inside the contour line",
+   "mmi6plus": 13835518,
+   "mmi7plus": 7453534,
+   "mmi8plus": 235116
+  }
+ ],
+ "effectsMmi7": {
+  "version (C - A, 100 m)": 1819056,
+  "version (D - B, 1 km)": 1855480,
+  "resolution (B - A, 2017)": -2418,
+  "resolution (D - C, 2020)": 34006,
+  "contour vs grid (E - D)": -238450,
+  "total (E - A)": 1614612
+ },
+ "biggestEffect": "version (D - B, 1 km)"
+}

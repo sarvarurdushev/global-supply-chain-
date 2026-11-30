@@ -1,0 +1,546 @@
+{
+ "author": "Ismailov Aziz",
+ "hypothesis": "Stronger shaking is associated with more severe mapped damage in surveyed locations",
+ "verdict": "partially supported",
+ "buildings": 4488,
+ "cells": 71,
+ "counts": {
+  "Moderate Damage": 1057,
+  "Severe Damage": 1347,
+  "Destroyed": 2084
+ },
+ "mediansMmi": {
+  "Moderate Damage": 7.7,
+  "Severe Damage": 7.69,
+  "Destroyed": 8.35
+ },
+ "bands": [
+  {
+   "band": "6.5-7.0",
+   "moderate": 29.3,
+   "severe": 42.2,
+   "destroyed": 28.4,
+   "buildings": 116,
+   "cells": 6
+  },
+  {
+   "band": "7.0-7.5",
+   "moderate": 26.6,
+   "severe": 36.5,
+   "destroyed": 36.9,
+   "buildings": 1470,
+   "cells": 20
+  },
+  {
+   "band": "7.5-8.0",
+   "moderate": 35.0,
+   "severe": 27.0,
+   "destroyed": 37.9,
+   "buildings": 488,
+   "cells": 26
+  },
+  {
+   "band": "8.0-8.5",
+   "moderate": 22.5,
+   "severe": 26.7,
+   "destroyed": 50.7,
+   "buildings": 1616,
+   "cells": 15
+  },
+  {
+   "band": "8.5-9.0",
+   "moderate": 12.2,
+   "severe": 24.8,
+   "destroyed": 63.0,
+   "buildings": 798,
+   "cells": 4
+  }
+ ],
+ "chiSquare": {
+  "statistic": 218.1,
+  "p": 9.5e-43,
+  "cramersV": 0.156,
+  "trusted": false,
+  "why": "buildings in one cell share the same shaking values, so they are not independent"
+ },
+ "cellLevel": [
+  {
+   "cells": "all cells",
+   "n_cells": 71,
+   "measure": "MMI",
+   "rho": 0.296,
+   "p": 0.0123
+  },
+  {
+   "cells": "all cells",
+   "n_cells": 71,
+   "measure": "PGA",
+   "rho": 0.382,
+   "p": 0.001
+  },
+  {
+   "cells": "all cells",
+   "n_cells": 71,
+   "measure": "PGV",
+   "rho": 0.277,
+   "p": 0.0195
+  },
+  {
+   "cells": "10+ buildings",
+   "n_cells": 47,
+   "measure": "MMI",
+   "rho": 0.382,
+   "p": 0.008
+  },
+  {
+   "cells": "10+ buildings",
+   "n_cells": 47,
+   "measure": "PGA",
+   "rho": 0.428,
+   "p": 0.0027
+  },
+  {
+   "cells": "10+ buildings",
+   "n_cells": 47,
+   "measure": "PGV",
+   "rho": 0.398,
+   "p": 0.0056
+  }
+ ],
+ "thirds": [
+  {
+   "group": "weakest third",
+   "cells": 24,
+   "buildings": 1556,
+   "mmiFrom": 6.76,
+   "mmiTo": 7.45,
+   "medianDestroyed": 30.0
+  },
+  {
+   "group": "middle third",
+   "cells": 24,
+   "buildings": 428,
+   "mmiFrom": 7.48,
+   "mmiTo": 7.72,
+   "medianDestroyed": 40.0
+  },
+  {
+   "group": "strongest third",
+   "cells": 23,
+   "buildings": 2504,
+   "mmiFrom": 7.74,
+   "mmiTo": 8.58,
+   "medianDestroyed": 50.0
+  }
+ ],
+ "cellSizes": {
+  "median": 18.0,
+  "max": 452,
+  "biggestCell": "cell_31461",
+  "biggestShare": 10.1,
+  "fiveBiggestShare": 35.8,
+  "singletons": 4
+ },
+ "robustness": {
+  "all": {
+   "buildings": 4488,
+   "cells": 71,
+   "cramersV": 0.156,
+   "rho": 0.296,
+   "p": 0.0123
+  },
+  "withoutBiggest": {
+   "buildings": 4036,
+   "cells": 70,
+   "cramersV": 0.147,
+   "rho": 0.291,
+   "p": 0.0145
+  },
+  "biggestCell": "cell_31461"
+ },
+ "mixed": {
+  "mixedCells": 63,
+  "cells": 71,
+  "mixedBuildings": 4472,
+  "mixedShare": 99.6,
+  "allThreeCells": 52,
+  "allThreeBuildings": 4387
+ },
+ "sitesByDistrict": {
+  "Gorkha": 1798,
+  "Dhading": 926,
+  "Bhaktapur": 458,
+  "Kavrepalanchok": 420,
+  "Lamjung": 420,
+  "Kathmandu": 300,
+  "Tanahu": 93,
+  "Lalitpur": 73
+ },
+ "coverageGap": {
+  "unsurveyedTop10": 4,
+  "peopleAtMmi8InUnsurveyed": 269327,
+  "unsurveyedNames": [
+   "Chitawan",
+   "Sindhupalchok",
+   "Nuwakot",
+   "Makwanpur"
+  ]
+ },
+ "cellPoints": [
+  {
+   "mmi": 7.51,
+   "pctDestroyed": 100.0,
+   "n": 1
+  },
+  {
+   "mmi": 8.22,
+   "pctDestroyed": 20.0,
+   "n": 15
+  },
+  {
+   "mmi": 6.97,
+   "pctDestroyed": 40.0,
+   "n": 5
+  },
+  {
+   "mmi": 6.76,
+   "pctDestroyed": 40.0,
+   "n": 10
+  },
+  {
+   "mmi": 6.86,
+   "pctDestroyed": 10.9,
+   "n": 64
+  },
+  {
+   "mmi": 7.08,
+   "pctDestroyed": 0.0,
+   "n": 9
+  },
+  {
+   "mmi": 7.45,
+   "pctDestroyed": 22.2,
+   "n": 36
+  },
+  {
+   "mmi": 8.1,
+   "pctDestroyed": 22.3,
+   "n": 94
+  },
+  {
+   "mmi": 8.34,
+   "pctDestroyed": 51.7,
+   "n": 147
+  },
+  {
+   "mmi": 8.35,
+   "pctDestroyed": 66.5,
+   "n": 155
+  },
+  {
+   "mmi": 8.58,
+   "pctDestroyed": 77.4,
+   "n": 399
+  },
+  {
+   "mmi": 7.34,
+   "pctDestroyed": 20.0,
+   "n": 110
+  },
+  {
+   "mmi": 7.16,
+   "pctDestroyed": 19.1,
+   "n": 47
+  },
+  {
+   "mmi": 7.27,
+   "pctDestroyed": 40.0,
+   "n": 5
+  },
+  {
+   "mmi": 7.27,
+   "pctDestroyed": 0.0,
+   "n": 3
+  },
+  {
+   "mmi": 7.44,
+   "pctDestroyed": 0.0,
+   "n": 2
+  },
+  {
+   "mmi": 8.29,
+   "pctDestroyed": 52.4,
+   "n": 42
+  },
+  {
+   "mmi": 8.35,
+   "pctDestroyed": 67.5,
+   "n": 40
+  },
+  {
+   "mmi": 8.47,
+   "pctDestroyed": 44.4,
+   "n": 133
+  },
+  {
+   "mmi": 8.57,
+   "pctDestroyed": 54.1,
+   "n": 61
+  },
+  {
+   "mmi": 7.38,
+   "pctDestroyed": 33.3,
+   "n": 3
+  },
+  {
+   "mmi": 7.35,
+   "pctDestroyed": 10.7,
+   "n": 75
+  },
+  {
+   "mmi": 7.72,
+   "pctDestroyed": 15.5,
+   "n": 58
+  },
+  {
+   "mmi": 7.51,
+   "pctDestroyed": 11.1,
+   "n": 27
+  },
+  {
+   "mmi": 8.21,
+   "pctDestroyed": 37.5,
+   "n": 8
+  },
+  {
+   "mmi": 8.51,
+   "pctDestroyed": 41.3,
+   "n": 218
+  },
+  {
+   "mmi": 7.11,
+   "pctDestroyed": 36.4,
+   "n": 22
+  },
+  {
+   "mmi": 7.5,
+   "pctDestroyed": 35.7,
+   "n": 14
+  },
+  {
+   "mmi": 7.48,
+   "pctDestroyed": 25.0,
+   "n": 16
+  },
+  {
+   "mmi": 7.7,
+   "pctDestroyed": 0.0,
+   "n": 19
+  },
+  {
+   "mmi": 7.55,
+   "pctDestroyed": 15.6,
+   "n": 77
+  },
+  {
+   "mmi": 8.18,
+   "pctDestroyed": 44.9,
+   "n": 49
+  },
+  {
+   "mmi": 8.47,
+   "pctDestroyed": 45.9,
+   "n": 170
+  },
+  {
+   "mmi": 7.54,
+   "pctDestroyed": 40.0,
+   "n": 25
+  },
+  {
+   "mmi": 7.72,
+   "pctDestroyed": 50.0,
+   "n": 22
+  },
+  {
+   "mmi": 7.85,
+   "pctDestroyed": 33.3,
+   "n": 6
+  },
+  {
+   "mmi": 7.69,
+   "pctDestroyed": 20.0,
+   "n": 5
+  },
+  {
+   "mmi": 7.68,
+   "pctDestroyed": 100.0,
+   "n": 1
+  },
+  {
+   "mmi": 7.68,
+   "pctDestroyed": 75.0,
+   "n": 8
+  },
+  {
+   "mmi": 8.14,
+   "pctDestroyed": 34.1,
+   "n": 173
+  },
+  {
+   "mmi": 8.39,
+   "pctDestroyed": 57.5,
+   "n": 228
+  },
+  {
+   "mmi": 8.58,
+   "pctDestroyed": 59.2,
+   "n": 120
+  },
+  {
+   "mmi": 7.55,
+   "pctDestroyed": 40.0,
+   "n": 5
+  },
+  {
+   "mmi": 7.68,
+   "pctDestroyed": 15.4,
+   "n": 13
+  },
+  {
+   "mmi": 7.69,
+   "pctDestroyed": 50.0,
+   "n": 2
+  },
+  {
+   "mmi": 7.68,
+   "pctDestroyed": 100.0,
+   "n": 3
+  },
+  {
+   "mmi": 7.64,
+   "pctDestroyed": 73.7,
+   "n": 19
+  },
+  {
+   "mmi": 7.82,
+   "pctDestroyed": 66.7,
+   "n": 81
+  },
+  {
+   "mmi": 8.43,
+   "pctDestroyed": 47.1,
+   "n": 119
+  },
+  {
+   "mmi": 8.42,
+   "pctDestroyed": 66.8,
+   "n": 229
+  },
+  {
+   "mmi": 7.75,
+   "pctDestroyed": 50.0,
+   "n": 2
+  },
+  {
+   "mmi": 7.69,
+   "pctDestroyed": 100.0,
+   "n": 1
+  },
+  {
+   "mmi": 7.74,
+   "pctDestroyed": 100.0,
+   "n": 1
+  },
+  {
+   "mmi": 7.51,
+   "pctDestroyed": 22.2,
+   "n": 9
+  },
+  {
+   "mmi": 7.7,
+   "pctDestroyed": 35.3,
+   "n": 17
+  },
+  {
+   "mmi": 8.13,
+   "pctDestroyed": 50.0,
+   "n": 14
+  },
+  {
+   "mmi": 7.07,
+   "pctDestroyed": 55.3,
+   "n": 300
+  },
+  {
+   "mmi": 7.31,
+   "pctDestroyed": 0.0,
+   "n": 6
+  },
+  {
+   "mmi": 7.37,
+   "pctDestroyed": 25.4,
+   "n": 452
+  },
+  {
+   "mmi": 6.98,
+   "pctDestroyed": 100.0,
+   "n": 4
+  },
+  {
+   "mmi": 6.83,
+   "pctDestroyed": 60.0,
+   "n": 15
+  },
+  {
+   "mmi": 7.2,
+   "pctDestroyed": 26.7,
+   "n": 15
+  },
+  {
+   "mmi": 7.67,
+   "pctDestroyed": 23.5,
+   "n": 17
+  },
+  {
+   "mmi": 7.4,
+   "pctDestroyed": 16.7,
+   "n": 12
+  },
+  {
+   "mmi": 6.79,
+   "pctDestroyed": 38.9,
+   "n": 18
+  },
+  {
+   "mmi": 7.03,
+   "pctDestroyed": 55.4,
+   "n": 184
+  },
+  {
+   "mmi": 7.28,
+   "pctDestroyed": 54.2,
+   "n": 155
+  },
+  {
+   "mmi": 7.65,
+   "pctDestroyed": 56.7,
+   "n": 60
+  },
+  {
+   "mmi": 7.1,
+   "pctDestroyed": 75.0,
+   "n": 4
+  },
+  {
+   "mmi": 7.59,
+   "pctDestroyed": 50.0,
+   "n": 4
+  },
+  {
+   "mmi": 7.64,
+   "pctDestroyed": 40.0,
+   "n": 5
+  }
+ ]
+}

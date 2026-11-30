@@ -1,0 +1,37 @@
+check_id,part,check,expected,result,status,note
+1,A. damage,rows traced to UNOSAT_Damage_Sites.shp (same coordinates and same label),4488,4488,PASS,EventCode = EQ20150425NPL
+2,A. damage,original count: Destroyed,2084,2084,PASS,
+3,A. damage,original count: Severe Damage,1347,1347,PASS,
+4,A. damage,original count: Moderate Damage,1057,1057,PASS,
+5,A. damage,original count: Possible Damage,95,95,PASS,
+6,A. damage,original total,4583,4583,PASS,
+7,A. damage,Possible Damage excluded from the primary dataset,0,0,PASS,
+8,A. damage,retained observations,4488,4488,PASS,
+9,A. damage,retained count equals original: Destroyed,2084,2084,PASS,
+10,A. damage,retained count equals original: Severe Damage,1347,1347,PASS,
+11,A. damage,retained count equals original: Moderate Damage,1057,1057,PASS,
+12,A. damage,missing values (all columns),0,0,PASS,
+13,A. damage,unexpected damage labels,none,none,PASS,
+14,A. damage,duplicate site_id values,0,0,PASS,
+15,A. damage,duplicate coordinates,0,0,PASS,
+16,A. damage,original SiteID field usable as an identifier?,unique IDs,2 distinct values,INFO,"SiteID holds the building TYPE (e.g. 'Building (General / Default)'), so site_id (row-based) is the real identifier"
+17,A. damage,coordinates inside the original UNOSAT extent,4488,4488,PASS,"lon 84.375-85.534, lat 27.578-28.192"
+18,A. damage,sites inside Nepal's district polygons,4488,4488,PASS,1 site(s) within 100 m of a simplified border given to the nearest district
+19,A. damage,districts covered by the damage sites,-,8,INFO,"Gorkha 1798, Dhading 926, Bhaktapur 458, Kavrepalanchok 420, Lamjung 420, Kathmandu 300, Tanahu 93, Lalitpur 73"
+20,A. damage,field validation status (original file),-,{'Not yet field validated': 4583},INFO,all sites are satellite-based and not yet field validated
+21,A. damage,analyst confidence (original file),-,"{'Medium': 4325, 'Very High': 162, 'Uncertain': 96}",INFO,96 sites marked 'Uncertain' are still in the data; results could be tested without them
+22,A. damage,satellite image dates (original file),after 2015-04-25,"{'2015-04-26': 56, '2015-04-27': 778, '2015-04-29': 2528, '2015-05-03': 1221}",INFO,all images were taken 1-8 days after the earthquake
+23,B. shaking,grid.xml is the USGS ShakeMap for event 20150425061125,20150425061125 / v5,20150425061125 / v5,PASS,
+24,B. shaking,shaking_cell_id equals my independent nearest grid point,4488,4488,PASS,cell_N = N-th data line of grid.xml (counting from 1)
+25,B. shaking,MMI equals the USGS value at the nearest grid point,4488,4488,PASS,
+26,B. shaking,PGA equals the USGS value at the nearest grid point,4488,4488,PASS,
+27,B. shaking,PGV equals the USGS value at the nearest grid point,4488,4488,PASS,
+28,B. shaking,PGA / PGV units,"PGA % of g, PGV cm/s","PGA pctg, PGV cms",PASS,units come from grid.xml; the CSV column names do not show them
+29,B. shaking,missing shaking values,0,0,PASS,
+30,B. shaking,match distance min / mean / max (km),-,0.027 / 1.167 / 2.437,INFO,
+31,B. shaking,his distances equal my recomputed distances,< 0.001 km,largest difference 0.000003 km,PASS,
+32,B. shaking,unusually distant matches (> half cell diagonal),0,0,PASS,"cell = 3.27 km x 3.71 km, so the largest possible nearest-point distance is 2.47 km"
+33,B. shaking,sites outside the ShakeMap coverage,0,0,PASS,
+34,B. shaking,unique shaking_cell_id values,-,71,INFO,"sites per cell: median 18, max 452. Sites in one cell share identical MMI/PGA/PGV, so they are not independent: use cell-level summaries or cross-validation grouped by cell"
+35,B. shaking,MMI range at damage sites,-,6.76 to 8.58,INFO,no site below the minimum: the data have no low-shaking comparison group
+36,B. shaking,visual inspection of a random sample of 40 matches,lines join each site to the nearest grid point,every sampled site is joined to the closest grid square,PASS,see figures/layer0_data_quality/audit_sample_matches.png

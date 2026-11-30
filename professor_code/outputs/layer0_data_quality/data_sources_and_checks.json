@@ -1,0 +1,26 @@
+{
+ "author": "Madaminov Sardorbek",
+ "sources": 16,
+ "districts": 75,
+ "worldpopTotal": 27015033,
+ "grid2017": {
+  "points": 79765,
+  "insideNepal": 12165,
+  "version": "5",
+  "processed": "2017-03-21T20:20:02Z",
+  "spacingDeg": 0.0333,
+  "depthKm": 18.0
+ },
+ "grid2020": {
+  "points": 267282,
+  "insideNepal": 46156,
+  "version": "1",
+  "processed": "2020-06-03T05:37:03",
+  "spacingDeg": 0.0167,
+  "depthKm": 8.2
+ },
+ "reportStatus": {
+  "completed check": 20,
+  "documented": 4
+ }
+}

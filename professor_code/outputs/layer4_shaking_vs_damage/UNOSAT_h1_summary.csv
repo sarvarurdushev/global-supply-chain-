@@ -1,0 +1,4 @@
+damage_label,n_sites,share_%,MMI_median,MMI_iqr,PGA_median,PGA_iqr,PGV_median,PGV_iqr
+Moderate Damage,1057,23.55,7.7,1.02,74.1,30.94,52.91,22.35
+Severe Damage,1347,30.01,7.69,1.08,75.44,31.71,52.91,26.88
+Destroyed,2084,46.43,8.35,1.1,87.79,30.78,62.0,23.85

@@ -1,0 +1,6 @@
+row,shakemap,population,lookup,mmi6plus,mmi7plus,mmi8plus
+A,2017 grid,100 m,nearest grid point,12594314,5838922,438932
+B,2017 grid,1 km,nearest grid point,12621249,5836504,441345
+C,2020 grid,100 m,nearest grid point,14085169,7657978,400295
+D,2020 grid,1 km,nearest grid point,14104705,7691984,402585
+E,2020 contours,1 km,inside the contour line,13835518,7453534,235116
