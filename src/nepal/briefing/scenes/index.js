@@ -11,6 +11,7 @@ import { ACT4 } from './act4.js';
 import { ACT5 } from './act5.js';
 import { ACT6 } from './act6.js';
 import { FULL_ONLY } from './full.js';
+import { TEAM_SCENES } from './team.js';
 
 export const ACT_TITLES = Object.freeze({
   I: 'ACT I · INCIDENT DETECTION',
@@ -26,3 +27,9 @@ export const BRIEFING_SCENES = Object.freeze(
     (a, b) => a.number - b.number,
   ),
 );
+
+/** The team's scenes (professor_code/, the four teammates' analyses). Played in the layer runs only. */
+export { TEAM_SCENES };
+
+/** Every scene a layer can play: the storyboard's forty and the team's. */
+export const LAYER_SCENES = Object.freeze([...BRIEFING_SCENES, ...TEAM_SCENES]);

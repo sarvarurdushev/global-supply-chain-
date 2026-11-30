@@ -13,6 +13,7 @@ const raw = {
   damagePopulation: load('nepal-2015-damage-population.json'),
   geometry: load('nepal-2015-briefing-geometry.json'),
   access: load('nepal-2015-health-access.json'),
+  team: load('nepal-2015-team-analyses.json'),
 };
 
 test('every registered fact resolves against the committed artefacts', () => {

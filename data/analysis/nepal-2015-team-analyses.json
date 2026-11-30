@@ -1,8 +1,72 @@
 {
  "schemaVersion": 1,
+ "stage": 10,
  "artefact": "team-analyses",
  "generatedAt": "2026-11-30",
  "dataClass": "DERIVED",
+ "validation": {
+  "passed": true,
+  "checks": [
+   {
+    "name": "Every app analysis is reproduced by an independent Python re-implementation",
+    "passed": true,
+    "detail": "9,926 values compared, 0 differ"
+   },
+   {
+    "name": "Every presentation fact is recomputed in Python, or is text or map drawing",
+    "passed": true,
+    "detail": "145 of 151 facts match the app exactly"
+   },
+   {
+    "name": "The prepared damage file keeps every site except the Possible Damage class",
+    "passed": true,
+    "detail": "4583 - 95 = 4488"
+   },
+   {
+    "name": "The independent audit of the damage file has no failing check",
+    "passed": true,
+    "detail": "28 pass, 8 for information, 0 fail"
+   }
+  ]
+ },
+ "methodology": [
+  {
+   "id": "team-data-preparation",
+   "name": "Damage file preparation (Shakhriyor)",
+   "dataClass": "DERIVED",
+   "resultClass": "DERIVED"
+  },
+  {
+   "id": "team-independent-audit",
+   "name": "Independent audit (Madaminov Sardorbek)",
+   "dataClass": "DERIVED",
+   "resultClass": "DESCRIPTIVE_STATISTIC"
+  },
+  {
+   "id": "team-pixel-exposure",
+   "name": "Pixel exposure and method comparison (Madaminov Sardorbek)",
+   "dataClass": "DERIVED",
+   "resultClass": "DERIVED"
+  },
+  {
+   "id": "team-h1",
+   "name": "Hypothesis H1 at band and cell level (Ismailov Aziz)",
+   "dataClass": "DERIVED",
+   "resultClass": "DESCRIPTIVE_STATISTIC"
+  },
+  {
+   "id": "team-classifier",
+   "name": "Damage classifier (Mirzabdullaev Azizbek)",
+   "dataClass": "DERIVED",
+   "resultClass": "MODEL_FIT"
+  },
+  {
+   "id": "python-verification",
+   "name": "Independent Python re-implementation of every app analysis",
+   "dataClass": "DERIVED",
+   "resultClass": "DESCRIPTIVE_STATISTIC"
+  }
+ ],
  "statement": "The four teammates' analyses, re-run as documented Python in professor_code/, and the result of checking every app analysis against an independent Python re-implementation.",
  "team": {
   "shakhriyor": {
@@ -101,8 +165,8 @@
   "checksTotal": 9,
   "valuesCompared": 9926,
   "valuesDiffering": 0,
-  "presentationFactsMatching": 104,
-  "presentationFactsTotal": 110,
+  "presentationFactsMatching": 145,
+  "presentationFactsTotal": 151,
   "bugsFound": [
    {
     "where": "pipelines/analyse/damage.mjs, Copernicus dose-response",
@@ -187,7 +251,21 @@
    "processed": "2017-03-21T20:20:02Z",
    "nlon": 301,
    "nlat": 265
-  }
+  },
+  "funnel": [
+   {
+    "step": "Published by UNOSAT",
+    "sites": 4583
+   },
+   {
+    "step": "Possible Damage, removed",
+    "sites": 95
+   },
+   {
+    "step": "Kept for analysis",
+    "sites": 4488
+   }
+  ]
  },
  "audit": {
   "author": "sardorbek",
@@ -425,12 +503,26 @@
    "Tanahu": 93,
    "Lalitpur": 73
   },
-  "districtsCovered": 8
+  "districtsCovered": 8,
+  "statusCounts": {
+   "PASS": 28,
+   "INFO": 8
+  },
+  "parts": [
+   "A. damage",
+   "B. shaking"
+  ]
  },
  "sources": {
   "author": "sardorbek",
   "script": "professor_code/layer0_data_quality/data_sources_and_checks.py",
   "count": 16,
+  "byRedistribution": {
+   "SHARE_ALIKE": 6,
+   "NON_COMMERCIAL": 4,
+   "OPEN": 2,
+   "downloaded on demand, not committed": 4
+  },
   "table": [
    {
     "dataset": "Nepal Subnational Administrative Boundaries (COD-AB), ADM2",
@@ -560,7 +652,8 @@
     "lookup": "nearest grid point",
     "mmi6plus": 12594314,
     "mmi7plus": 5838922,
-    "mmi8plus": 438932
+    "mmi8plus": 438932,
+    "label": "A 2017 grid 100 m"
    },
    {
     "row": "B",
@@ -569,7 +662,8 @@
     "lookup": "nearest grid point",
     "mmi6plus": 12621249,
     "mmi7plus": 5836504,
-    "mmi8plus": 441345
+    "mmi8plus": 441345,
+    "label": "B 2017 grid 1 km"
    },
    {
     "row": "C",
@@ -578,7 +672,8 @@
     "lookup": "nearest grid point",
     "mmi6plus": 14085169,
     "mmi7plus": 7657978,
-    "mmi8plus": 400295
+    "mmi8plus": 400295,
+    "label": "C 2020 grid 100 m"
    },
    {
     "row": "D",
@@ -587,7 +682,8 @@
     "lookup": "nearest grid point",
     "mmi6plus": 14104705,
     "mmi7plus": 7691984,
-    "mmi8plus": 402585
+    "mmi8plus": 402585,
+    "label": "D 2020 grid 1 km"
    },
    {
     "row": "E",
@@ -596,7 +692,8 @@
     "lookup": "inside the contour line",
     "mmi6plus": 13835518,
     "mmi7plus": 7453534,
-    "mmi8plus": 235116
+    "mmi8plus": 235116,
+    "label": "E 2020 contours 1 km"
    }
   ],
   "effectsMmi7": {
@@ -607,7 +704,11 @@
    "contour vs grid (E - D)": -238450,
    "total (E - A)": 1614612
   },
-  "biggestEffect": "version (D - B, 1 km)"
+  "biggestEffect": "version (D - B, 1 km)",
+  "teamMmi7": 5838922,
+  "appMmi7": 7453534,
+  "versionEffectMmi7": 1819056,
+  "contourEffectMmi7": -238450
  },
  "h1": {
   "author": "aziz",
@@ -1642,6 +1743,69 @@
     "lat": 27.57919,
     "split": "development"
    }
+  ],
+  "comparison": [
+   {
+    "model": "Baseline, always the commonest class",
+    "macroF1": 0.2443
+   },
+   {
+    "model": "Decision tree, depth 7",
+    "macroF1": 0.4023
+   }
   ]
+ },
+ "supply": {
+  "script": "professor_code/layer7_relief_supply_chain/relief_routes.py",
+  "junctions": [
+   {
+    "label": "Lalitpur 85.300 E 27.685 N",
+    "district": "Lalitpur",
+    "lon": 85.300239,
+    "lat": 27.684823,
+    "betweenness": 0.261561,
+    "sharePercent": 26.2
+   },
+   {
+    "label": "Lalitpur 85.332 E 27.667 N",
+    "district": "Lalitpur",
+    "lon": 85.332194,
+    "lat": 27.666649,
+    "betweenness": 0.259584,
+    "sharePercent": 26.0
+   },
+   {
+    "label": "Lalitpur 85.322 E 27.658 N",
+    "district": "Lalitpur",
+    "lon": 85.322395,
+    "lat": 27.658054,
+    "betweenness": 0.235964,
+    "sharePercent": 23.6
+   },
+   {
+    "label": "Kathmandu 85.297 E 27.685 N",
+    "district": "Kathmandu",
+    "lon": 85.297239,
+    "lat": 27.684933,
+    "betweenness": 0.234006,
+    "sharePercent": 23.4
+   },
+   {
+    "label": "Kathmandu 85.298 E 27.685 N",
+    "district": "Kathmandu",
+    "lon": 85.298053,
+    "lat": 27.684843,
+    "betweenness": 0.233266,
+    "sharePercent": 23.3
+   }
+  ],
+  "alternatives": {
+   "k": 4,
+   "routablePairs": 9,
+   "pairsWithAlternativeBaseline": 9,
+   "pairsThatLostAnAlternative": 0,
+   "saturated": true
+  },
+  "nodes": 2268
  }
 }

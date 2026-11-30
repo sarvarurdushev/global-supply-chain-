@@ -297,7 +297,7 @@ test('the PRESENT button starts the presentation, and leaving it keeps the place
   mount.destroy();
 });
 
-test('the header can start the six-minute run, and switching run starts it afresh', async () => {
+test('the header can start the short run, and switching run starts it afresh', async () => {
   /*
    * The short run existed only in code: the one PRESENT button always played
    * the full thirteen minutes, so the run built for a university slot could
@@ -313,8 +313,9 @@ test('the header can start the six-minute run, and switching run starts it afres
   });
   await mount.open();
   const buttons = () => container.querySelectorAll('.ndi-top__mode');
-  const short = buttons().find((node) => node.textContent === '6 MIN');
-  assert.ok(short, 'the header offers the short run');
+  /* Without a globe there is no layer picker: LAYERS plays the short Stage 8 run, PLAY ALL the full one. */
+  const short = buttons().find((node) => node.textContent === 'LAYERS');
+  assert.ok(short, 'the header offers the layers');
   short.click();
   await Promise.resolve();
   assert.equal(mount.presentation?.script.length, 'short');
@@ -322,7 +323,7 @@ test('the header can start the six-minute run, and switching run starts it afres
 
   /* Already presenting: choosing the full run replaces the runner. */
   mount.presentation.playback.next();
-  mount.experience.requestMode('PRESENT', { length: 'full' });
+  mount.experience.requestMode('PRESENT', { length: 'all' });
   await Promise.resolve();
   assert.equal(mount.presentation.script.length, 'full');
   assert.equal(mount.presentation.state.index, 0, 'a new run starts at its first step');

@@ -1036,8 +1036,377 @@
    "path": "summary/ngaObservations",
    "source": "NGA",
    "class": "OBSERVED"
+  },
+  {
+   "fact": "team.sourcesCount",
+   "value": "16",
+   "status": "matches the app",
+   "pythonScript": "export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",
+   "path": "sources/count",
+   "source": "SARDORBEK · PYTHON",
+   "class": "STATISTIC"
+  },
+  {
+   "fact": "team.sources",
+   "value": "[{\"dataset\": \"Nepal Subnational Administrative Boundaries (COD-AB), ADM2\", \"p...",
+   "status": "matches the app",
+   "pythonScript": "export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",
+   "path": "sources/table",
+   "source": "SARDORBEK · PYTHON",
+   "class": "STATISTIC"
+  },
+  {
+   "fact": "team.licences",
+   "value": "{\"SHARE_ALIKE\": 6, \"NON_COMMERCIAL\": 4, \"OPEN\": 2, \"downloaded on demand, not...",
+   "status": "matches the app",
+   "pythonScript": "export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",
+   "path": "sources/byRedistribution",
+   "source": "SARDORBEK · PYTHON",
+   "class": "STATISTIC"
+  },
+  {
+   "fact": "team.prepFunnel",
+   "value": "[{\"step\": \"Published by UNOSAT\", \"sites\": 4583}, {\"step\": \"Possible Damage, r...",
+   "status": "matches the app",
+   "pythonScript": "export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",
+   "path": "dataPreparation/funnel",
+   "source": "SHAKHRIYOR · PYTHON",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "team.prepRead",
+   "value": "4583",
+   "status": "matches the app",
+   "pythonScript": "export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",
+   "path": "dataPreparation/originalSites",
+   "source": "SHAKHRIYOR · PYTHON",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "team.prepRemoved",
+   "value": "95",
+   "status": "matches the app",
+   "pythonScript": "export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",
+   "path": "dataPreparation/excludedPossible",
+   "source": "SHAKHRIYOR · PYTHON",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "team.prepKept",
+   "value": "4488",
+   "status": "matches the app",
+   "pythonScript": "export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",
+   "path": "dataPreparation/cleanSites",
+   "source": "SHAKHRIYOR · PYTHON",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "team.prepGridPoints",
+   "value": "79765",
+   "status": "matches the app",
+   "pythonScript": "export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",
+   "path": "dataPreparation/gridPoints",
+   "source": "SHAKHRIYOR · PYTHON",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "team.prepCells",
+   "value": "71",
+   "status": "matches the app",
+   "pythonScript": "export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",
+   "path": "dataPreparation/cells",
+   "source": "SHAKHRIYOR · PYTHON",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "team.prepMatchKm",
+   "value": "{\"min\": 0.027, \"mean\": 1.167, \"max\": 2.437}",
+   "status": "matches the app",
+   "pythonScript": "export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",
+   "path": "dataPreparation/matchDistanceKm",
+   "source": "SHAKHRIYOR · PYTHON",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "team.auditChecks",
+   "value": "36",
+   "status": "matches the app",
+   "pythonScript": "export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",
+   "path": "audit/checks",
+   "source": "SARDORBEK · PYTHON",
+   "class": "STATISTIC"
+  },
+  {
+   "fact": "team.auditPass",
+   "value": "28",
+   "status": "matches the app",
+   "pythonScript": "export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",
+   "path": "audit/pass",
+   "source": "SARDORBEK · PYTHON",
+   "class": "STATISTIC"
+  },
+  {
+   "fact": "team.auditInfo",
+   "value": "8",
+   "status": "matches the app",
+   "pythonScript": "export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",
+   "path": "audit/info",
+   "source": "SARDORBEK · PYTHON",
+   "class": "STATISTIC"
+  },
+  {
+   "fact": "team.auditFail",
+   "value": "0",
+   "status": "matches the app",
+   "pythonScript": "export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",
+   "path": "audit/fail",
+   "source": "SARDORBEK · PYTHON",
+   "class": "STATISTIC"
+  },
+  {
+   "fact": "team.auditStatus",
+   "value": "{\"PASS\": 28, \"INFO\": 8}",
+   "status": "matches the app",
+   "pythonScript": "export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",
+   "path": "audit/statusCounts",
+   "source": "SARDORBEK · PYTHON",
+   "class": "STATISTIC"
+  },
+  {
+   "fact": "team.auditList",
+   "value": "[{\"check_id\": 1, \"part\": \"A. damage\", \"check\": \"rows traced to UNOSAT_Damage_...",
+   "status": "matches the app",
+   "pythonScript": "export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",
+   "path": "audit/checkList",
+   "source": "SARDORBEK · PYTHON",
+   "class": "STATISTIC"
+  },
+  {
+   "fact": "team.exposureRows",
+   "value": "[{\"row\": \"A\", \"shakemap\": \"2017 grid\", \"population\": \"100 m\", \"lookup\": \"near...",
+   "status": "matches the app",
+   "pythonScript": "export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",
+   "path": "exposureTwoWays/rows",
+   "source": "SARDORBEK · WORLDPOP × SHAKEMAP",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "team.exposureTeam",
+   "value": "5838922",
+   "status": "matches the app",
+   "pythonScript": "export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",
+   "path": "exposureTwoWays/teamMmi7",
+   "source": "SARDORBEK · WORLDPOP × SHAKEMAP",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "team.exposureApp",
+   "value": "7453534",
+   "status": "matches the app",
+   "pythonScript": "export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",
+   "path": "exposureTwoWays/appMmi7",
+   "source": "SARDORBEK · WORLDPOP × SHAKEMAP",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "team.exposureVersion",
+   "value": "1819056",
+   "status": "matches the app",
+   "pythonScript": "export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",
+   "path": "exposureTwoWays/versionEffectMmi7",
+   "source": "SARDORBEK · WORLDPOP × SHAKEMAP",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "team.exposureContour",
+   "value": "-238450",
+   "status": "matches the app",
+   "pythonScript": "export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",
+   "path": "exposureTwoWays/contourEffectMmi7",
+   "source": "SARDORBEK · WORLDPOP × SHAKEMAP",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "team.h1Bands",
+   "value": "[{\"band\": \"6.5-7.0\", \"moderate\": 29.3, \"severe\": 42.2, \"destroyed\": 28.4, \"bu...",
+   "status": "matches the app",
+   "pythonScript": "export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",
+   "path": "h1/bands",
+   "source": "AZIZ · PYTHON",
+   "class": "STATISTIC"
+  },
+  {
+   "fact": "team.h1Chi",
+   "value": "{\"statistic\": 218.1, \"p\": 9.5e-43, \"cramersV\": 0.156, \"trusted\": false, \"why\"...",
+   "status": "matches the app",
+   "pythonScript": "export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",
+   "path": "h1/chiSquare",
+   "source": "AZIZ · PYTHON",
+   "class": "STATISTIC"
+  },
+  {
+   "fact": "team.h1Cell",
+   "value": "[{\"cells\": \"all cells\", \"n_cells\": 71, \"measure\": \"MMI\", \"rho\": 0.296, \"p\": 0...",
+   "status": "matches the app",
+   "pythonScript": "export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",
+   "path": "h1/cellLevel",
+   "source": "AZIZ · PYTHON",
+   "class": "STATISTIC"
+  },
+  {
+   "fact": "team.h1Thirds",
+   "value": "[{\"group\": \"weakest third\", \"cells\": 24, \"buildings\": 1556, \"mmiFrom\": 6.76, ...",
+   "status": "matches the app",
+   "pythonScript": "export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",
+   "path": "h1/thirds",
+   "source": "AZIZ · PYTHON",
+   "class": "STATISTIC"
+  },
+  {
+   "fact": "team.h1Mixed",
+   "value": "{\"mixedCells\": 63, \"cells\": 71, \"mixedBuildings\": 4472, \"mixedShare\": 99.6, \"...",
+   "status": "matches the app",
+   "pythonScript": "export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",
+   "path": "h1/mixed",
+   "source": "AZIZ · PYTHON",
+   "class": "STATISTIC"
+  },
+  {
+   "fact": "team.h1Cells",
+   "value": "71",
+   "status": "matches the app",
+   "pythonScript": "export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",
+   "path": "h1/cells",
+   "source": "AZIZ · PYTHON",
+   "class": "STATISTIC"
+  },
+  {
+   "fact": "team.h1Buildings",
+   "value": "4488",
+   "status": "matches the app",
+   "pythonScript": "export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",
+   "path": "h1/buildings",
+   "source": "AZIZ · PYTHON",
+   "class": "STATISTIC"
+  },
+  {
+   "fact": "team.h1Verdict",
+   "value": "\"partially supported\"",
+   "status": "matches the app",
+   "pythonScript": "export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",
+   "path": "h1/verdict",
+   "source": "AZIZ · PYTHON",
+   "class": "STATISTIC"
+  },
+  {
+   "fact": "team.mlSplit",
+   "value": "{\"developmentBuildings\": 3262, \"developmentCells\": 56, \"testBuildings\": 1226,...",
+   "status": "matches the app",
+   "pythonScript": "export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",
+   "path": "classifier/split",
+   "source": "AZIZBEK · PYTHON",
+   "class": "MODEL_FIT"
+  },
+  {
+   "fact": "team.mlCv",
+   "value": "{\"dummyMean\": 0.1967, \"treeMean\": 0.2998, \"treeFolds\": [0.2313, 0.3176, 0.293...",
+   "status": "matches the app",
+   "pythonScript": "export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",
+   "path": "classifier/crossValidation",
+   "source": "AZIZBEK · PYTHON",
+   "class": "MODEL_FIT"
+  },
+  {
+   "fact": "team.mlTest",
+   "value": "{\"baselineAccuracy\": 0.5783, \"baselineMacroF1\": 0.2443, \"treeAccuracy\": 0.600...",
+   "status": "matches the app",
+   "pythonScript": "export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",
+   "path": "classifier/test",
+   "source": "AZIZBEK · PYTHON",
+   "class": "MODEL_FIT"
+  },
+  {
+   "fact": "team.mlComparison",
+   "value": "[{\"model\": \"Baseline, always the commonest class\", \"macroF1\": 0.2443}, {\"mode...",
+   "status": "matches the app",
+   "pythonScript": "export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",
+   "path": "classifier/comparison",
+   "source": "AZIZBEK · PYTHON",
+   "class": "MODEL_FIT"
+  },
+  {
+   "fact": "team.mlRecall",
+   "value": "{\"Moderate Damage\": 14.6, \"Severe Damage\": 17.5, \"Destroyed\": 91.8}",
+   "status": "matches the app",
+   "pythonScript": "export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",
+   "path": "classifier/test/recallPct",
+   "source": "AZIZBEK · PYTHON",
+   "class": "MODEL_FIT"
+  },
+  {
+   "fact": "team.mlImportance",
+   "value": "{\"PGA\": 0.568, \"PGV\": 0.278, \"MMI\": 0.154}",
+   "status": "matches the app",
+   "pythonScript": "export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",
+   "path": "classifier/importance",
+   "source": "AZIZBEK · PYTHON",
+   "class": "MODEL_FIT"
+  },
+  {
+   "fact": "team.mlIdentical",
+   "value": "{\"combinations\": 56, \"mixedCombinations\": 49, \"buildingsInMixed\": 3247, \"inSa...",
+   "status": "matches the app",
+   "pythonScript": "export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",
+   "path": "classifier/identicalInputs",
+   "source": "AZIZBEK · PYTHON",
+   "class": "MODEL_FIT"
+  },
+  {
+   "fact": "team.mlCells",
+   "value": "[{\"cell\": \"cell_26620\", \"lon\": 84.60523, \"lat\": 28.19187, \"split\": \"test\"}, {...",
+   "status": "matches the app",
+   "pythonScript": "export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",
+   "path": "classifier/cells",
+   "source": "AZIZBEK · PYTHON",
+   "class": "MODEL_FIT"
+  },
+  {
+   "fact": "team.junctions",
+   "value": "[{\"label\": \"Lalitpur 85.300 E 27.685 N\", \"district\": \"Lalitpur\", \"lon\": 85.30...",
+   "status": "matches the app",
+   "pythonScript": "export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",
+   "path": "supply/junctions",
+   "source": "OSM 2015 · PYTHON",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "team.alternatives",
+   "value": "{\"k\": 4, \"routablePairs\": 9, \"pairsWithAlternativeBaseline\": 9, \"pairsThatLos...",
+   "status": "matches the app",
+   "pythonScript": "export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",
+   "path": "supply/alternatives",
+   "source": "OSM 2015 · PYTHON",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "team.networkNodes",
+   "value": "2268",
+   "status": "matches the app",
+   "pythonScript": "export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",
+   "path": "supply/nodes",
+   "source": "OSM 2015 · PYTHON",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "team.verify",
+   "value": "{\"checks\": [{\"check\": \"layer1 earthquake sequence\", \"status\": \"PASS\", \"values...",
+   "status": "matches the app",
+   "pythonScript": "export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",
+   "path": "verification",
+   "source": "PYTHON RE-IMPLEMENTATION",
+   "class": "STATISTIC"
   }
  ],
- "factsMatching": 104,
- "factsTotal": 110
+ "factsMatching": 145,
+ "factsTotal": 151
 }

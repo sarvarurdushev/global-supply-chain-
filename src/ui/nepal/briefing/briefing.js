@@ -24,14 +24,27 @@ import {
 import {
   RUNS,
   RUN_LABELS,
+  estimateRun,
   planRun,
   setNarrationMeasure,
 } from '../../../nepal/briefing/timeline.js';
+import {
+  LAYERS,
+  SCENE_CODE,
+  layerById,
+  layerFiles,
+  layerOf,
+  planLayer,
+} from '../../../nepal/briefing/layers.js';
 import { createFactBook, fillTemplate } from '../../../nepal/briefing/facts.js';
 import {
   BRIEFING_SCENES,
+  LAYER_SCENES,
   ACT_TITLES,
 } from '../../../nepal/briefing/scenes/index.js';
+import { createLayerPanel } from './layerPanel.js';
+import { createCodeViewer } from './codeViewer.js';
+import { figureUrl, loadSource } from './codeSources.js';
 import { createBriefingOverlay } from './overlay.js';
 import { createBriefingStage } from './stage.js';
 import { createCaptions } from './captions.js';
@@ -43,6 +56,8 @@ import { createSoundBed } from './sound.js';
 
 const GEOMETRY_URL = '/data/analysis/nepal-2015-briefing-geometry.json';
 const ACCESS_URL = '/data/analysis/nepal-2015-health-access.json';
+/* The team's analyses and the Python verification, written by professor_code/export_for_app.py. */
+const TEAM_URL = '/data/analysis/nepal-2015-team-analyses.json';
 
 function el(tag, className, text, attrs = {}) {
   const node = document.createElement(tag);
@@ -73,6 +88,7 @@ export function createBriefing({
   fetchImpl = globalThis.fetch?.bind(globalThis),
   win = globalThis.window,
   scenes = BRIEFING_SCENES,
+  layerScenes = LAYER_SCENES,
 }) {
   const root = el('div', 'brf-root');
   root.hidden = true;
@@ -117,7 +133,14 @@ export function createBriefing({
   /** The Stage 9 health-access analysis: the rescue scenes' facts and drawing. */
   let access = null;
   let book = null;
+  /** The team's analyses (professor_code/): the team scenes' facts and the verification line. */
+  let team = null;
   let run = RUNS.SIX;
+  /*
+   * Which LAYER is playing: a layer id, 'all' for every layer in turn, or
+   * null for one of the timed storyboard runs (reachable with ?run=).
+   */
+  let layerMode = null;
   let active = false;
   /** The technical layer: method, definitions and sources beside the beat. */
   let technicalOn = false;
@@ -471,12 +494,40 @@ export function createBriefing({
     el('div', 'brf-begin__title', 'EXECUTIVE SITUATION BRIEFING'),
     el('div', 'brf-begin__case', 'CASE 001 — NEPAL EARTHQUAKE 2015'),
   );
-  const go = button(
-    'BEGIN BRIEFING',
-    'Begin the six-minute briefing',
-    () => start(RUNS.SIX),
-    'brf-begin__go',
-  );
+  /*
+   * THE LAYERS replace the 3 / 6 / FULL depth choice: the analysis is chosen
+   * by topic, each layer opening on what it means, playing its scenes and
+   * ending on its code. The timed storyboard runs remain, for a presenter
+   * who asks for them with ?run=three, ?run=six or ?run=full.
+   */
+  const layerStats = new Map();
+  const statsOf = (layerId) => {
+    const key = layerId ?? 'all';
+    if (!layerStats.has(key)) {
+      const plan = planLayer(layerScenes, layerId);
+      layerStats.set(key, {
+        scenes: new Set(plan.map((entry) => entry.scene.id)).size,
+        totalMs: estimateRun(plan).totalMs,
+      });
+    }
+    return layerStats.get(key);
+  };
+  const layerPanel = createLayerPanel({
+    layers: LAYERS,
+    stats: statsOf,
+    figureUrl,
+    filesOf: layerFiles,
+    onPlay: (layerId) => startLayer(layerId ?? 'all'),
+    onCode: (layerId, file) => openCode({ layerId, file }),
+    onExplore: () => leave(),
+  });
+  const classicRuns = (() => {
+    try {
+      return new URLSearchParams(win?.location?.search ?? '').get('run');
+    } catch {
+      return null;
+    }
+  })();
   const runRow = el('div', 'brf-begin__runs');
   runRow.append(
     button(RUN_LABELS.three, 'Three-minute executive briefing', () =>
@@ -484,21 +535,45 @@ export function createBriefing({
     ),
     button(RUN_LABELS.six, 'Six-minute briefing', () => start(RUNS.SIX)),
     button(RUN_LABELS.full, 'Full analysis', () => start(RUNS.FULL)),
-    button('EXPLORE', 'Explore the case yourself', () => leave()),
   );
+  runRow.hidden = !Object.values(RUNS).includes(classicRuns);
   const audioCard = el('div', 'brf-begin__audio');
   audioCard.append(voicePicker(), mixer());
   beginCard.append(
-    go,
+    layerPanel.element,
     runRow,
     audioCard,
     el(
       'div',
       'brf-begin__note',
-      'Sound starts when you begin. ← → beats · Space pause · E explore · I technical · G glossary · R replay',
+      'Sound starts when you begin. ← → beats · Space pause · C code · E explore · I technical · G glossary · R replay',
     ),
   );
   begin.append(beginCard);
+
+  /* THE CODE: the Python behind the layer on screen, opened at the scene's function. */
+  const codeViewer = createCodeViewer({ container: root, loadSource });
+  function openCode({ layerId = null, file = null, sceneId = null } = {}) {
+    const code = sceneId ? SCENE_CODE[sceneId] : null;
+    const layer =
+      layerById(layerId) ?? (sceneId ? layerOf(sceneId) : null) ?? LAYERS[0];
+    const files = layerFiles(layer);
+    if (code && !files.some((entry) => entry.file === code.file))
+      files.unshift({ file: code.file, about: '', functions: [code.function] });
+    codeViewer.open({
+      heading: `THE CODE · LAYER ${layer.number} · ${layer.name.toUpperCase()}`,
+      files,
+      file: file ?? code?.file ?? files[0]?.file,
+      fn: file ? null : (code?.function ?? null),
+    });
+  }
+  function toggleCodeForScene() {
+    if (codeViewer.isOpen) return codeViewer.close();
+    const sceneId = director?.state.entry?.scene.id ?? null;
+    if (!sceneId) return undefined;
+    director?.pause();
+    return openCode({ sceneId });
+  }
 
   root.append(
     veilNode,
@@ -534,10 +609,24 @@ export function createBriefing({
     const entry = s?.entry;
     if (entry) {
       const scene = entry.scene;
-      headingAct.textContent = ACT_TITLES[scene.act] ?? '';
-      headingScene.textContent = `${String(scene.number).padStart(2, '0')} · ${scene.title.toUpperCase()}`;
+      const layer = layerMode ? layerOf(scene.id) : null;
+      if (layer) {
+        /* Layer runs are headed by the layer, and number the scene within it. */
+        const order = layer.scenes.indexOf(scene.id) + 1;
+        headingAct.textContent = `LAYER ${layer.number} · ${layer.name.toUpperCase()}`;
+        headingScene.textContent = `${order} / ${layer.scenes.length} · ${scene.title.toUpperCase()}`;
+        position.textContent = `${layerMode === 'all' ? 'ALL LAYERS' : `LAYER ${layer.number}`} · ${s.index + 1} / ${s.total} · C CODE`;
+      } else {
+        headingAct.textContent = ACT_TITLES[scene.act] ?? '';
+        headingScene.textContent = `${String(scene.number).padStart(2, '0')} · ${scene.title.toUpperCase()}`;
+        position.textContent = `${RUN_LABELS[run]} · ${s.index + 1} / ${s.total}`;
+      }
       headingQuestion.textContent = scene.question;
-      position.textContent = `${RUN_LABELS[run]} · ${s.index + 1} / ${s.total}`;
+    }
+    /* A layer that has played to its end hands over to its end card. */
+    if (layerMode && s?.status === STATUS.FINISHED && begin.hidden) {
+      begin.hidden = false;
+      layerPanel.showEnd(layerMode === 'all' ? null : layerMode);
     }
     root.setAttribute('data-beat', entry?.key ?? '');
     root.setAttribute('data-status', s?.status ?? 'idle');
@@ -666,10 +755,11 @@ export function createBriefing({
         accessResponse.json(),
       ]);
     }
+    await ensureTeam();
     if (!book) {
       const intelligence = await getIntelligence();
       /* The geometry artefact carries two facts of its own: the district count and the epicentre's district. */
-      book = createFactBook({ ...intelligence.raw, geometry, access });
+      book = createFactBook({ ...intelligence.raw, geometry, access, team });
     }
     if (!overlay) {
       overlay = createBriefingOverlay({
@@ -702,7 +792,32 @@ export function createBriefing({
     }
   }
 
+  /** The team artefact, fetched once: the team scenes need it, and the picker's verification line. */
+  async function ensureTeam() {
+    if (team) return team;
+    try {
+      const response = await fetchImpl(TEAM_URL);
+      if (response.ok) team = await response.json();
+    } catch {
+      team = null;
+    }
+    const v = team?.verification;
+    if (v)
+      layerPanel.setVerification(
+        `CHECKED IN PYTHON · ${v.valuesCompared.toLocaleString('en-GB')} VALUES COMPARED WITH THE APP · ${v.valuesDiffering} DIFFER · ${v.presentationFactsMatching} OF ${v.presentationFactsTotal} PRESENTATION FACTS REPRODUCED`,
+      );
+    return team;
+  }
+
   function onKey(event) {
+    if (
+      codeViewer.isOpen &&
+      (event.key === 'Escape' || event.key === 'c' || event.key === 'C')
+    ) {
+      codeViewer.close();
+      event.preventDefault?.();
+      return;
+    }
     if (!active) return;
     const tag = event.target?.tagName;
     if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
@@ -716,6 +831,7 @@ export function createBriefing({
     else if (key === 'r' || key === 'R') director?.replay();
     else if (key === 'i' || key === 'I') setTechnical(!technicalOn);
     else if (key === 'g' || key === 'G') setGlossary(glossaryPanel.hidden);
+    else if (key === 'c' || key === 'C') toggleCodeForScene();
     else handled = false;
     if (handled) event.preventDefault?.();
   }
@@ -724,8 +840,13 @@ export function createBriefing({
    * Start a run. `sceneId` opens it at that scene rather than the first —
    * the explore inspector's "play this in the briefing".
    */
-  async function start(which = RUNS.SIX, { sceneId = null } = {}) {
+  async function start(
+    which = RUNS.SIX,
+    { sceneId = null, layer = null } = {},
+  ) {
     run = which;
+    layerMode = layer;
+    codeViewer.close();
     root.hidden = false;
     begin.hidden = true;
     root.classList.add('is-running');
@@ -740,7 +861,9 @@ export function createBriefing({
     await ensureAssets();
     director?.destroy();
     director = createDirector({
-      plan: planRun(scenes, run),
+      plan: layerMode
+        ? planLayer(layerScenes, layerMode === 'all' ? null : layerMode)
+        : planRun(scenes, run),
       stage,
       clock,
       onChange: () => render(),
@@ -752,8 +875,14 @@ export function createBriefing({
     return director;
   }
 
+  /** Play one layer at full depth, or every layer in turn ('all'). */
+  function startLayer(layerId = 'all', options = {}) {
+    return start(RUNS.FULL, { ...options, layer: layerId });
+  }
+
   function leave() {
     const sceneId = director?.state.entry?.scene.explore ?? null;
+    codeViewer.close();
     director?.pause();
     active = false;
     root.hidden = true;
@@ -804,13 +933,32 @@ export function createBriefing({
     get score() {
       return score;
     },
-    /** The opening screen: identity and the four ways in. */
+    /** The opening screen: identity and the ten layers. */
     showBegin() {
       root.hidden = false;
       begin.hidden = false;
       active = false;
+      layerPanel.showPicker();
+      void ensureTeam();
+    },
+    /** The layer picker (the header's LAYERS button). */
+    showLayers() {
+      director?.pause();
+      root.hidden = false;
+      begin.hidden = false;
+      active = false;
+      layerPanel.showPicker();
+      void ensureTeam();
     },
     start,
+    startLayer,
+    openCode,
+    get layerPanel() {
+      return layerPanel;
+    },
+    get codeViewer() {
+      return codeViewer;
+    },
     leave,
     /** For tests and the script generator: fill a template against the loaded facts. */
     fill: (text) => (book ? fillTemplate(text, book) : text),
@@ -819,6 +967,7 @@ export function createBriefing({
       director?.destroy();
       overlay?.destroy();
       captions?.destroy();
+      codeViewer.destroy();
       narrator.destroy();
       score.stop();
       engine.destroy();

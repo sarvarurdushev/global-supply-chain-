@@ -26,6 +26,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))  # lets us import `comm
 
 import pandas as pd
 
+from common.datasets import load_districts
+from common.districts import district_containing, district_names
 from common.files import _to_plain, load_output
 from common.paths import APP_ANALYSIS, OUTPUTS
 from verify_against_app import run as run_verification
@@ -63,12 +65,61 @@ def main():
     methods = load_output("layer2_population_exposure", "compare_methods")
     h1 = load_output("layer4_shaking_vs_damage", "h1_cell_level")
     ml = load_output("layer5_machine_learning", "damage_classifier")
+    routes = load_output("layer7_relief_supply_chain", "relief_routes")["results"]["network"]
 
+    # The five most central junctions, named by the district they sit in (a node id means nothing on a slide).
+    districts = load_districts()
+    names = district_names(districts)
+    top = routes["centrality"]["mostCentralBaseline"][:5]
+    where = district_containing([t["node"]["lon"] for t in top], [t["node"]["lat"] for t in top], districts)
+    junctions = [{"label": f"{names[w] if w >= 0 else 'outside'} {t['node']['lon']:.3f} E {t['node']['lat']:.3f} N",
+                  "district": names[w] if w >= 0 else None, "lon": t["node"]["lon"], "lat": t["node"]["lat"],
+                  "betweenness": t["betweenness"], "sharePercent": round(t["betweenness"] * 100, 1)} for t, w in zip(top, where)]
+    status_counts = {}
+    for check in audit["checkList"]:
+        status_counts[check["status"]] = status_counts.get(check["status"], 0) + 1
+    redistribution = {}
+    for row in csv_rows("layer0_data_quality", "data_sources"):
+        redistribution[row["redistribution"]] = redistribution.get(row["redistribution"], 0) + 1
+
+    verification = {"valuesCompared": sum(c["valuesCompared"] for c in checks),
+                    "valuesDiffering": sum(c["valuesDiffering"] for c in checks)}
+    explained = synthesis["factsTotal"] - sum(
+        1 for f in synthesis["facts"] if f["status"] not in ("matches the app", "text only - not recomputed",
+                                                             "map drawing data - not recomputed"))
     artefact = {
         "schemaVersion": 1,
+        "stage": 10,
         "artefact": "team-analyses",
         "generatedAt": date.today().isoformat(),
         "dataClass": "DERIVED",
+        # The same contract as every other file in data/analysis: a list of named checks, and a
+        # methodology record per analysis, so the app counts and classes them like the rest.
+        "validation": {
+            "passed": not failed and verification["valuesDiffering"] == 0 and audit["fail"] == 0,
+            "checks": [
+                {"name": "Every app analysis is reproduced by an independent Python re-implementation",
+                 "passed": not failed and verification["valuesDiffering"] == 0,
+                 "detail": f"{verification['valuesCompared']:,} values compared, {verification['valuesDiffering']} differ"},
+                {"name": "Every presentation fact is recomputed in Python, or is text or map drawing",
+                 "passed": explained == synthesis["factsTotal"],
+                 "detail": f"{synthesis['factsMatching']} of {synthesis['factsTotal']} facts match the app exactly"},
+                {"name": "The prepared damage file keeps every site except the Possible Damage class",
+                 "passed": clean["cleanSites"] == clean["originalSites"] - clean["excludedPossible"],
+                 "detail": f"{clean['originalSites']} - {clean['excludedPossible']} = {clean['cleanSites']}"},
+                {"name": "The independent audit of the damage file has no failing check",
+                 "passed": audit["fail"] == 0,
+                 "detail": f"{audit['pass']} pass, {audit['info']} for information, {audit['fail']} fail"},
+            ],
+        },
+        "methodology": [
+            {"id": "team-data-preparation", "name": "Damage file preparation (Shakhriyor)", "dataClass": "DERIVED", "resultClass": "DERIVED"},
+            {"id": "team-independent-audit", "name": "Independent audit (Madaminov Sardorbek)", "dataClass": "DERIVED", "resultClass": "DESCRIPTIVE_STATISTIC"},
+            {"id": "team-pixel-exposure", "name": "Pixel exposure and method comparison (Madaminov Sardorbek)", "dataClass": "DERIVED", "resultClass": "DERIVED"},
+            {"id": "team-h1", "name": "Hypothesis H1 at band and cell level (Ismailov Aziz)", "dataClass": "DERIVED", "resultClass": "DESCRIPTIVE_STATISTIC"},
+            {"id": "team-classifier", "name": "Damage classifier (Mirzabdullaev Azizbek)", "dataClass": "DERIVED", "resultClass": "MODEL_FIT"},
+            {"id": "python-verification", "name": "Independent Python re-implementation of every app analysis", "dataClass": "DERIVED", "resultClass": "DESCRIPTIVE_STATISTIC"},
+        ],
         "statement": "The four teammates' analyses, re-run as documented Python in professor_code/, and the result of checking "
                      "every app analysis against an independent Python re-implementation.",
         "team": TEAM,
@@ -88,22 +139,31 @@ def main():
             "originalSites": clean["originalSites"], "excludedPossible": clean["excludedPossible"], "cleanSites": clean["cleanSites"],
             "byClass": clean["byClass"], "gridPoints": clean["gridPoints"], "cells": clean["cells"],
             "matchDistanceKm": clean["matchDistanceKm"], "sitesPerCell": clean["sitesPerCell"], "shakemap": clean["shakemap"],
+            "funnel": [{"step": "Published by UNOSAT", "sites": clean["originalSites"]},
+                       {"step": "Possible Damage, removed", "sites": clean["excludedPossible"]},
+                       {"step": "Kept for analysis", "sites": clean["cleanSites"]}],
         },
         "audit": {
             "author": "sardorbek", "script": "professor_code/layer0_data_quality/audit_damage_sites.py",
             "checks": audit["checks"], "pass": audit["pass"], "info": audit["info"], "fail": audit["fail"], "verdict": audit["verdict"],
             "checkList": audit["checkList"], "sitesByDistrict": audit["sitesByDistrict"], "districtsCovered": audit["districtsCovered"],
+            "statusCounts": status_counts,
+            "parts": sorted({c["part"] for c in audit["checkList"]}),
         },
         "sources": {
             "author": "sardorbek", "script": "professor_code/layer0_data_quality/data_sources_and_checks.py",
-            "count": sources["sources"],
+            "count": sources["sources"], "byRedistribution": redistribution,
             "table": [{k: r[k] for k in ("dataset", "publisher", "licence", "redistribution")}
                       for r in csv_rows("layer0_data_quality", "data_sources")],
         },
         "exposureTwoWays": {
             "author": "sardorbek", "script": "professor_code/layer2_population_exposure/compare_methods.py",
             "pixelMethod2017": {k: grid["grid2017"][k] for k in ("byBand", "mmi6plus", "mmi7plus", "mmi8plus", "noShakingData")},
-            "rows": methods["rows"], "effectsMmi7": methods["effectsMmi7"], "biggestEffect": methods["biggestEffect"],
+            "rows": [{**r, "label": f"{r['row']} {r['shakemap']} {r['population']}"} for r in methods["rows"]],
+            "effectsMmi7": methods["effectsMmi7"], "biggestEffect": methods["biggestEffect"],
+            "teamMmi7": methods["rows"][0]["mmi7plus"], "appMmi7": methods["rows"][-1]["mmi7plus"],
+            "versionEffectMmi7": methods["effectsMmi7"]["version (C - A, 100 m)"],
+            "contourEffectMmi7": methods["effectsMmi7"]["contour vs grid (E - D)"],
         },
         "h1": {
             "author": "aziz", "script": "professor_code/layer4_shaking_vs_damage/h1_cell_level.py",
@@ -113,6 +173,15 @@ def main():
         "classifier": {
             "author": "azizbek", "script": "professor_code/layer5_machine_learning/damage_classifier.py",
             **{k: ml[k] for k in ("model", "split", "crossValidation", "geographicBlocks", "importance", "identicalInputs", "test", "cells")},
+            "comparison": [{"model": "Baseline, always the commonest class", "macroF1": ml["test"]["baselineMacroF1"]},
+                           {"model": "Decision tree, depth 7", "macroF1": ml["test"]["treeMacroF1"]}],
+        },
+        "supply": {
+            "script": "professor_code/layer7_relief_supply_chain/relief_routes.py",
+            "junctions": junctions,
+            "alternatives": {k: routes["alternativeRoutes"][k] for k in ("k", "routablePairs", "pairsWithAlternativeBaseline",
+                                                                       "pairsThatLostAnAlternative", "saturated")},
+            "nodes": routes["centrality"]["nodes"],
         },
     }
     OUT.write_text(json.dumps(_to_plain(artefact), indent=1, ensure_ascii=False) + "\n")

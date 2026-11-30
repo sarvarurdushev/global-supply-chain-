@@ -70,9 +70,19 @@ The web presentation's numbers were first produced by a JavaScript pipeline
 | **total** | **9,926** | **0** |
 
 Then `layer9_synthesis/synthesis.py` takes the list of every number the
-presentation shows (110 facts, `layer9_synthesis/presentation_facts.json`) and
-recomputes each one from the Python outputs: **104 match exactly**. The other six
+presentation shows (151 facts, `layer9_synthesis/presentation_facts.json`) and
+recomputes each one from the Python outputs: **145 match exactly**. The other six
 are three pieces of text and three sets of map-drawing coordinates, not results.
+(41 of the 151 are the team's own figures, which the app reads from the file
+`export_for_app.py` writes.)
+
+## In the presentation
+
+The app's BEGIN screen now offers the ten layers instead of 3 / 6 / FULL. Each
+layer opens on a card — *what it means*, *how it works* (with the figures these
+scripts draw), *the code* — then plays its scenes. Press **C** during any scene
+to open the Python function that computed it (the mapping is
+`src/nepal/briefing/layers.js`, and a test checks every named function exists).
 
 To match to the last digit the Python copies three JavaScript habits on purpose,
 and says so where it does: rounding half up (`common/rounding.py`; Python's

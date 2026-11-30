@@ -17,6 +17,16 @@ const f = (artefact, path, meta) =>
 const USGS = { source: 'USGS', cls: 'OBSERVED' };
 const SHAKE = { source: 'USGS SHAKEMAP × WORLDPOP', cls: 'DERIVED' };
 const UNOSAT = { source: 'UNOSAT', cls: 'OBSERVED' };
+/* The team's work, as their Python wrote it (professor_code/). */
+const TEAM_QA = { source: 'SARDORBEK · PYTHON', cls: 'STATISTIC' };
+const TEAM_PREP = { source: 'SHAKHRIYOR · PYTHON', cls: 'DERIVED' };
+const TEAM_EXPOSURE = {
+  source: 'SARDORBEK · WORLDPOP × SHAKEMAP',
+  cls: 'DERIVED',
+};
+const TEAM_H1 = { source: 'AZIZ · PYTHON', cls: 'STATISTIC' };
+const TEAM_ML = { source: 'AZIZBEK · PYTHON', cls: 'MODEL_FIT' };
+const TEAM_SUPPLY = { source: 'OSM 2015 · PYTHON', cls: 'DERIVED' };
 
 export const FACTS = Object.freeze({
   'quake.magnitude': f('seismic', ['results', 'mainShock', 'magnitude'], {
@@ -680,6 +690,81 @@ export const FACTS = Object.freeze({
     source: 'NGA',
     cls: 'OBSERVED',
     record: 'infrastructure-geometry-check',
+  }),
+
+  /*
+   * THE TEAM'S ANALYSES. Written by the Python code in professor_code/
+   * (export_for_app.py) to data/analysis/nepal-2015-team-analyses.json:
+   * the four teammates' work and the check of every app analysis against
+   * an independent Python re-implementation.
+   */
+  'team.sourcesCount': f('team', ['sources', 'count'], TEAM_QA),
+  'team.sources': f('team', ['sources', 'table'], TEAM_QA),
+  'team.licences': f('team', ['sources', 'byRedistribution'], TEAM_QA),
+  'team.prepFunnel': f('team', ['dataPreparation', 'funnel'], TEAM_PREP),
+  'team.prepRead': f('team', ['dataPreparation', 'originalSites'], TEAM_PREP),
+  'team.prepRemoved': f(
+    'team',
+    ['dataPreparation', 'excludedPossible'],
+    TEAM_PREP,
+  ),
+  'team.prepKept': f('team', ['dataPreparation', 'cleanSites'], TEAM_PREP),
+  'team.prepGridPoints': f(
+    'team',
+    ['dataPreparation', 'gridPoints'],
+    TEAM_PREP,
+  ),
+  'team.prepCells': f('team', ['dataPreparation', 'cells'], TEAM_PREP),
+  'team.prepMatchKm': f(
+    'team',
+    ['dataPreparation', 'matchDistanceKm'],
+    TEAM_PREP,
+  ),
+  'team.auditChecks': f('team', ['audit', 'checks'], TEAM_QA),
+  'team.auditPass': f('team', ['audit', 'pass'], TEAM_QA),
+  'team.auditInfo': f('team', ['audit', 'info'], TEAM_QA),
+  'team.auditFail': f('team', ['audit', 'fail'], TEAM_QA),
+  'team.auditStatus': f('team', ['audit', 'statusCounts'], TEAM_QA),
+  'team.auditList': f('team', ['audit', 'checkList'], TEAM_QA),
+  'team.exposureRows': f('team', ['exposureTwoWays', 'rows'], TEAM_EXPOSURE),
+  'team.exposureTeam': f(
+    'team',
+    ['exposureTwoWays', 'teamMmi7'],
+    TEAM_EXPOSURE,
+  ),
+  'team.exposureApp': f('team', ['exposureTwoWays', 'appMmi7'], TEAM_EXPOSURE),
+  'team.exposureVersion': f(
+    'team',
+    ['exposureTwoWays', 'versionEffectMmi7'],
+    TEAM_EXPOSURE,
+  ),
+  'team.exposureContour': f(
+    'team',
+    ['exposureTwoWays', 'contourEffectMmi7'],
+    TEAM_EXPOSURE,
+  ),
+  'team.h1Bands': f('team', ['h1', 'bands'], TEAM_H1),
+  'team.h1Chi': f('team', ['h1', 'chiSquare'], TEAM_H1),
+  'team.h1Cell': f('team', ['h1', 'cellLevel'], TEAM_H1),
+  'team.h1Thirds': f('team', ['h1', 'thirds'], TEAM_H1),
+  'team.h1Mixed': f('team', ['h1', 'mixed'], TEAM_H1),
+  'team.h1Cells': f('team', ['h1', 'cells'], TEAM_H1),
+  'team.h1Buildings': f('team', ['h1', 'buildings'], TEAM_H1),
+  'team.h1Verdict': f('team', ['h1', 'verdict'], TEAM_H1),
+  'team.mlSplit': f('team', ['classifier', 'split'], TEAM_ML),
+  'team.mlCv': f('team', ['classifier', 'crossValidation'], TEAM_ML),
+  'team.mlTest': f('team', ['classifier', 'test'], TEAM_ML),
+  'team.mlComparison': f('team', ['classifier', 'comparison'], TEAM_ML),
+  'team.mlRecall': f('team', ['classifier', 'test', 'recallPct'], TEAM_ML),
+  'team.mlImportance': f('team', ['classifier', 'importance'], TEAM_ML),
+  'team.mlIdentical': f('team', ['classifier', 'identicalInputs'], TEAM_ML),
+  'team.mlCells': f('team', ['classifier', 'cells'], TEAM_ML),
+  'team.junctions': f('team', ['supply', 'junctions'], TEAM_SUPPLY),
+  'team.alternatives': f('team', ['supply', 'alternatives'], TEAM_SUPPLY),
+  'team.networkNodes': f('team', ['supply', 'nodes'], TEAM_SUPPLY),
+  'team.verify': f('team', ['verification'], {
+    source: 'PYTHON RE-IMPLEMENTATION',
+    cls: 'STATISTIC',
   }),
 });
 

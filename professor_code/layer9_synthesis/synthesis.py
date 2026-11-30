@@ -42,7 +42,7 @@ HERE = Path(__file__).resolve().parent
 APP_FILES = {"seismic": "nepal-2015-seismic-analysis", "exposure": "nepal-2015-population-exposure",
              "damage": "nepal-2015-damage-analysis", "damagePopulation": "nepal-2015-damage-population",
              "infrastructure": "nepal-2015-infrastructure-analysis", "access": "nepal-2015-health-access",
-             "geometry": "nepal-2015-briefing-geometry"}
+             "geometry": "nepal-2015-briefing-geometry", "team": "nepal-2015-team-analyses"}
 
 SCRIPTS = {"seismic": "layer1_earthquake/earthquake_analysis.py",
            "exposure": "layer2_population_exposure/exposure_contours.py",
@@ -50,7 +50,8 @@ SCRIPTS = {"seismic": "layer1_earthquake/earthquake_analysis.py",
            "damagePopulation": "layer3_satellite_damage/damage_and_population.py",
            "infrastructure": "layer6_road_network/road_network.py (+ layer7_relief_supply_chain/relief_routes.py)",
            "access": "layer8_health_access/health_access.py",
-           "geometry": "layer9_synthesis/synthesis.py"}
+           "geometry": "layer9_synthesis/synthesis.py",
+           "team": "export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)"}
 
 
 # Facts that are drawing data for the map (route lines, cell colours), not results.
@@ -72,6 +73,8 @@ def python_artefacts():
         "infrastructure": infrastructure,
         "access": load_output("layer8_health_access", "health_access"),
         "geometry": briefing_geometry(exposure, damage),
+        # The team's facts are written BY the Python (export_for_app.py), so they are read back from that file.
+        "team": json.loads((APP_ANALYSIS / "nepal-2015-team-analyses.json").read_text()),
     }
 
 

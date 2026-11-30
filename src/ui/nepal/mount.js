@@ -166,7 +166,12 @@ export function createNepalCaseMount({
       if (state.mode === MODE.PRESENT) {
         const sceneId = startScene;
         startScene = null;
-        void briefing.start(runFor(experience.presentLength), { sceneId });
+        const length = experience.presentLength;
+        /* LAYERS opens the picker; PLAY ALL plays every layer; a scene from explore plays in its layer. */
+        if (length === 'layers' && !sceneId) briefing.showLayers();
+        else if (length === 'all' || length === 'layers')
+          void briefing.startLayer('all', { sceneId });
+        else void briefing.start(runFor(length), { sceneId });
       } else if (briefing.active) briefing.leave();
       return;
     }
@@ -181,7 +186,11 @@ export function createNepalCaseMount({
        * Stage 8 presentation still runs, and it has two lengths: the full
        * run, and the short one that stands in for three and six minutes.
        */
-      const length = experience.presentLength === 'full' ? 'full' : 'short';
+      const length =
+        experience.presentLength === 'full' ||
+        experience.presentLength === 'all'
+          ? 'full'
+          : 'short';
       if (presentation && presentation.script.length !== length) {
         presentation.destroy();
         presentation = null;

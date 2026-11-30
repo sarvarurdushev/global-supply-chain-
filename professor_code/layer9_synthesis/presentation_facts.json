@@ -1404,6 +1404,457 @@
    "source": "NGA",
    "cls": "OBSERVED",
    "record": "infrastructure-geometry-check"
+  },
+  {
+   "id": "team.sourcesCount",
+   "artefact": "team",
+   "path": [
+    "sources",
+    "count"
+   ],
+   "source": "SARDORBEK · PYTHON",
+   "cls": "STATISTIC",
+   "record": null
+  },
+  {
+   "id": "team.sources",
+   "artefact": "team",
+   "path": [
+    "sources",
+    "table"
+   ],
+   "source": "SARDORBEK · PYTHON",
+   "cls": "STATISTIC",
+   "record": null
+  },
+  {
+   "id": "team.licences",
+   "artefact": "team",
+   "path": [
+    "sources",
+    "byRedistribution"
+   ],
+   "source": "SARDORBEK · PYTHON",
+   "cls": "STATISTIC",
+   "record": null
+  },
+  {
+   "id": "team.prepFunnel",
+   "artefact": "team",
+   "path": [
+    "dataPreparation",
+    "funnel"
+   ],
+   "source": "SHAKHRIYOR · PYTHON",
+   "cls": "DERIVED",
+   "record": null
+  },
+  {
+   "id": "team.prepRead",
+   "artefact": "team",
+   "path": [
+    "dataPreparation",
+    "originalSites"
+   ],
+   "source": "SHAKHRIYOR · PYTHON",
+   "cls": "DERIVED",
+   "record": null
+  },
+  {
+   "id": "team.prepRemoved",
+   "artefact": "team",
+   "path": [
+    "dataPreparation",
+    "excludedPossible"
+   ],
+   "source": "SHAKHRIYOR · PYTHON",
+   "cls": "DERIVED",
+   "record": null
+  },
+  {
+   "id": "team.prepKept",
+   "artefact": "team",
+   "path": [
+    "dataPreparation",
+    "cleanSites"
+   ],
+   "source": "SHAKHRIYOR · PYTHON",
+   "cls": "DERIVED",
+   "record": null
+  },
+  {
+   "id": "team.prepGridPoints",
+   "artefact": "team",
+   "path": [
+    "dataPreparation",
+    "gridPoints"
+   ],
+   "source": "SHAKHRIYOR · PYTHON",
+   "cls": "DERIVED",
+   "record": null
+  },
+  {
+   "id": "team.prepCells",
+   "artefact": "team",
+   "path": [
+    "dataPreparation",
+    "cells"
+   ],
+   "source": "SHAKHRIYOR · PYTHON",
+   "cls": "DERIVED",
+   "record": null
+  },
+  {
+   "id": "team.prepMatchKm",
+   "artefact": "team",
+   "path": [
+    "dataPreparation",
+    "matchDistanceKm"
+   ],
+   "source": "SHAKHRIYOR · PYTHON",
+   "cls": "DERIVED",
+   "record": null
+  },
+  {
+   "id": "team.auditChecks",
+   "artefact": "team",
+   "path": [
+    "audit",
+    "checks"
+   ],
+   "source": "SARDORBEK · PYTHON",
+   "cls": "STATISTIC",
+   "record": null
+  },
+  {
+   "id": "team.auditPass",
+   "artefact": "team",
+   "path": [
+    "audit",
+    "pass"
+   ],
+   "source": "SARDORBEK · PYTHON",
+   "cls": "STATISTIC",
+   "record": null
+  },
+  {
+   "id": "team.auditInfo",
+   "artefact": "team",
+   "path": [
+    "audit",
+    "info"
+   ],
+   "source": "SARDORBEK · PYTHON",
+   "cls": "STATISTIC",
+   "record": null
+  },
+  {
+   "id": "team.auditFail",
+   "artefact": "team",
+   "path": [
+    "audit",
+    "fail"
+   ],
+   "source": "SARDORBEK · PYTHON",
+   "cls": "STATISTIC",
+   "record": null
+  },
+  {
+   "id": "team.auditStatus",
+   "artefact": "team",
+   "path": [
+    "audit",
+    "statusCounts"
+   ],
+   "source": "SARDORBEK · PYTHON",
+   "cls": "STATISTIC",
+   "record": null
+  },
+  {
+   "id": "team.auditList",
+   "artefact": "team",
+   "path": [
+    "audit",
+    "checkList"
+   ],
+   "source": "SARDORBEK · PYTHON",
+   "cls": "STATISTIC",
+   "record": null
+  },
+  {
+   "id": "team.exposureRows",
+   "artefact": "team",
+   "path": [
+    "exposureTwoWays",
+    "rows"
+   ],
+   "source": "SARDORBEK · WORLDPOP × SHAKEMAP",
+   "cls": "DERIVED",
+   "record": null
+  },
+  {
+   "id": "team.exposureTeam",
+   "artefact": "team",
+   "path": [
+    "exposureTwoWays",
+    "teamMmi7"
+   ],
+   "source": "SARDORBEK · WORLDPOP × SHAKEMAP",
+   "cls": "DERIVED",
+   "record": null
+  },
+  {
+   "id": "team.exposureApp",
+   "artefact": "team",
+   "path": [
+    "exposureTwoWays",
+    "appMmi7"
+   ],
+   "source": "SARDORBEK · WORLDPOP × SHAKEMAP",
+   "cls": "DERIVED",
+   "record": null
+  },
+  {
+   "id": "team.exposureVersion",
+   "artefact": "team",
+   "path": [
+    "exposureTwoWays",
+    "versionEffectMmi7"
+   ],
+   "source": "SARDORBEK · WORLDPOP × SHAKEMAP",
+   "cls": "DERIVED",
+   "record": null
+  },
+  {
+   "id": "team.exposureContour",
+   "artefact": "team",
+   "path": [
+    "exposureTwoWays",
+    "contourEffectMmi7"
+   ],
+   "source": "SARDORBEK · WORLDPOP × SHAKEMAP",
+   "cls": "DERIVED",
+   "record": null
+  },
+  {
+   "id": "team.h1Bands",
+   "artefact": "team",
+   "path": [
+    "h1",
+    "bands"
+   ],
+   "source": "AZIZ · PYTHON",
+   "cls": "STATISTIC",
+   "record": null
+  },
+  {
+   "id": "team.h1Chi",
+   "artefact": "team",
+   "path": [
+    "h1",
+    "chiSquare"
+   ],
+   "source": "AZIZ · PYTHON",
+   "cls": "STATISTIC",
+   "record": null
+  },
+  {
+   "id": "team.h1Cell",
+   "artefact": "team",
+   "path": [
+    "h1",
+    "cellLevel"
+   ],
+   "source": "AZIZ · PYTHON",
+   "cls": "STATISTIC",
+   "record": null
+  },
+  {
+   "id": "team.h1Thirds",
+   "artefact": "team",
+   "path": [
+    "h1",
+    "thirds"
+   ],
+   "source": "AZIZ · PYTHON",
+   "cls": "STATISTIC",
+   "record": null
+  },
+  {
+   "id": "team.h1Mixed",
+   "artefact": "team",
+   "path": [
+    "h1",
+    "mixed"
+   ],
+   "source": "AZIZ · PYTHON",
+   "cls": "STATISTIC",
+   "record": null
+  },
+  {
+   "id": "team.h1Cells",
+   "artefact": "team",
+   "path": [
+    "h1",
+    "cells"
+   ],
+   "source": "AZIZ · PYTHON",
+   "cls": "STATISTIC",
+   "record": null
+  },
+  {
+   "id": "team.h1Buildings",
+   "artefact": "team",
+   "path": [
+    "h1",
+    "buildings"
+   ],
+   "source": "AZIZ · PYTHON",
+   "cls": "STATISTIC",
+   "record": null
+  },
+  {
+   "id": "team.h1Verdict",
+   "artefact": "team",
+   "path": [
+    "h1",
+    "verdict"
+   ],
+   "source": "AZIZ · PYTHON",
+   "cls": "STATISTIC",
+   "record": null
+  },
+  {
+   "id": "team.mlSplit",
+   "artefact": "team",
+   "path": [
+    "classifier",
+    "split"
+   ],
+   "source": "AZIZBEK · PYTHON",
+   "cls": "MODEL_FIT",
+   "record": null
+  },
+  {
+   "id": "team.mlCv",
+   "artefact": "team",
+   "path": [
+    "classifier",
+    "crossValidation"
+   ],
+   "source": "AZIZBEK · PYTHON",
+   "cls": "MODEL_FIT",
+   "record": null
+  },
+  {
+   "id": "team.mlTest",
+   "artefact": "team",
+   "path": [
+    "classifier",
+    "test"
+   ],
+   "source": "AZIZBEK · PYTHON",
+   "cls": "MODEL_FIT",
+   "record": null
+  },
+  {
+   "id": "team.mlComparison",
+   "artefact": "team",
+   "path": [
+    "classifier",
+    "comparison"
+   ],
+   "source": "AZIZBEK · PYTHON",
+   "cls": "MODEL_FIT",
+   "record": null
+  },
+  {
+   "id": "team.mlRecall",
+   "artefact": "team",
+   "path": [
+    "classifier",
+    "test",
+    "recallPct"
+   ],
+   "source": "AZIZBEK · PYTHON",
+   "cls": "MODEL_FIT",
+   "record": null
+  },
+  {
+   "id": "team.mlImportance",
+   "artefact": "team",
+   "path": [
+    "classifier",
+    "importance"
+   ],
+   "source": "AZIZBEK · PYTHON",
+   "cls": "MODEL_FIT",
+   "record": null
+  },
+  {
+   "id": "team.mlIdentical",
+   "artefact": "team",
+   "path": [
+    "classifier",
+    "identicalInputs"
+   ],
+   "source": "AZIZBEK · PYTHON",
+   "cls": "MODEL_FIT",
+   "record": null
+  },
+  {
+   "id": "team.mlCells",
+   "artefact": "team",
+   "path": [
+    "classifier",
+    "cells"
+   ],
+   "source": "AZIZBEK · PYTHON",
+   "cls": "MODEL_FIT",
+   "record": null
+  },
+  {
+   "id": "team.junctions",
+   "artefact": "team",
+   "path": [
+    "supply",
+    "junctions"
+   ],
+   "source": "OSM 2015 · PYTHON",
+   "cls": "DERIVED",
+   "record": null
+  },
+  {
+   "id": "team.alternatives",
+   "artefact": "team",
+   "path": [
+    "supply",
+    "alternatives"
+   ],
+   "source": "OSM 2015 · PYTHON",
+   "cls": "DERIVED",
+   "record": null
+  },
+  {
+   "id": "team.networkNodes",
+   "artefact": "team",
+   "path": [
+    "supply",
+    "nodes"
+   ],
+   "source": "OSM 2015 · PYTHON",
+   "cls": "DERIVED",
+   "record": null
+  },
+  {
+   "id": "team.verify",
+   "artefact": "team",
+   "path": [
+    "verification"
+   ],
+   "source": "PYTHON RE-IMPLEMENTATION",
+   "cls": "STATISTIC",
+   "record": null
   }
  ]
 }

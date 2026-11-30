@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { BRIEFING_SCENES } from './index.js';
+import { BRIEFING_SCENES, LAYER_SCENES } from './index.js';
 import {
   RUNS,
   estimateRun,
@@ -27,6 +27,7 @@ const book = createFactBook({
   damagePopulation: load('nepal-2015-damage-population.json'),
   geometry: load('nepal-2015-briefing-geometry.json'),
   access: load('nepal-2015-health-access.json'),
+  team: load('nepal-2015-team-analyses.json'),
 });
 
 /** A `{ fact, path }` reference, resolved the way the stage resolves it. */
@@ -34,11 +35,11 @@ const factAt = ({ fact, path = [] }) =>
   path.reduce((value, key) => value?.[key], book.value(fact));
 
 test('every scene passes the pacing and phrasing lint', () => {
-  assert.deepEqual(lintTimeline(BRIEFING_SCENES), []);
+  assert.deepEqual(lintTimeline(LAYER_SCENES), []);
 });
 
 test('every technical note resolves against the artefacts', () => {
-  for (const scene of BRIEFING_SCENES)
+  for (const scene of LAYER_SCENES)
     for (const note of [
       scene.technical,
       ...scene.beats.map((beat) => beat.technical),
@@ -65,7 +66,7 @@ test('the six musical cues are played once each, at their moments, and nowhere e
 
 test('every template in every scene resolves against the artefacts', () => {
   const texts = [];
-  for (const scene of BRIEFING_SCENES) {
+  for (const scene of LAYER_SCENES) {
     for (const beat of scene.beats) {
       texts.push(beat.caption, beat.narration);
       for (const action of beat.actions) {
@@ -129,7 +130,7 @@ test('every template in every scene resolves against the artefacts', () => {
 });
 
 test('no number is typed into a caption or narration line', () => {
-  for (const scene of BRIEFING_SCENES) {
+  for (const scene of LAYER_SCENES) {
     for (const beat of scene.beats) {
       for (const text of [beat.caption, beat.narration]) {
         const bare = String(text ?? '').replace(/\{[^}]+\}/g, '');
@@ -148,7 +149,7 @@ test('narration never uses a display-only format: capitals and symbols are read 
   /* `list` gives "GORKHA · DHADING"; some voices spell capitals letter by letter. Narration uses `names`. */
   const DISPLAY =
     /\{[^}|]+\|(list|upper|mega2|kilo|pct1|dateShort|utcTime|kmFromMetres|shareToPct)\}/;
-  for (const scene of BRIEFING_SCENES)
+  for (const scene of LAYER_SCENES)
     for (const beat of scene.beats)
       assert.doesNotMatch(
         beat.narration ?? '',
@@ -159,7 +160,7 @@ test('narration never uses a display-only format: capitals and symbols are read 
 
 test('when the voice says a figure, the map or a chart is already showing it', () => {
   const late = [];
-  for (const scene of BRIEFING_SCENES)
+  for (const scene of LAYER_SCENES)
     scene.beats.forEach((beat, index) => {
       for (const cue of figureCues(scene, index))
         if (cue.shownAt === null || cue.shownAt > cue.spokenAt + 1500)

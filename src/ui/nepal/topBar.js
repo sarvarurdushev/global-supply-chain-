@@ -72,24 +72,20 @@ export function renderTopBar({
     h('div', { class: 'ndi-top__modes', role: 'group', 'aria-label': 'Mode' }, [
       modeButton('EXPLORE', MODE.EXPLORE, state?.mode, onMode),
       /*
-       * THREE BRIEFINGS. Each runs the same directed timeline at a different
-       * depth (see src/nepal/briefing): the executive three minutes, the six
-       * minutes a meeting slot allows, and the full analysis.
+       * THE LAYERS. The briefing is chosen by topic, not by length: LAYERS
+       * opens the picker (each layer: what it means, its scenes, its code),
+       * PLAY ALL plays every layer in turn. The timed 3 / 6 / full runs are
+       * still there behind ?run= for a presenter who asks for them.
        */
-      presentButton('3 MIN', 'three', {
-        title: 'Executive briefing — about 3 minutes',
+      presentButton('LAYERS', 'layers', {
+        title:
+          'Choose a layer of the analysis: data, earthquake, exposure, damage, roads, supply chain, health access…',
         state,
         presentLength,
         onMode,
       }),
-      presentButton('6 MIN', 'six', {
-        title: 'Briefing — about 6 minutes',
-        state,
-        presentLength,
-        onMode,
-      }),
-      presentButton('FULL', 'full', {
-        title: 'Full analysis briefing',
+      presentButton('PLAY ALL', 'all', {
+        title: 'Play every layer of the analysis in order',
         state,
         presentLength,
         onMode,

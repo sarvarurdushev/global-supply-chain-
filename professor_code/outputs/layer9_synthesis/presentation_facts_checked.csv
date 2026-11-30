@@ -109,3 +109,44 @@ geo.epicentreDistrict,"""Gorkha""",matches the app,layer9_synthesis/synthesis.py
 summary.shaking,"{""mmi"": 8.0, ""districts"": [""Dhading"", ""Gorkha"", ""Lamjung"", ""Nuwakot"", ""Rasuwa...",matches the app,layer9_synthesis/synthesis.py,summary/strongestShaking,USGS SHAKEMAP × COD-AB,DERIVED
 summary.damageAreas,"[""Manbu Area"", ""Daraudi valley"", ""Parkhalchaur""]",matches the app,layer9_synthesis/synthesis.py,summary/damageAreas,UNOSAT,OBSERVED
 summary.nga,"{""blockedRoads"": 179, ""bridgesOut"": 5, ""landslides"": 51}",matches the app,layer9_synthesis/synthesis.py,summary/ngaObservations,NGA,OBSERVED
+team.sourcesCount,16,matches the app,"export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",sources/count,SARDORBEK · PYTHON,STATISTIC
+team.sources,"[{""dataset"": ""Nepal Subnational Administrative Boundaries (COD-AB), ADM2"", ""p...",matches the app,"export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",sources/table,SARDORBEK · PYTHON,STATISTIC
+team.licences,"{""SHARE_ALIKE"": 6, ""NON_COMMERCIAL"": 4, ""OPEN"": 2, ""downloaded on demand, not...",matches the app,"export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",sources/byRedistribution,SARDORBEK · PYTHON,STATISTIC
+team.prepFunnel,"[{""step"": ""Published by UNOSAT"", ""sites"": 4583}, {""step"": ""Possible Damage, r...",matches the app,"export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",dataPreparation/funnel,SHAKHRIYOR · PYTHON,DERIVED
+team.prepRead,4583,matches the app,"export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",dataPreparation/originalSites,SHAKHRIYOR · PYTHON,DERIVED
+team.prepRemoved,95,matches the app,"export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",dataPreparation/excludedPossible,SHAKHRIYOR · PYTHON,DERIVED
+team.prepKept,4488,matches the app,"export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",dataPreparation/cleanSites,SHAKHRIYOR · PYTHON,DERIVED
+team.prepGridPoints,79765,matches the app,"export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",dataPreparation/gridPoints,SHAKHRIYOR · PYTHON,DERIVED
+team.prepCells,71,matches the app,"export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",dataPreparation/cells,SHAKHRIYOR · PYTHON,DERIVED
+team.prepMatchKm,"{""min"": 0.027, ""mean"": 1.167, ""max"": 2.437}",matches the app,"export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",dataPreparation/matchDistanceKm,SHAKHRIYOR · PYTHON,DERIVED
+team.auditChecks,36,matches the app,"export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",audit/checks,SARDORBEK · PYTHON,STATISTIC
+team.auditPass,28,matches the app,"export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",audit/pass,SARDORBEK · PYTHON,STATISTIC
+team.auditInfo,8,matches the app,"export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",audit/info,SARDORBEK · PYTHON,STATISTIC
+team.auditFail,0,matches the app,"export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",audit/fail,SARDORBEK · PYTHON,STATISTIC
+team.auditStatus,"{""PASS"": 28, ""INFO"": 8}",matches the app,"export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",audit/statusCounts,SARDORBEK · PYTHON,STATISTIC
+team.auditList,"[{""check_id"": 1, ""part"": ""A. damage"", ""check"": ""rows traced to UNOSAT_Damage_...",matches the app,"export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",audit/checkList,SARDORBEK · PYTHON,STATISTIC
+team.exposureRows,"[{""row"": ""A"", ""shakemap"": ""2017 grid"", ""population"": ""100 m"", ""lookup"": ""near...",matches the app,"export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",exposureTwoWays/rows,SARDORBEK · WORLDPOP × SHAKEMAP,DERIVED
+team.exposureTeam,5838922,matches the app,"export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",exposureTwoWays/teamMmi7,SARDORBEK · WORLDPOP × SHAKEMAP,DERIVED
+team.exposureApp,7453534,matches the app,"export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",exposureTwoWays/appMmi7,SARDORBEK · WORLDPOP × SHAKEMAP,DERIVED
+team.exposureVersion,1819056,matches the app,"export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",exposureTwoWays/versionEffectMmi7,SARDORBEK · WORLDPOP × SHAKEMAP,DERIVED
+team.exposureContour,-238450,matches the app,"export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",exposureTwoWays/contourEffectMmi7,SARDORBEK · WORLDPOP × SHAKEMAP,DERIVED
+team.h1Bands,"[{""band"": ""6.5-7.0"", ""moderate"": 29.3, ""severe"": 42.2, ""destroyed"": 28.4, ""bu...",matches the app,"export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",h1/bands,AZIZ · PYTHON,STATISTIC
+team.h1Chi,"{""statistic"": 218.1, ""p"": 9.5e-43, ""cramersV"": 0.156, ""trusted"": false, ""why""...",matches the app,"export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",h1/chiSquare,AZIZ · PYTHON,STATISTIC
+team.h1Cell,"[{""cells"": ""all cells"", ""n_cells"": 71, ""measure"": ""MMI"", ""rho"": 0.296, ""p"": 0...",matches the app,"export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",h1/cellLevel,AZIZ · PYTHON,STATISTIC
+team.h1Thirds,"[{""group"": ""weakest third"", ""cells"": 24, ""buildings"": 1556, ""mmiFrom"": 6.76, ...",matches the app,"export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",h1/thirds,AZIZ · PYTHON,STATISTIC
+team.h1Mixed,"{""mixedCells"": 63, ""cells"": 71, ""mixedBuildings"": 4472, ""mixedShare"": 99.6, ""...",matches the app,"export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",h1/mixed,AZIZ · PYTHON,STATISTIC
+team.h1Cells,71,matches the app,"export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",h1/cells,AZIZ · PYTHON,STATISTIC
+team.h1Buildings,4488,matches the app,"export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",h1/buildings,AZIZ · PYTHON,STATISTIC
+team.h1Verdict,"""partially supported""",matches the app,"export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",h1/verdict,AZIZ · PYTHON,STATISTIC
+team.mlSplit,"{""developmentBuildings"": 3262, ""developmentCells"": 56, ""testBuildings"": 1226,...",matches the app,"export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",classifier/split,AZIZBEK · PYTHON,MODEL_FIT
+team.mlCv,"{""dummyMean"": 0.1967, ""treeMean"": 0.2998, ""treeFolds"": [0.2313, 0.3176, 0.293...",matches the app,"export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",classifier/crossValidation,AZIZBEK · PYTHON,MODEL_FIT
+team.mlTest,"{""baselineAccuracy"": 0.5783, ""baselineMacroF1"": 0.2443, ""treeAccuracy"": 0.600...",matches the app,"export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",classifier/test,AZIZBEK · PYTHON,MODEL_FIT
+team.mlComparison,"[{""model"": ""Baseline, always the commonest class"", ""macroF1"": 0.2443}, {""mode...",matches the app,"export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",classifier/comparison,AZIZBEK · PYTHON,MODEL_FIT
+team.mlRecall,"{""Moderate Damage"": 14.6, ""Severe Damage"": 17.5, ""Destroyed"": 91.8}",matches the app,"export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",classifier/test/recallPct,AZIZBEK · PYTHON,MODEL_FIT
+team.mlImportance,"{""PGA"": 0.568, ""PGV"": 0.278, ""MMI"": 0.154}",matches the app,"export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",classifier/importance,AZIZBEK · PYTHON,MODEL_FIT
+team.mlIdentical,"{""combinations"": 56, ""mixedCombinations"": 49, ""buildingsInMixed"": 3247, ""inSa...",matches the app,"export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",classifier/identicalInputs,AZIZBEK · PYTHON,MODEL_FIT
+team.mlCells,"[{""cell"": ""cell_26620"", ""lon"": 84.60523, ""lat"": 28.19187, ""split"": ""test""}, {...",matches the app,"export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",classifier/cells,AZIZBEK · PYTHON,MODEL_FIT
+team.junctions,"[{""label"": ""Lalitpur 85.300 E 27.685 N"", ""district"": ""Lalitpur"", ""lon"": 85.30...",matches the app,"export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",supply/junctions,OSM 2015 · PYTHON,DERIVED
+team.alternatives,"{""k"": 4, ""routablePairs"": 9, ""pairsWithAlternativeBaseline"": 9, ""pairsThatLos...",matches the app,"export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",supply/alternatives,OSM 2015 · PYTHON,DERIVED
+team.networkNodes,2268,matches the app,"export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",supply/nodes,OSM 2015 · PYTHON,DERIVED
+team.verify,"{""checks"": [{""check"": ""layer1 earthquake sequence"", ""status"": ""PASS"", ""values...",matches the app,"export_for_app.py (the team's analyses, layers 0, 2, 4, 5, 7)",verification,PYTHON RE-IMPLEMENTATION,STATISTIC

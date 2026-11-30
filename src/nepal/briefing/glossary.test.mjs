@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { GLOSSARY, GLOSSARY_ORDER } from './glossary.js';
-import { BRIEFING_SCENES } from './scenes/index.js';
+import { LAYER_SCENES as BRIEFING_SCENES } from './scenes/index.js';
 import { GLOSSARY_PATH, renderGlossary } from '../../../scripts/generate-briefing-glossary.mjs';
 
 test('every term has both layers, and the order lists each term once', () => {

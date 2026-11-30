@@ -168,7 +168,13 @@ analysis artefact.
 ### SPEARMAN — Spearman rank correlation
 
 - **Plain:** Whether two rankings tend to go up together, from −1 to +1.
-- **Technical:** Pearson correlation of ranks; used in the methodology for rank stability under different weights. Not stated in the briefing.
+- **Technical:** Pearson correlation of ranks, ties sharing their average rank. Used for rank stability under different weights, and in the team’s H1 test: shaking against the destroyed share, each ShakeMap cell counted once.
+- **First explained:** glossary only (no beat shows it)
+
+### MACRO-F1 — Average F1 score across the classes
+
+- **Plain:** One score from 0 to 1 for how well a model gets every class right, with rare classes counting as much as common ones.
+- **Technical:** F1 = 2·precision·recall / (precision + recall) per class, averaged with equal weight; a model that always guesses the commonest class scores low.
 - **First explained:** glossary only (no beat shows it)
 
 ## Methods
@@ -190,6 +196,24 @@ analysis artefact.
 - **Plain:** The districts that no other district beats on every measure at once — a short list that needs no weighting choices.
 - **Technical:** A district is in the set if no other is at least as high on all three criteria (exposure, distance, disruption) and higher on one.
 - **First explained:** FULL ANALYSIS: 31 Rescue access pressure · pareto
+
+### HAVERSINE — Great-circle distance on the globe
+
+- **Plain:** The straight distance between two places measured over the curved surface of the Earth, not across a flat map.
+- **Technical:** d = 2R·asin(√(sin²(Δφ/2) + cos φ₁·cos φ₂·sin²(Δλ/2))), R = 6,371 km; used to give each UNOSAT site its nearest ShakeMap grid point.
+- **First explained:** glossary only (no beat shows it)
+
+### DECISION TREE — A classifier built from yes/no questions
+
+- **Plain:** A model that sorts each case with a chain of yes/no questions — “is the shaking above this value?” — until it reaches an answer.
+- **Technical:** scikit-learn DecisionTreeClassifier, depth 7, at least 10 sites per leaf, chosen by grouped cross-validation and frozen before the final test.
+- **First explained:** glossary only (no beat shows it)
+
+### BETWEENNESS — Betweenness centrality of a junction
+
+- **Plain:** How often a junction lies on the shortest route between two other places: the higher it is, the more the network depends on it.
+- **Technical:** Brandes’ algorithm on the 2015 main-road graph, hop count, directed, normalised by (n − 1)(n − 2).
+- **First explained:** glossary only (no beat shows it)
 
 ### SPATIAL ASSOCIATION — Things found near each other
 

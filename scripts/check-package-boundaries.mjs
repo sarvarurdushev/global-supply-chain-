@@ -48,6 +48,27 @@ export async function checkPackageBoundaries(root) {
       throw new Error(`Invalid package boundary: ${name}`);
     }
     const allowed = new Set();
+    /*
+     * A content directory is owned whole: the files under it are bundled as
+     * text or asset URLs (Vite `import.meta.glob`), not as code that imports
+     * anything, so listing each one would only make adding a file a chore.
+     */
+    const contentRoots = [];
+    for (const directory of group.contentDirectories ?? []) {
+      if (
+        typeof directory !== 'string' ||
+        path.isAbsolute(directory) ||
+        directory.includes('\\') ||
+        directory.split('/').includes('..')
+      ) {
+        throw new Error(
+          `Boundary content directories must be repository paths: ${name}`,
+        );
+      }
+      contentRoots.push(
+        `${normalizePath(await realpath(path.join(root, directory)))}/`,
+      );
+    }
     for (const module of group.modules) {
       if (
         typeof module !== 'string' ||
@@ -118,7 +139,10 @@ export async function checkPackageBoundaries(root) {
              * boundary config, and the suffixed one cannot be `realpath`ed.
              */
             const id = stripViteQuery(info.id);
-            if (!allowed.has(id)) {
+            if (
+              !allowed.has(id) &&
+              !contentRoots.some((dir) => id.startsWith(dir))
+            ) {
               throw new Error(
                 `Package boundary ${name} imports an unowned module: ${path.relative(root, id)}`,
               );

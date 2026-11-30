@@ -124,7 +124,7 @@ export function createNepalExperience({
    * mount (which owns the runner) reads it; switching run while already
    * presenting is not a mode change, so it is announced as one explicitly.
    */
-  let presentLength = 'six';
+  let presentLength = 'layers';
 
   /*
    * What the current presentation beat stages: `panel` picks how much of a
@@ -142,7 +142,7 @@ export function createNepalExperience({
   let mapSuspended = false;
   const liveFocus = () =>
     investigation.state.mode === MODE.PRESENT ? beatFocus : null;
-  function requestMode(mode, { length = 'six' } = {}) {
+  function requestMode(mode, { length = 'layers' } = {}) {
     const lengthChanged = mode === MODE.PRESENT && length !== presentLength;
     if (mode === MODE.PRESENT) presentLength = length;
     const already = investigation.state.mode === mode;
