@@ -1,0 +1,601 @@
+{
+ "results": {
+  "populationNearObservedDamage": {
+   "bands": [
+    {
+     "withinMetres": 500,
+     "people": 169387,
+     "cells": 414,
+     "cumulative": true
+    },
+    {
+     "withinMetres": 1000,
+     "people": 250510,
+     "cells": 725,
+     "cumulative": true
+    },
+    {
+     "withinMetres": 2000,
+     "people": 361150,
+     "cells": 1182,
+     "cumulative": true
+    },
+    {
+     "withinMetres": 5000,
+     "people": 784796,
+     "cells": 2547,
+     "cumulative": true
+    },
+    {
+     "withinMetres": 10000,
+     "people": 2644051,
+     "cells": 4857,
+     "cumulative": true
+    }
+   ],
+   "populationBeyondFurthestBand": 24366518,
+   "populationTotalConsidered": 27010569,
+   "cellsWithinFurthestBand": 4857,
+   "rounded": [
+    {
+     "withinMetres": 500,
+     "people": 169387,
+     "rounded": "169,000",
+     "statement": "169,000 people lived in ~1 km modelled population cells whose centre lies within 500 m of an observed damage point."
+    },
+    {
+     "withinMetres": 1000,
+     "people": 250510,
+     "rounded": "251,000",
+     "statement": "251,000 people lived in ~1 km modelled population cells whose centre lies within 1000 m of an observed damage point."
+    },
+    {
+     "withinMetres": 2000,
+     "people": 361150,
+     "rounded": "361,000",
+     "statement": "361,000 people lived in ~1 km modelled population cells whose centre lies within 2000 m of an observed damage point."
+    },
+    {
+     "withinMetres": 5000,
+     "people": 784796,
+     "rounded": "785,000",
+     "statement": "785,000 people lived in ~1 km modelled population cells whose centre lies within 5000 m of an observed damage point."
+    },
+    {
+     "withinMetres": 10000,
+     "people": 2644051,
+     "rounded": "2.64 million",
+     "statement": "2.64 million people lived in ~1 km modelled population cells whose centre lies within 10000 m of an observed damage point."
+    }
+   ]
+  },
+  "concentration": {
+   "universe": {
+    "districts": [
+     "Bhaktapur",
+     "Chitawan",
+     "Dhading",
+     "Gorkha",
+     "Kathmandu",
+     "Kavrepalanchok",
+     "Lalitpur",
+     "Lamjung",
+     "Tanahu"
+    ],
+    "cells": 16501,
+    "population": 5318929,
+    "damagePointsInside": 4572
+   },
+   "populationGini": 0.835972278891014,
+   "damageGini": 0.9909979474188659,
+   "moreConcentrated": "OBSERVED_DAMAGE",
+   "populationCurve": {
+    "units": 16501,
+    "total": 5318929.199999972,
+    "points": [
+     {
+      "share": 0.25,
+      "units": 45,
+      "unitShare": 0.0027271074480334527,
+      "cumulative": 1333308.8999999997
+     },
+     {
+      "share": 0.5,
+      "units": 153,
+      "unitShare": 0.00927216532331374,
+      "cumulative": 2661856.9
+     },
+     {
+      "share": 0.8,
+      "units": 1935,
+      "unitShare": 0.11726562026543846,
+      "cumulative": 4255203.399999993
+     },
+     {
+      "share": 0.9,
+      "units": 4990,
+      "unitShare": 0.30240591479304285,
+      "cumulative": 4787149.099999999
+     }
+    ],
+    "topUnitShare": 0.006816240381616696
+   },
+   "damageCurve": {
+    "units": 16501,
+    "total": 4572,
+    "points": [
+     {
+      "share": 0.25,
+      "units": 9,
+      "unitShare": 0.0005454214896066905,
+      "cumulative": 1158
+     },
+     {
+      "share": 0.5,
+      "units": 40,
+      "unitShare": 0.002424095509363069,
+      "cumulative": 2305
+     },
+     {
+      "share": 0.8,
+      "units": 136,
+      "unitShare": 0.008241924731834434,
+      "cumulative": 3665
+     },
+     {
+      "share": 0.9,
+      "units": 205,
+      "unitShare": 0.012423489485485727,
+      "cumulative": 4119
+     }
+    ],
+    "topUnitShare": 0.06342957130358705
+   },
+   "spearmanPopulationVsDamage": 0.12211935857872454
+  },
+  "quadrants": {
+   "byPresence": {
+    "cellsAnalysed": 16501,
+    "populationThreshold": 72.8,
+    "damageThreshold": 1,
+    "quadrants": {
+     "HIGH_POPULATION_HIGH_DAMAGE": {
+      "cells": 350,
+      "people": 162214,
+      "damagePoints": 3666,
+      "examples": [
+       {
+        "lon": 85.4646,
+        "lat": 27.7263,
+        "people": 2391,
+        "damage": 207,
+        "district": "Kathmandu"
+       },
+       {
+        "lon": 85.4312,
+        "lat": 27.6679,
+        "people": 10635,
+        "damage": 149,
+        "district": "Bhaktapur"
+       },
+       {
+        "lon": 85.4396,
+        "lat": 27.6763,
+        "people": 11878,
+        "damage": 120,
+        "district": "Bhaktapur"
+       },
+       {
+        "lon": 85.4646,
+        "lat": 27.7346,
+        "people": 2075,
+        "damage": 93,
+        "district": "Kathmandu"
+       },
+       {
+        "lon": 85.4312,
+        "lat": 27.6763,
+        "people": 11579,
+        "damage": 89,
+        "district": "Bhaktapur"
+       }
+      ]
+     },
+     "HIGH_POPULATION_LOW_DAMAGE": {
+      "cells": 7907,
+      "people": 4939366,
+      "damagePoints": 0,
+      "examples": [
+       {
+        "lon": 85.3146,
+        "lat": 27.7346,
+        "people": 36255,
+        "damage": 0,
+        "district": "Kathmandu"
+       },
+       {
+        "lon": 85.3396,
+        "lat": 27.7263,
+        "people": 36046,
+        "damage": 0,
+        "district": "Kathmandu"
+       },
+       {
+        "lon": 85.3396,
+        "lat": 27.7346,
+        "people": 35044,
+        "damage": 0,
+        "district": "Kathmandu"
+       },
+       {
+        "lon": 85.3312,
+        "lat": 27.7179,
+        "people": 34579,
+        "damage": 0,
+        "district": "Kathmandu"
+       },
+       {
+        "lon": 85.3229,
+        "lat": 27.7429,
+        "people": 33933,
+        "damage": 0,
+        "district": "Kathmandu"
+       }
+      ]
+     },
+     "LOW_POPULATION_HIGH_DAMAGE": {
+      "cells": 63,
+      "people": 3355,
+      "damagePoints": 906,
+      "examples": [
+       {
+        "lon": 84.7229,
+        "lat": 28.1679,
+        "people": 54,
+        "damage": 290,
+        "district": "Gorkha"
+       },
+       {
+        "lon": 84.7312,
+        "lat": 28.1346,
+        "people": 62,
+        "damage": 63,
+        "district": "Gorkha"
+       },
+       {
+        "lon": 84.8229,
+        "lat": 28.1096,
+        "people": 48,
+        "damage": 50,
+        "district": "Gorkha"
+       },
+       {
+        "lon": 84.7312,
+        "lat": 28.1513,
+        "people": 36,
+        "damage": 45,
+        "district": "Gorkha"
+       },
+       {
+        "lon": 84.7229,
+        "lat": 28.1763,
+        "people": 53,
+        "damage": 32,
+        "district": "Gorkha"
+       }
+      ]
+     },
+     "LOW_POPULATION_LOW_DAMAGE": {
+      "cells": 8181,
+      "people": 213995,
+      "damagePoints": 0,
+      "examples": [
+       {
+        "lon": 84.2146,
+        "lat": 27.9429,
+        "people": 73,
+        "damage": 0,
+        "district": "Tanahu"
+       },
+       {
+        "lon": 84.3812,
+        "lat": 27.8763,
+        "people": 73,
+        "damage": 0,
+        "district": "Tanahu"
+       },
+       {
+        "lon": 84.7646,
+        "lat": 27.7846,
+        "people": 73,
+        "damage": 0,
+        "district": "Dhading"
+       },
+       {
+        "lon": 85.6812,
+        "lat": 27.6513,
+        "people": 73,
+        "damage": 0,
+        "district": "Kavrepalanchok"
+       },
+       {
+        "lon": 85.7812,
+        "lat": 27.5763,
+        "people": 73,
+        "damage": 0,
+        "district": "Kavrepalanchok"
+       }
+      ]
+     }
+    }
+   },
+   "byConcentration": {
+    "cellsAnalysed": 16501,
+    "populationThreshold": 72.8,
+    "damageThreshold": 5,
+    "quadrants": {
+     "HIGH_POPULATION_HIGH_DAMAGE": {
+      "cells": 177,
+      "people": 112737,
+      "damagePoints": 3294,
+      "examples": [
+       {
+        "lon": 85.4646,
+        "lat": 27.7263,
+        "people": 2391,
+        "damage": 207,
+        "district": "Kathmandu"
+       },
+       {
+        "lon": 85.4312,
+        "lat": 27.6679,
+        "people": 10635,
+        "damage": 149,
+        "district": "Bhaktapur"
+       },
+       {
+        "lon": 85.4396,
+        "lat": 27.6763,
+        "people": 11878,
+        "damage": 120,
+        "district": "Bhaktapur"
+       },
+       {
+        "lon": 85.4646,
+        "lat": 27.7346,
+        "people": 2075,
+        "damage": 93,
+        "district": "Kathmandu"
+       },
+       {
+        "lon": 85.4312,
+        "lat": 27.6763,
+        "people": 11579,
+        "damage": 89,
+        "district": "Bhaktapur"
+       }
+      ]
+     },
+     "HIGH_POPULATION_LOW_DAMAGE": {
+      "cells": 8080,
+      "people": 4988843,
+      "damagePoints": 372,
+      "examples": [
+       {
+        "lon": 85.5146,
+        "lat": 27.6346,
+        "people": 1990,
+        "damage": 4,
+        "district": "Kavrepalanchok"
+       },
+       {
+        "lon": 84.6396,
+        "lat": 27.8596,
+        "people": 524,
+        "damage": 4,
+        "district": "Chitawan"
+       },
+       {
+        "lon": 85.5062,
+        "lat": 27.6263,
+        "people": 354,
+        "damage": 4,
+        "district": "Kavrepalanchok"
+       },
+       {
+        "lon": 84.4562,
+        "lat": 28.0346,
+        "people": 317,
+        "damage": 4,
+        "district": "Tanahu"
+       },
+       {
+        "lon": 84.8146,
+        "lat": 28.0679,
+        "people": 266,
+        "damage": 4,
+        "district": "Gorkha"
+       }
+      ]
+     },
+     "LOW_POPULATION_HIGH_DAMAGE": {
+      "cells": 33,
+      "people": 1851,
+      "damagePoints": 850,
+      "examples": [
+       {
+        "lon": 84.7229,
+        "lat": 28.1679,
+        "people": 54,
+        "damage": 290,
+        "district": "Gorkha"
+       },
+       {
+        "lon": 84.7312,
+        "lat": 28.1346,
+        "people": 62,
+        "damage": 63,
+        "district": "Gorkha"
+       },
+       {
+        "lon": 84.8229,
+        "lat": 28.1096,
+        "people": 48,
+        "damage": 50,
+        "district": "Gorkha"
+       },
+       {
+        "lon": 84.7312,
+        "lat": 28.1513,
+        "people": 36,
+        "damage": 45,
+        "district": "Gorkha"
+       },
+       {
+        "lon": 84.7229,
+        "lat": 28.1763,
+        "people": 53,
+        "damage": 32,
+        "district": "Gorkha"
+       }
+      ]
+     },
+     "LOW_POPULATION_LOW_DAMAGE": {
+      "cells": 8211,
+      "people": 215499,
+      "damagePoints": 56,
+      "examples": [
+       {
+        "lon": 85.4646,
+        "lat": 27.6179,
+        "people": 71,
+        "damage": 4,
+        "district": "Kavrepalanchok"
+       },
+       {
+        "lon": 85.4312,
+        "lat": 27.5929,
+        "people": 59,
+        "damage": 4,
+        "district": "Kavrepalanchok"
+       },
+       {
+        "lon": 85.4146,
+        "lat": 27.6013,
+        "people": 58,
+        "damage": 4,
+        "district": "Kavrepalanchok"
+       },
+       {
+        "lon": 84.7229,
+        "lat": 28.1513,
+        "people": 46,
+        "damage": 4,
+        "district": "Gorkha"
+       },
+       {
+        "lon": 84.8396,
+        "lat": 28.1263,
+        "people": 42,
+        "damage": 4,
+        "district": "Gorkha"
+       }
+      ]
+     }
+    }
+   }
+  },
+  "byDistrict": [
+   {
+    "district": "Gorkha",
+    "cells": 4786,
+    "cellsWithObservedDamage": 151,
+    "shareOfCellsWithObservedDamage": 3.2,
+    "population": 234076,
+    "populationInCellsWithObservedDamage": 20552,
+    "damagePoints": 1781,
+    "damagePointsPerThousandPeople": 7.61
+   },
+   {
+    "district": "Dhading",
+    "cells": 2514,
+    "cellsWithObservedDamage": 94,
+    "shareOfCellsWithObservedDamage": 3.7,
+    "population": 295045,
+    "populationInCellsWithObservedDamage": 18340,
+    "damagePoints": 984,
+    "damagePointsPerThousandPeople": 3.34
+   },
+   {
+    "district": "Bhaktapur",
+    "cells": 164,
+    "cellsWithObservedDamage": 11,
+    "shareOfCellsWithObservedDamage": 6.7,
+    "population": 330195,
+    "populationInCellsWithObservedDamage": 84950,
+    "damagePoints": 458,
+    "damagePointsPerThousandPeople": 1.39
+   },
+   {
+    "district": "Lamjung",
+    "cells": 2191,
+    "cellsWithObservedDamage": 55,
+    "shareOfCellsWithObservedDamage": 2.5,
+    "population": 143496,
+    "populationInCellsWithObservedDamage": 14594,
+    "damagePoints": 423,
+    "damagePointsPerThousandPeople": 2.95
+   },
+   {
+    "district": "Kavrepalanchok",
+    "cells": 1835,
+    "cellsWithObservedDamage": 63,
+    "shareOfCellsWithObservedDamage": 3.4,
+    "population": 222171,
+    "populationInCellsWithObservedDamage": 15863,
+    "damagePoints": 421,
+    "damagePointsPerThousandPeople": 1.89
+   },
+   {
+    "district": "Kathmandu",
+    "cells": 547,
+    "cellsWithObservedDamage": 2,
+    "shareOfCellsWithObservedDamage": 0.4,
+    "population": 2779012,
+    "populationInCellsWithObservedDamage": 4466,
+    "damagePoints": 300,
+    "damagePointsPerThousandPeople": 0.11
+   },
+   {
+    "district": "Tanahu",
+    "cells": 2079,
+    "cellsWithObservedDamage": 25,
+    "shareOfCellsWithObservedDamage": 1.2,
+    "population": 286655,
+    "populationInCellsWithObservedDamage": 3833,
+    "damagePoints": 94,
+    "damagePointsPerThousandPeople": 0.33
+   },
+   {
+    "district": "Lalitpur",
+    "cells": 520,
+    "cellsWithObservedDamage": 7,
+    "shareOfCellsWithObservedDamage": 1.3,
+    "population": 475235,
+    "populationInCellsWithObservedDamage": 781,
+    "damagePoints": 72,
+    "damagePointsPerThousandPeople": 0.15
+   },
+   {
+    "district": "Chitawan",
+    "cells": 1865,
+    "cellsWithObservedDamage": 5,
+    "shareOfCellsWithObservedDamage": 0.3,
+    "population": 553044,
+    "populationInCellsWithObservedDamage": 2190,
+    "damagePoints": 39,
+    "damagePointsPerThousandPeople": 0.07
+   }
+  ]
+ }
+}

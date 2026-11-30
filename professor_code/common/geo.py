@@ -103,6 +103,17 @@ def ring_area_sq_metres(ring):
     return abs(np.sum(np.roll(e, 1) * n - e * np.roll(n, 1)) / 2)
 
 
+def polygon_area_sq_metres(geometry):
+    """Area of a GeoJSON Polygon or MultiPolygon in square metres (holes subtracted)."""
+    polygons = [geometry["coordinates"]] if geometry["type"] == "Polygon" else geometry["coordinates"]
+    total = 0.0
+    for rings in polygons:
+        for i, ring in enumerate(rings):
+            area = ring_area_sq_metres(ring)
+            total += area if i == 0 else -area
+    return total
+
+
 def distance_to_polygon_degrees(lon, lat, geometry):
     """Shortest distance (in degrees) from one point to a polygon's edges.
 

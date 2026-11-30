@@ -1,0 +1,3101 @@
+{
+ "results": {
+  "intensity": {
+   "bands": [
+    {
+     "mmi": 4.5,
+     "meaning": {
+      "roman": "IV-V",
+      "perceived": "Light to moderate",
+      "damage": "None to very light"
+     },
+     "populationInBand": 1916035,
+     "populationAtOrAbove": 20846924
+    },
+    {
+     "mmi": 5,
+     "meaning": {
+      "roman": "V",
+      "perceived": "Moderate",
+      "damage": "Very light"
+     },
+     "populationInBand": 3021948,
+     "populationAtOrAbove": 18930889
+    },
+    {
+     "mmi": 5.5,
+     "meaning": {
+      "roman": "V-VI",
+      "perceived": "Moderate to strong",
+      "damage": "Very light to light"
+     },
+     "populationInBand": 2073423,
+     "populationAtOrAbove": 15908941
+    },
+    {
+     "mmi": 6,
+     "meaning": {
+      "roman": "VI",
+      "perceived": "Strong",
+      "damage": "Light — the lowest intensity at which damage occurs at all"
+     },
+     "populationInBand": 2146812,
+     "populationAtOrAbove": 13835518
+    },
+    {
+     "mmi": 6.5,
+     "meaning": {
+      "roman": "VI-VII",
+      "perceived": "Strong to very strong",
+      "damage": "Light to moderate"
+     },
+     "populationInBand": 4235172,
+     "populationAtOrAbove": 11688706
+    },
+    {
+     "mmi": 7,
+     "meaning": {
+      "roman": "VII",
+      "perceived": "Very strong",
+      "damage": "Moderate — general in poorly built structures"
+     },
+     "populationInBand": 6021640,
+     "populationAtOrAbove": 7453534
+    },
+    {
+     "mmi": 7.5,
+     "meaning": {
+      "roman": "VII-VIII",
+      "perceived": "Very strong to severe",
+      "damage": "Moderate to heavy"
+     },
+     "populationInBand": 1196778,
+     "populationAtOrAbove": 1431894
+    },
+    {
+     "mmi": 8,
+     "meaning": {
+      "roman": "VIII",
+      "perceived": "Severe",
+      "damage": "Heavy — considerable in ordinary buildings, partial collapse"
+     },
+     "populationInBand": 235116,
+     "populationAtOrAbove": 235116
+    }
+   ],
+   "populationOutsideAllContours": 6163645,
+   "totalPopulationConsidered": 27010569
+  },
+  "thresholdSensitivity": [
+   {
+    "threshold": 4.5,
+    "roman": "IV-V",
+    "damageAtThisIntensity": "None to very light",
+    "exposedPopulation": 20846924,
+    "shareOfConsidered": 77.18
+   },
+   {
+    "threshold": 5,
+    "roman": "V",
+    "damageAtThisIntensity": "Very light",
+    "exposedPopulation": 18930889,
+    "shareOfConsidered": 70.09
+   },
+   {
+    "threshold": 5.5,
+    "roman": "V-VI",
+    "damageAtThisIntensity": "Very light to light",
+    "exposedPopulation": 15908941,
+    "shareOfConsidered": 58.9
+   },
+   {
+    "threshold": 6,
+    "roman": "VI",
+    "damageAtThisIntensity": "Light — the lowest intensity at which damage occurs at all",
+    "exposedPopulation": 13835518,
+    "shareOfConsidered": 51.22
+   },
+   {
+    "threshold": 6.5,
+    "roman": "VI-VII",
+    "damageAtThisIntensity": "Light to moderate",
+    "exposedPopulation": 11688706,
+    "shareOfConsidered": 43.27
+   },
+   {
+    "threshold": 7,
+    "roman": "VII",
+    "damageAtThisIntensity": "Moderate — general in poorly built structures",
+    "exposedPopulation": 7453534,
+    "shareOfConsidered": 27.59
+   },
+   {
+    "threshold": 7.5,
+    "roman": "VII-VIII",
+    "damageAtThisIntensity": "Moderate to heavy",
+    "exposedPopulation": 1431894,
+    "shareOfConsidered": 5.3
+   },
+   {
+    "threshold": 8,
+    "roman": "VIII",
+    "damageAtThisIntensity": "Heavy — considerable in ordinary buildings, partial collapse",
+    "exposedPopulation": 235116,
+    "shareOfConsidered": 0.87
+   }
+  ],
+  "thresholdCurve": [
+   {
+    "threshold": 4.5,
+    "roman": "IV-V",
+    "definition": "Population whose ~819 m cell centre lies inside the closed MMI IV-V contour. USGS describe this intensity as: perceived Light to moderate, damage None to very light.",
+    "exposedPopulationExact": 20846924,
+    "exposedPopulationRounded": "20.85 million",
+    "populationInThisBandOnly": 1916035,
+    "shareOfConsideredPercent": 77.2,
+    "statement": "20.85 million people were geographically exposed to modelled shaking of MMI IV-V or greater"
+   },
+   {
+    "threshold": 5,
+    "roman": "V",
+    "definition": "Population whose ~819 m cell centre lies inside the closed MMI V contour. USGS describe this intensity as: perceived Moderate, damage Very light.",
+    "exposedPopulationExact": 18930889,
+    "exposedPopulationRounded": "18.93 million",
+    "populationInThisBandOnly": 3021948,
+    "shareOfConsideredPercent": 70.1,
+    "statement": "18.93 million people were geographically exposed to modelled shaking of MMI V or greater"
+   },
+   {
+    "threshold": 5.5,
+    "roman": "V-VI",
+    "definition": "Population whose ~819 m cell centre lies inside the closed MMI V-VI contour. USGS describe this intensity as: perceived Moderate to strong, damage Very light to light.",
+    "exposedPopulationExact": 15908941,
+    "exposedPopulationRounded": "15.91 million",
+    "populationInThisBandOnly": 2073423,
+    "shareOfConsideredPercent": 58.9,
+    "statement": "15.91 million people were geographically exposed to modelled shaking of MMI V-VI or greater"
+   },
+   {
+    "threshold": 6,
+    "roman": "VI",
+    "definition": "Population whose ~819 m cell centre lies inside the closed MMI VI contour. USGS describe this intensity as: perceived Strong, damage Light — the lowest intensity at which damage occurs at all.",
+    "exposedPopulationExact": 13835518,
+    "exposedPopulationRounded": "13.84 million",
+    "populationInThisBandOnly": 2146812,
+    "shareOfConsideredPercent": 51.2,
+    "statement": "13.84 million people were geographically exposed to modelled shaking of MMI VI or greater"
+   },
+   {
+    "threshold": 6.5,
+    "roman": "VI-VII",
+    "definition": "Population whose ~819 m cell centre lies inside the closed MMI VI-VII contour. USGS describe this intensity as: perceived Strong to very strong, damage Light to moderate.",
+    "exposedPopulationExact": 11688706,
+    "exposedPopulationRounded": "11.69 million",
+    "populationInThisBandOnly": 4235172,
+    "shareOfConsideredPercent": 43.3,
+    "statement": "11.69 million people were geographically exposed to modelled shaking of MMI VI-VII or greater"
+   },
+   {
+    "threshold": 7,
+    "roman": "VII",
+    "definition": "Population whose ~819 m cell centre lies inside the closed MMI VII contour. USGS describe this intensity as: perceived Very strong, damage Moderate — general in poorly built structures.",
+    "exposedPopulationExact": 7453534,
+    "exposedPopulationRounded": "7.45 million",
+    "populationInThisBandOnly": 6021640,
+    "shareOfConsideredPercent": 27.6,
+    "statement": "7.45 million people were geographically exposed to modelled shaking of MMI VII or greater"
+   },
+   {
+    "threshold": 7.5,
+    "roman": "VII-VIII",
+    "definition": "Population whose ~819 m cell centre lies inside the closed MMI VII-VIII contour. USGS describe this intensity as: perceived Very strong to severe, damage Moderate to heavy.",
+    "exposedPopulationExact": 1431894,
+    "exposedPopulationRounded": "1.43 million",
+    "populationInThisBandOnly": 1196778,
+    "shareOfConsideredPercent": 5.3,
+    "statement": "1.43 million people were geographically exposed to modelled shaking of MMI VII-VIII or greater"
+   },
+   {
+    "threshold": 8,
+    "roman": "VIII",
+    "definition": "Population whose ~819 m cell centre lies inside the closed MMI VIII contour. USGS describe this intensity as: perceived Severe, damage Heavy — considerable in ordinary buildings, partial collapse.",
+    "exposedPopulationExact": 235116,
+    "exposedPopulationRounded": "235,000",
+    "populationInThisBandOnly": 235116,
+    "shareOfConsideredPercent": 0.9,
+    "statement": "235,000 people were geographically exposed to modelled shaking of MMI VIII or greater"
+   }
+  ],
+  "populationIntensityQuadrants": {
+   "parameters": {
+    "intensityThreshold": 6,
+    "densityQuantile": 0.75,
+    "densityCutPeoplePerCell": 134.1,
+    "populatedCells": 177679
+   },
+   "quadrants": [
+    {
+     "id": "HIGH_INTENSITY_HIGH_DENSITY",
+     "label": "High shaking, high density",
+     "meaning": "Where the most people met the strongest shaking. The first place to look, and the place a single figure hides.",
+     "cells": 18788,
+     "people": 11834041,
+     "maxMmi": 8.0,
+     "densestCellPeople": 36255.1,
+     "densestCellAt": [
+      85.3146,
+      27.7346
+     ],
+     "shareOfPopulationPercent": 43.8
+    },
+    {
+     "id": "HIGH_INTENSITY_LOW_DENSITY",
+     "label": "High shaking, low density",
+     "meaning": "Severe shaking over few people. Small absolute numbers, and often the hardest ground to reach.",
+     "cells": 42673,
+     "people": 2001478,
+     "maxMmi": 8.0,
+     "densestCellPeople": 134.0,
+     "densestCellAt": [
+      83.8812,
+      28.1596
+     ],
+     "shareOfPopulationPercent": 7.4
+    },
+    {
+     "id": "LOW_INTENSITY_HIGH_DENSITY",
+     "label": "Low shaking, high density",
+     "meaning": "Many people, little shaking. Large absolute populations that a threshold-based exposure figure correctly excludes.",
+     "cells": 25667,
+     "people": 9467957,
+     "maxMmi": 5.5,
+     "densestCellPeople": 23958.6,
+     "densestCellAt": [
+      87.2812,
+      26.5679
+     ],
+     "shareOfPopulationPercent": 35.1
+    },
+    {
+     "id": "LOW_INTENSITY_LOW_DENSITY",
+     "label": "Low shaking, low density",
+     "meaning": "The remainder of the country.",
+     "cells": 90551,
+     "people": 3707094,
+     "maxMmi": 5.5,
+     "densestCellPeople": 134.0,
+     "densestCellAt": [
+      80.4896,
+      29.7263
+     ],
+     "shareOfPopulationPercent": 13.7
+    }
+   ],
+   "totalPopulationClassified": 27010569
+  },
+  "exposureAtHeadlineThreshold": {
+   "threshold": 6,
+   "fillToleranceKm": 20,
+   "filledByNearestDistrict": {
+    "people": 119471,
+    "cells": 1248,
+    "shareOfTotalPercent": 0.44
+   },
+   "districts": [
+    {
+     "district": "Kathmandu",
+     "districtKey": "kathmandu",
+     "areaSqKm": 413.62,
+     "population": 2779012,
+     "exposed": 2779012,
+     "maxMmi": 7.5,
+     "cells": 547,
+     "exposedPercent": 100.0,
+     "populationDensityPerSqKm": 6718.8,
+     "filledCells": 0,
+     "filledPeople": 0
+    },
+    {
+     "district": "Parsa",
+     "districtKey": "parsa",
+     "areaSqKm": 1407.71,
+     "population": 896158,
+     "exposed": 896158,
+     "maxMmi": 7.0,
+     "cells": 1129,
+     "exposedPercent": 100.0,
+     "populationDensityPerSqKm": 636.6,
+     "filledCells": 48,
+     "filledPeople": 6436
+    },
+    {
+     "district": "Siraha",
+     "districtKey": "siraha",
+     "areaSqKm": 1138.11,
+     "population": 753897,
+     "exposed": 748962,
+     "maxMmi": 6.5,
+     "cells": 1510,
+     "exposedPercent": 99.35,
+     "populationDensityPerSqKm": 662.4,
+     "filledCells": 24,
+     "filledPeople": 5283
+    },
+    {
+     "district": "Sarlahi",
+     "districtKey": "sarlahi",
+     "areaSqKm": 1263.17,
+     "population": 730125,
+     "exposed": 730125,
+     "maxMmi": 7.5,
+     "cells": 1681,
+     "exposedPercent": 100.0,
+     "populationDensityPerSqKm": 578.0,
+     "filledCells": 32,
+     "filledPeople": 8626
+    },
+    {
+     "district": "Dhanusa",
+     "districtKey": "dhanusa",
+     "areaSqKm": 1187.77,
+     "population": 701731,
+     "exposed": 701731,
+     "maxMmi": 7.0,
+     "cells": 1592,
+     "exposedPercent": 100.0,
+     "populationDensityPerSqKm": 590.8,
+     "filledCells": 36,
+     "filledPeople": 13715
+    },
+    {
+     "district": "Rautahat",
+     "districtKey": "rautahat",
+     "areaSqKm": 1037.74,
+     "population": 663222,
+     "exposed": 663222,
+     "maxMmi": 7.0,
+     "cells": 1376,
+     "exposedPercent": 100.0,
+     "populationDensityPerSqKm": 639.1,
+     "filledCells": 20,
+     "filledPeople": 4975
+    },
+    {
+     "district": "Bara",
+     "districtKey": "bara",
+     "areaSqKm": 1273.1,
+     "population": 657572,
+     "exposed": 657572,
+     "maxMmi": 7.0,
+     "cells": 1703,
+     "exposedPercent": 100.0,
+     "populationDensityPerSqKm": 516.5,
+     "filledCells": 37,
+     "filledPeople": 6585
+    },
+    {
+     "district": "Nawalparasi",
+     "districtKey": "nawalparasi",
+     "areaSqKm": 2154.61,
+     "population": 609012,
+     "exposed": 608969,
+     "maxMmi": 7.0,
+     "cells": 2789,
+     "exposedPercent": 99.99,
+     "populationDensityPerSqKm": 282.7,
+     "filledCells": 32,
+     "filledPeople": 2747
+    },
+    {
+     "district": "Mahottari",
+     "districtKey": "mahottari",
+     "areaSqKm": 1000.41,
+     "population": 576228,
+     "exposed": 576228,
+     "maxMmi": 7.5,
+     "cells": 1329,
+     "exposedPercent": 100.0,
+     "populationDensityPerSqKm": 576.0,
+     "filledCells": 21,
+     "filledPeople": 3162
+    },
+    {
+     "district": "Chitawan",
+     "districtKey": "chitawan",
+     "areaSqKm": 2241.57,
+     "population": 553958,
+     "exposed": 553958,
+     "maxMmi": 7.5,
+     "cells": 1885,
+     "exposedPercent": 100.0,
+     "populationDensityPerSqKm": 247.1,
+     "filledCells": 20,
+     "filledPeople": 914
+    },
+    {
+     "district": "Lalitpur",
+     "districtKey": "lalitpur",
+     "areaSqKm": 396.56,
+     "population": 481584,
+     "exposed": 481584,
+     "maxMmi": 7.0,
+     "cells": 522,
+     "exposedPercent": 100.0,
+     "populationDensityPerSqKm": 1214.4,
+     "filledCells": 2,
+     "filledPeople": 6349
+    },
+    {
+     "district": "Kaski",
+     "districtKey": "kaski",
+     "areaSqKm": 2087.8,
+     "population": 436075,
+     "exposed": 433509,
+     "maxMmi": 7.0,
+     "cells": 2676,
+     "exposedPercent": 99.41,
+     "populationDensityPerSqKm": 208.9,
+     "filledCells": 0,
+     "filledPeople": 0
+    },
+    {
+     "district": "Makwanpur",
+     "districtKey": "makwanpur",
+     "areaSqKm": 2443.23,
+     "population": 378031,
+     "exposed": 378031,
+     "maxMmi": 7.5,
+     "cells": 3004,
+     "exposedPercent": 100.0,
+     "populationDensityPerSqKm": 154.7,
+     "filledCells": 0,
+     "filledPeople": 0
+    },
+    {
+     "district": "Bhaktapur",
+     "districtKey": "bhaktapur",
+     "areaSqKm": 122.69,
+     "population": 330195,
+     "exposed": 330195,
+     "maxMmi": 7.5,
+     "cells": 164,
+     "exposedPercent": 100.0,
+     "populationDensityPerSqKm": 2691.3,
+     "filledCells": 0,
+     "filledPeople": 0
+    },
+    {
+     "district": "Dhading",
+     "districtKey": "dhading",
+     "areaSqKm": 1907.39,
+     "population": 295056,
+     "exposed": 295056,
+     "maxMmi": 8.0,
+     "cells": 2516,
+     "exposedPercent": 100.0,
+     "populationDensityPerSqKm": 154.7,
+     "filledCells": 2,
+     "filledPeople": 11
+    },
+    {
+     "district": "Tanahu",
+     "districtKey": "tanahu",
+     "areaSqKm": 1573.77,
+     "population": 286970,
+     "exposed": 286970,
+     "maxMmi": 7.5,
+     "cells": 2081,
+     "exposedPercent": 100.0,
+     "populationDensityPerSqKm": 182.3,
+     "filledCells": 2,
+     "filledPeople": 315
+    },
+    {
+     "district": "Sindhupalchok",
+     "districtKey": "sindhupalchok",
+     "areaSqKm": 2489.86,
+     "population": 255630,
+     "exposed": 255630,
+     "maxMmi": 8.0,
+     "cells": 3258,
+     "exposedPercent": 100.0,
+     "populationDensityPerSqKm": 102.7,
+     "filledCells": 26,
+     "filledPeople": 461
+    },
+    {
+     "district": "Sindhuli",
+     "districtKey": "sindhuli",
+     "areaSqKm": 2482.11,
+     "population": 253059,
+     "exposed": 253059,
+     "maxMmi": 7.5,
+     "cells": 3259,
+     "exposedPercent": 100.0,
+     "populationDensityPerSqKm": 102.0,
+     "filledCells": 0,
+     "filledPeople": 0
+    },
+    {
+     "district": "Nuwakot",
+     "districtKey": "nuwakot",
+     "areaSqKm": 1192.58,
+     "population": 240044,
+     "exposed": 240044,
+     "maxMmi": 8.0,
+     "cells": 1577,
+     "exposedPercent": 100.0,
+     "populationDensityPerSqKm": 201.3,
+     "filledCells": 1,
+     "filledPeople": 152
+    },
+    {
+     "district": "Gorkha",
+     "districtKey": "gorkha",
+     "areaSqKm": 3647.8,
+     "population": 234151,
+     "exposed": 234151,
+     "maxMmi": 8.0,
+     "cells": 4824,
+     "exposedPercent": 100.0,
+     "populationDensityPerSqKm": 64.2,
+     "filledCells": 38,
+     "filledPeople": 74
+    },
+    {
+     "district": "Syangja",
+     "districtKey": "syangja",
+     "areaSqKm": 1039.39,
+     "population": 253597,
+     "exposed": 230505,
+     "maxMmi": 6.5,
+     "cells": 1369,
+     "exposedPercent": 90.89,
+     "populationDensityPerSqKm": 244.0,
+     "filledCells": 0,
+     "filledPeople": 0
+    },
+    {
+     "district": "Kavrepalanchok",
+     "districtKey": "kavrepalanchok",
+     "areaSqKm": 1393.93,
+     "population": 222171,
+     "exposed": 222171,
+     "maxMmi": 7.5,
+     "cells": 1835,
+     "exposedPercent": 100.0,
+     "populationDensityPerSqKm": 159.4,
+     "filledCells": 0,
+     "filledPeople": 0
+    },
+    {
+     "district": "Rupandehi",
+     "districtKey": "rupandehi",
+     "areaSqKm": 1307.6,
+     "population": 833505,
+     "exposed": 219392,
+     "maxMmi": 6.0,
+     "cells": 1755,
+     "exposedPercent": 26.32,
+     "populationDensityPerSqKm": 637.4,
+     "filledCells": 46,
+     "filledPeople": 5133
+    },
+    {
+     "district": "Ramechhap",
+     "districtKey": "ramechhap",
+     "areaSqKm": 1563.41,
+     "population": 175583,
+     "exposed": 175583,
+     "maxMmi": 7.5,
+     "cells": 2055,
+     "exposedPercent": 100.0,
+     "populationDensityPerSqKm": 112.3,
+     "filledCells": 1,
+     "filledPeople": 178
+    },
+    {
+     "district": "Udayapur",
+     "districtKey": "udayapur",
+     "areaSqKm": 2295.12,
+     "population": 289674,
+     "exposed": 159235,
+     "maxMmi": 6.5,
+     "cells": 3010,
+     "exposedPercent": 54.97,
+     "populationDensityPerSqKm": 126.2,
+     "filledCells": 0,
+     "filledPeople": 0
+    },
+    {
+     "district": "Dolakha",
+     "districtKey": "dolakha",
+     "areaSqKm": 2144.37,
+     "population": 159133,
+     "exposed": 159133,
+     "maxMmi": 7.5,
+     "cells": 2834,
+     "exposedPercent": 100.0,
+     "populationDensityPerSqKm": 74.2,
+     "filledCells": 20,
+     "filledPeople": 27
+    },
+    {
+     "district": "Lamjung",
+     "districtKey": "lamjung",
+     "areaSqKm": 1664.3,
+     "population": 143496,
+     "exposed": 143496,
+     "maxMmi": 8.0,
+     "cells": 2191,
+     "exposedPercent": 100.0,
+     "populationDensityPerSqKm": 86.2,
+     "filledCells": 0,
+     "filledPeople": 0
+    },
+    {
+     "district": "Okhaldhunga",
+     "districtKey": "okhaldhunga",
+     "areaSqKm": 1075.41,
+     "population": 127293,
+     "exposed": 127293,
+     "maxMmi": 7.0,
+     "cells": 1409,
+     "exposedPercent": 100.0,
+     "populationDensityPerSqKm": 118.4,
+     "filledCells": 0,
+     "filledPeople": 0
+    },
+    {
+     "district": "Palpa",
+     "districtKey": "palpa",
+     "areaSqKm": 1465.21,
+     "population": 227705,
+     "exposed": 96405,
+     "maxMmi": 6.5,
+     "cells": 1934,
+     "exposedPercent": 42.34,
+     "populationDensityPerSqKm": 155.4,
+     "filledCells": 1,
+     "filledPeople": 127
+    },
+    {
+     "district": "Khotang",
+     "districtKey": "khotang",
+     "areaSqKm": 1587.79,
+     "population": 174382,
+     "exposed": 47039,
+     "maxMmi": 6.0,
+     "cells": 2083,
+     "exposedPercent": 26.97,
+     "populationDensityPerSqKm": 109.8,
+     "filledCells": 0,
+     "filledPeople": 0
+    },
+    {
+     "district": "Solukhumbu",
+     "districtKey": "solukhumbu",
+     "areaSqKm": 3350.89,
+     "population": 47867,
+     "exposed": 46297,
+     "maxMmi": 7.0,
+     "cells": 4396,
+     "exposedPercent": 96.72,
+     "populationDensityPerSqKm": 14.3,
+     "filledCells": 28,
+     "filledPeople": 40
+    },
+    {
+     "district": "Rasuwa",
+     "districtKey": "rasuwa",
+     "areaSqKm": 1500.31,
+     "population": 38197,
+     "exposed": 38197,
+     "maxMmi": 8.0,
+     "cells": 1533,
+     "exposedPercent": 100.0,
+     "populationDensityPerSqKm": 25.5,
+     "filledCells": 16,
+     "filledPeople": 35
+    },
+    {
+     "district": "Saptari",
+     "districtKey": "saptari",
+     "areaSqKm": 1279.76,
+     "population": 589363,
+     "exposed": 35622,
+     "maxMmi": 6.0,
+     "cells": 1631,
+     "exposedPercent": 6.04,
+     "populationDensityPerSqKm": 460.5,
+     "filledCells": 33,
+     "filledPeople": 3007
+    },
+    {
+     "district": "Parbat",
+     "districtKey": "parbat",
+     "areaSqKm": 542.06,
+     "population": 82328,
+     "exposed": 26121,
+     "maxMmi": 6.0,
+     "cells": 719,
+     "exposedPercent": 31.73,
+     "populationDensityPerSqKm": 151.9,
+     "filledCells": 0,
+     "filledPeople": 0
+    },
+    {
+     "district": "Manang",
+     "districtKey": "manang",
+     "areaSqKm": 2323.25,
+     "population": 4639,
+     "exposed": 4594,
+     "maxMmi": 7.5,
+     "cells": 1771,
+     "exposedPercent": 99.02,
+     "populationDensityPerSqKm": 2.0,
+     "filledCells": 1,
+     "filledPeople": 1
+    },
+    {
+     "district": "Sankhuwasabha",
+     "districtKey": "sankhuwasabha",
+     "areaSqKm": 3467.41,
+     "population": 139341,
+     "exposed": 217,
+     "maxMmi": 6.0,
+     "cells": 4287,
+     "exposedPercent": 0.16,
+     "populationDensityPerSqKm": 40.2,
+     "filledCells": 24,
+     "filledPeople": 74
+    },
+    {
+     "district": "Mustang",
+     "districtKey": "mustang",
+     "areaSqKm": 3570.09,
+     "population": 10968,
+     "exposed": 51,
+     "maxMmi": 6.0,
+     "cells": 2998,
+     "exposedPercent": 0.47,
+     "populationDensityPerSqKm": 3.1,
+     "filledCells": 13,
+     "filledPeople": 26
+    },
+    {
+     "district": "Taplejung",
+     "districtKey": "taplejung",
+     "areaSqKm": 3629.07,
+     "population": 109021,
+     "exposed": 0,
+     "maxMmi": 5.0,
+     "cells": 3405,
+     "exposedPercent": 0.0,
+     "populationDensityPerSqKm": 30.0,
+     "filledCells": 18,
+     "filledPeople": 15
+    },
+    {
+     "district": "Panchthar",
+     "districtKey": "panchthar",
+     "areaSqKm": 1246.96,
+     "population": 164412,
+     "exposed": 0,
+     "maxMmi": 4.5,
+     "cells": 1664,
+     "exposedPercent": 0.0,
+     "populationDensityPerSqKm": 131.9,
+     "filledCells": 36,
+     "filledPeople": 186
+    },
+    {
+     "district": "Ilam",
+     "districtKey": "ilam",
+     "areaSqKm": 1684.08,
+     "population": 262369,
+     "exposed": 0,
+     "maxMmi": 4.5,
+     "cells": 2259,
+     "exposedPercent": 0.0,
+     "populationDensityPerSqKm": 155.8,
+     "filledCells": 40,
+     "filledPeople": 1862
+    },
+    {
+     "district": "Jhapa",
+     "districtKey": "jhapa",
+     "areaSqKm": 1602.98,
+     "population": 765601,
+     "exposed": 0,
+     "maxMmi": 4.5,
+     "cells": 2172,
+     "exposedPercent": 0.0,
+     "populationDensityPerSqKm": 477.6,
+     "filledCells": 95,
+     "filledPeople": 11221
+    },
+    {
+     "district": "Morang",
+     "districtKey": "morang",
+     "areaSqKm": 1821.05,
+     "population": 943889,
+     "exposed": 0,
+     "maxMmi": 5.0,
+     "cells": 2422,
+     "exposedPercent": 0.0,
+     "populationDensityPerSqKm": 518.3,
+     "filledCells": 41,
+     "filledPeople": 5607
+    },
+    {
+     "district": "Sunsari",
+     "districtKey": "sunsari",
+     "areaSqKm": 1191.22,
+     "population": 1417173,
+     "exposed": 0,
+     "maxMmi": 5.5,
+     "cells": 1513,
+     "exposedPercent": 0.0,
+     "populationDensityPerSqKm": 1189.7,
+     "filledCells": 37,
+     "filledPeople": 7461
+    },
+    {
+     "district": "Dhankuta",
+     "districtKey": "dhankuta",
+     "areaSqKm": 898.45,
+     "population": 142692,
+     "exposed": 0,
+     "maxMmi": 5.0,
+     "cells": 1178,
+     "exposedPercent": 0.0,
+     "populationDensityPerSqKm": 158.8,
+     "filledCells": 0,
+     "filledPeople": 0
+    },
+    {
+     "district": "Terhathum",
+     "districtKey": "terhathum",
+     "areaSqKm": 669.81,
+     "population": 86068,
+     "exposed": 0,
+     "maxMmi": 4.5,
+     "cells": 881,
+     "exposedPercent": 0.0,
+     "populationDensityPerSqKm": 128.5,
+     "filledCells": 0,
+     "filledPeople": 0
+    },
+    {
+     "district": "Bhojpur",
+     "districtKey": "bhojpur",
+     "areaSqKm": 1522.44,
+     "population": 153208,
+     "exposed": 0,
+     "maxMmi": 5.5,
+     "cells": 1994,
+     "exposedPercent": 0.0,
+     "populationDensityPerSqKm": 100.6,
+     "filledCells": 2,
+     "filledPeople": 144
+    },
+    {
+     "district": "Baglung",
+     "districtKey": "baglung",
+     "areaSqKm": 1840.36,
+     "population": 235503,
+     "exposed": 0,
+     "maxMmi": 5.5,
+     "cells": 2440,
+     "exposedPercent": 0.0,
+     "populationDensityPerSqKm": 128.0,
+     "filledCells": 0,
+     "filledPeople": 0
+    },
+    {
+     "district": "Myagdi",
+     "districtKey": "myagdi",
+     "areaSqKm": 2289.96,
+     "population": 99200,
+     "exposed": 0,
+     "maxMmi": 5.5,
+     "cells": 2769,
+     "exposedPercent": 0.0,
+     "populationDensityPerSqKm": 43.3,
+     "filledCells": 1,
+     "filledPeople": 22
+    },
+    {
+     "district": "Kapilbastu",
+     "districtKey": "kapilbastu",
+     "areaSqKm": 1655.71,
+     "population": 590309,
+     "exposed": 0,
+     "maxMmi": 5.5,
+     "cells": 2213,
+     "exposedPercent": 0.0,
+     "populationDensityPerSqKm": 356.5,
+     "filledCells": 38,
+     "filledPeople": 3069
+    },
+    {
+     "district": "Arghakhanchi",
+     "districtKey": "arghakhanchi",
+     "areaSqKm": 1242.57,
+     "population": 170840,
+     "exposed": 0,
+     "maxMmi": 5.0,
+     "cells": 1640,
+     "exposedPercent": 0.0,
+     "populationDensityPerSqKm": 137.5,
+     "filledCells": 2,
+     "filledPeople": 152
+    },
+    {
+     "district": "Gulmi",
+     "districtKey": "gulmi",
+     "areaSqKm": 1109.98,
+     "population": 238589,
+     "exposed": 0,
+     "maxMmi": 5.5,
+     "cells": 1455,
+     "exposedPercent": 0.0,
+     "populationDensityPerSqKm": 214.9,
+     "filledCells": 0,
+     "filledPeople": 0
+    },
+    {
+     "district": "Rukum",
+     "districtKey": "rukum",
+     "areaSqKm": 2906.38,
+     "population": 193233,
+     "exposed": 0,
+     "maxMmi": 4.5,
+     "cells": 3836,
+     "exposedPercent": 0.0,
+     "populationDensityPerSqKm": 66.5,
+     "filledCells": 1,
+     "filledPeople": 2
+    },
+    {
+     "district": "Rolpa",
+     "districtKey": "rolpa",
+     "areaSqKm": 1891.99,
+     "population": 203040,
+     "exposed": 0,
+     "maxMmi": 4.5,
+     "cells": 2496,
+     "exposedPercent": 0.0,
+     "populationDensityPerSqKm": 107.3,
+     "filledCells": 0,
+     "filledPeople": 0
+    },
+    {
+     "district": "Pyuthan",
+     "districtKey": "pyuthan",
+     "areaSqKm": 1325.23,
+     "population": 206158,
+     "exposed": 0,
+     "maxMmi": 5.0,
+     "cells": 1740,
+     "exposedPercent": 0.0,
+     "populationDensityPerSqKm": 155.6,
+     "filledCells": 0,
+     "filledPeople": 0
+    },
+    {
+     "district": "Dang",
+     "districtKey": "dang",
+     "areaSqKm": 3071.26,
+     "population": 521639,
+     "exposed": 0,
+     "maxMmi": 4.5,
+     "cells": 4082,
+     "exposedPercent": 0.0,
+     "populationDensityPerSqKm": 169.8,
+     "filledCells": 52,
+     "filledPeople": 1300
+    },
+    {
+     "district": "Banke",
+     "districtKey": "banke",
+     "areaSqKm": 1891.42,
+     "population": 478011,
+     "exposed": 0,
+     "maxMmi": null,
+     "cells": 2534,
+     "exposedPercent": 0.0,
+     "populationDensityPerSqKm": 252.7,
+     "filledCells": 42,
+     "filledPeople": 1997
+    },
+    {
+     "district": "Bardiya",
+     "districtKey": "bardiya",
+     "areaSqKm": 2013.86,
+     "population": 394396,
+     "exposed": 0,
+     "maxMmi": null,
+     "cells": 1624,
+     "exposedPercent": 0.0,
+     "populationDensityPerSqKm": 195.8,
+     "filledCells": 40,
+     "filledPeople": 1777
+    },
+    {
+     "district": "Salyan",
+     "districtKey": "salyan",
+     "areaSqKm": 1888.65,
+     "population": 222146,
+     "exposed": 0,
+     "maxMmi": null,
+     "cells": 2496,
+     "exposedPercent": 0.0,
+     "populationDensityPerSqKm": 117.6,
+     "filledCells": 0,
+     "filledPeople": 0
+    },
+    {
+     "district": "Surkhet",
+     "districtKey": "surkhet",
+     "areaSqKm": 2500.68,
+     "population": 244961,
+     "exposed": 0,
+     "maxMmi": null,
+     "cells": 3309,
+     "exposedPercent": 0.0,
+     "populationDensityPerSqKm": 98.0,
+     "filledCells": 1,
+     "filledPeople": 18
+    },
+    {
+     "district": "Jajarkot",
+     "districtKey": "jajarkot",
+     "areaSqKm": 2232.79,
+     "population": 164271,
+     "exposed": 0,
+     "maxMmi": null,
+     "cells": 2948,
+     "exposedPercent": 0.0,
+     "populationDensityPerSqKm": 73.6,
+     "filledCells": 0,
+     "filledPeople": 0
+    },
+    {
+     "district": "Dailekh",
+     "districtKey": "dailekh",
+     "areaSqKm": 1493.05,
+     "population": 244719,
+     "exposed": 0,
+     "maxMmi": null,
+     "cells": 1974,
+     "exposedPercent": 0.0,
+     "populationDensityPerSqKm": 163.9,
+     "filledCells": 0,
+     "filledPeople": 0
+    },
+    {
+     "district": "Dolpa",
+     "districtKey": "dolpa",
+     "areaSqKm": 7967.12,
+     "population": 34147,
+     "exposed": 0,
+     "maxMmi": 5.0,
+     "cells": 6616,
+     "exposedPercent": 0.0,
+     "populationDensityPerSqKm": 4.3,
+     "filledCells": 7,
+     "filledPeople": 4
+    },
+    {
+     "district": "Jumla",
+     "districtKey": "jumla",
+     "areaSqKm": 2565.15,
+     "population": 103730,
+     "exposed": 0,
+     "maxMmi": null,
+     "cells": 3417,
+     "exposedPercent": 0.0,
+     "populationDensityPerSqKm": 40.4,
+     "filledCells": 0,
+     "filledPeople": 0
+    },
+    {
+     "district": "Kalikot",
+     "districtKey": "kalikot",
+     "areaSqKm": 1649.25,
+     "population": 65570,
+     "exposed": 0,
+     "maxMmi": null,
+     "cells": 2193,
+     "exposedPercent": 0.0,
+     "populationDensityPerSqKm": 39.8,
+     "filledCells": 0,
+     "filledPeople": 0
+    },
+    {
+     "district": "Mugu",
+     "districtKey": "mugu",
+     "areaSqKm": 3246.38,
+     "population": 53594,
+     "exposed": 0,
+     "maxMmi": null,
+     "cells": 3271,
+     "exposedPercent": 0.0,
+     "populationDensityPerSqKm": 16.5,
+     "filledCells": 9,
+     "filledPeople": 10
+    },
+    {
+     "district": "Humla",
+     "districtKey": "humla",
+     "areaSqKm": 6039.14,
+     "population": 47753,
+     "exposed": 0,
+     "maxMmi": null,
+     "cells": 5492,
+     "exposedPercent": 0.0,
+     "populationDensityPerSqKm": 7.9,
+     "filledCells": 40,
+     "filledPeople": 40
+    },
+    {
+     "district": "Bajhang",
+     "districtKey": "bajhang",
+     "areaSqKm": 3483,
+     "population": 183007,
+     "exposed": 0,
+     "maxMmi": null,
+     "cells": 3628,
+     "exposedPercent": 0.0,
+     "populationDensityPerSqKm": 52.5,
+     "filledCells": 0,
+     "filledPeople": 0
+    },
+    {
+     "district": "Bajura",
+     "districtKey": "bajura",
+     "areaSqKm": 2310.68,
+     "population": 128988,
+     "exposed": 0,
+     "maxMmi": null,
+     "cells": 2935,
+     "exposedPercent": 0.0,
+     "populationDensityPerSqKm": 55.8,
+     "filledCells": 0,
+     "filledPeople": 0
+    },
+    {
+     "district": "Achham",
+     "districtKey": "achham",
+     "areaSqKm": 1711.46,
+     "population": 236293,
+     "exposed": 0,
+     "maxMmi": null,
+     "cells": 2235,
+     "exposedPercent": 0.0,
+     "populationDensityPerSqKm": 138.1,
+     "filledCells": 2,
+     "filledPeople": 183
+    },
+    {
+     "district": "Doti",
+     "districtKey": "doti",
+     "areaSqKm": 2067.08,
+     "population": 188315,
+     "exposed": 0,
+     "maxMmi": null,
+     "cells": 2638,
+     "exposedPercent": 0.0,
+     "populationDensityPerSqKm": 91.1,
+     "filledCells": 1,
+     "filledPeople": 59
+    },
+    {
+     "district": "Kailali",
+     "districtKey": "kailali",
+     "areaSqKm": 3311.03,
+     "population": 901546,
+     "exposed": 0,
+     "maxMmi": null,
+     "cells": 4422,
+     "exposedPercent": 0.0,
+     "populationDensityPerSqKm": 272.3,
+     "filledCells": 52,
+     "filledPeople": 3933
+    },
+    {
+     "district": "Kanchanpur",
+     "districtKey": "kanchanpur",
+     "areaSqKm": 1633.94,
+     "population": 707888,
+     "exposed": 0,
+     "maxMmi": null,
+     "cells": 1850,
+     "exposedPercent": 0.0,
+     "populationDensityPerSqKm": 433.2,
+     "filledCells": 64,
+     "filledPeople": 9734
+    },
+    {
+     "district": "Dadeldhura",
+     "districtKey": "dadeldhura",
+     "areaSqKm": 1515.93,
+     "population": 130227,
+     "exposed": 0,
+     "maxMmi": null,
+     "cells": 2018,
+     "exposedPercent": 0.0,
+     "populationDensityPerSqKm": 85.9,
+     "filledCells": 21,
+     "filledPeople": 272
+    },
+    {
+     "district": "Baitadi",
+     "districtKey": "baitadi",
+     "areaSqKm": 1506.12,
+     "population": 225974,
+     "exposed": 0,
+     "maxMmi": null,
+     "cells": 2028,
+     "exposedPercent": 0.0,
+     "populationDensityPerSqKm": 150.0,
+     "filledCells": 27,
+     "filledPeople": 806
+    },
+    {
+     "district": "Darchula",
+     "districtKey": "darchula",
+     "areaSqKm": 2358.65,
+     "population": 121135,
+     "exposed": 0,
+     "maxMmi": null,
+     "cells": 2660,
+     "exposedPercent": 0.0,
+     "populationDensityPerSqKm": 51.4,
+     "filledCells": 55,
+     "filledPeople": 1145
+    }
+   ],
+   "totalPopulationInDistricts": 27010569,
+   "totalExposed": 13835518,
+   "districtsWithExposure": 37,
+   "populationOutsideAnyDistrict": 0,
+   "cellsOutsideAnyDistrict": 0,
+   "roundingResidual": 1.9
+  },
+  "districtQuadrants": [
+   {
+    "district": "Kathmandu",
+    "districtKey": "kathmandu",
+    "population": 2779012,
+    "exposed": 2779012,
+    "exposedPercent": 100.0,
+    "maxMmi": 7.5,
+    "densityPerSqKm": 6718.8,
+    "reachedThreshold": true,
+    "majorityExposed": true
+   },
+   {
+    "district": "Parsa",
+    "districtKey": "parsa",
+    "population": 896158,
+    "exposed": 896158,
+    "exposedPercent": 100.0,
+    "maxMmi": 7.0,
+    "densityPerSqKm": 636.6,
+    "reachedThreshold": true,
+    "majorityExposed": true
+   },
+   {
+    "district": "Siraha",
+    "districtKey": "siraha",
+    "population": 753897,
+    "exposed": 748962,
+    "exposedPercent": 99.35,
+    "maxMmi": 6.5,
+    "densityPerSqKm": 662.4,
+    "reachedThreshold": true,
+    "majorityExposed": true
+   },
+   {
+    "district": "Sarlahi",
+    "districtKey": "sarlahi",
+    "population": 730125,
+    "exposed": 730125,
+    "exposedPercent": 100.0,
+    "maxMmi": 7.5,
+    "densityPerSqKm": 578.0,
+    "reachedThreshold": true,
+    "majorityExposed": true
+   },
+   {
+    "district": "Dhanusa",
+    "districtKey": "dhanusa",
+    "population": 701731,
+    "exposed": 701731,
+    "exposedPercent": 100.0,
+    "maxMmi": 7.0,
+    "densityPerSqKm": 590.8,
+    "reachedThreshold": true,
+    "majorityExposed": true
+   },
+   {
+    "district": "Rautahat",
+    "districtKey": "rautahat",
+    "population": 663222,
+    "exposed": 663222,
+    "exposedPercent": 100.0,
+    "maxMmi": 7.0,
+    "densityPerSqKm": 639.1,
+    "reachedThreshold": true,
+    "majorityExposed": true
+   },
+   {
+    "district": "Bara",
+    "districtKey": "bara",
+    "population": 657572,
+    "exposed": 657572,
+    "exposedPercent": 100.0,
+    "maxMmi": 7.0,
+    "densityPerSqKm": 516.5,
+    "reachedThreshold": true,
+    "majorityExposed": true
+   },
+   {
+    "district": "Nawalparasi",
+    "districtKey": "nawalparasi",
+    "population": 609012,
+    "exposed": 608969,
+    "exposedPercent": 99.99,
+    "maxMmi": 7.0,
+    "densityPerSqKm": 282.7,
+    "reachedThreshold": true,
+    "majorityExposed": true
+   },
+   {
+    "district": "Mahottari",
+    "districtKey": "mahottari",
+    "population": 576228,
+    "exposed": 576228,
+    "exposedPercent": 100.0,
+    "maxMmi": 7.5,
+    "densityPerSqKm": 576.0,
+    "reachedThreshold": true,
+    "majorityExposed": true
+   },
+   {
+    "district": "Chitawan",
+    "districtKey": "chitawan",
+    "population": 553958,
+    "exposed": 553958,
+    "exposedPercent": 100.0,
+    "maxMmi": 7.5,
+    "densityPerSqKm": 247.1,
+    "reachedThreshold": true,
+    "majorityExposed": true
+   },
+   {
+    "district": "Lalitpur",
+    "districtKey": "lalitpur",
+    "population": 481584,
+    "exposed": 481584,
+    "exposedPercent": 100.0,
+    "maxMmi": 7.0,
+    "densityPerSqKm": 1214.4,
+    "reachedThreshold": true,
+    "majorityExposed": true
+   },
+   {
+    "district": "Kaski",
+    "districtKey": "kaski",
+    "population": 436075,
+    "exposed": 433509,
+    "exposedPercent": 99.41,
+    "maxMmi": 7.0,
+    "densityPerSqKm": 208.9,
+    "reachedThreshold": true,
+    "majorityExposed": true
+   },
+   {
+    "district": "Makwanpur",
+    "districtKey": "makwanpur",
+    "population": 378031,
+    "exposed": 378031,
+    "exposedPercent": 100.0,
+    "maxMmi": 7.5,
+    "densityPerSqKm": 154.7,
+    "reachedThreshold": true,
+    "majorityExposed": true
+   },
+   {
+    "district": "Bhaktapur",
+    "districtKey": "bhaktapur",
+    "population": 330195,
+    "exposed": 330195,
+    "exposedPercent": 100.0,
+    "maxMmi": 7.5,
+    "densityPerSqKm": 2691.3,
+    "reachedThreshold": true,
+    "majorityExposed": true
+   },
+   {
+    "district": "Dhading",
+    "districtKey": "dhading",
+    "population": 295056,
+    "exposed": 295056,
+    "exposedPercent": 100.0,
+    "maxMmi": 8.0,
+    "densityPerSqKm": 154.7,
+    "reachedThreshold": true,
+    "majorityExposed": true
+   },
+   {
+    "district": "Tanahu",
+    "districtKey": "tanahu",
+    "population": 286970,
+    "exposed": 286970,
+    "exposedPercent": 100.0,
+    "maxMmi": 7.5,
+    "densityPerSqKm": 182.3,
+    "reachedThreshold": true,
+    "majorityExposed": true
+   },
+   {
+    "district": "Sindhupalchok",
+    "districtKey": "sindhupalchok",
+    "population": 255630,
+    "exposed": 255630,
+    "exposedPercent": 100.0,
+    "maxMmi": 8.0,
+    "densityPerSqKm": 102.7,
+    "reachedThreshold": true,
+    "majorityExposed": true
+   },
+   {
+    "district": "Sindhuli",
+    "districtKey": "sindhuli",
+    "population": 253059,
+    "exposed": 253059,
+    "exposedPercent": 100.0,
+    "maxMmi": 7.5,
+    "densityPerSqKm": 102.0,
+    "reachedThreshold": true,
+    "majorityExposed": true
+   },
+   {
+    "district": "Nuwakot",
+    "districtKey": "nuwakot",
+    "population": 240044,
+    "exposed": 240044,
+    "exposedPercent": 100.0,
+    "maxMmi": 8.0,
+    "densityPerSqKm": 201.3,
+    "reachedThreshold": true,
+    "majorityExposed": true
+   },
+   {
+    "district": "Gorkha",
+    "districtKey": "gorkha",
+    "population": 234151,
+    "exposed": 234151,
+    "exposedPercent": 100.0,
+    "maxMmi": 8.0,
+    "densityPerSqKm": 64.2,
+    "reachedThreshold": true,
+    "majorityExposed": true
+   },
+   {
+    "district": "Syangja",
+    "districtKey": "syangja",
+    "population": 253597,
+    "exposed": 230505,
+    "exposedPercent": 90.89,
+    "maxMmi": 6.5,
+    "densityPerSqKm": 244.0,
+    "reachedThreshold": true,
+    "majorityExposed": true
+   },
+   {
+    "district": "Kavrepalanchok",
+    "districtKey": "kavrepalanchok",
+    "population": 222171,
+    "exposed": 222171,
+    "exposedPercent": 100.0,
+    "maxMmi": 7.5,
+    "densityPerSqKm": 159.4,
+    "reachedThreshold": true,
+    "majorityExposed": true
+   },
+   {
+    "district": "Rupandehi",
+    "districtKey": "rupandehi",
+    "population": 833505,
+    "exposed": 219392,
+    "exposedPercent": 26.32,
+    "maxMmi": 6.0,
+    "densityPerSqKm": 637.4,
+    "reachedThreshold": true,
+    "majorityExposed": false
+   },
+   {
+    "district": "Ramechhap",
+    "districtKey": "ramechhap",
+    "population": 175583,
+    "exposed": 175583,
+    "exposedPercent": 100.0,
+    "maxMmi": 7.5,
+    "densityPerSqKm": 112.3,
+    "reachedThreshold": true,
+    "majorityExposed": true
+   },
+   {
+    "district": "Udayapur",
+    "districtKey": "udayapur",
+    "population": 289674,
+    "exposed": 159235,
+    "exposedPercent": 54.97,
+    "maxMmi": 6.5,
+    "densityPerSqKm": 126.2,
+    "reachedThreshold": true,
+    "majorityExposed": true
+   },
+   {
+    "district": "Dolakha",
+    "districtKey": "dolakha",
+    "population": 159133,
+    "exposed": 159133,
+    "exposedPercent": 100.0,
+    "maxMmi": 7.5,
+    "densityPerSqKm": 74.2,
+    "reachedThreshold": true,
+    "majorityExposed": true
+   },
+   {
+    "district": "Lamjung",
+    "districtKey": "lamjung",
+    "population": 143496,
+    "exposed": 143496,
+    "exposedPercent": 100.0,
+    "maxMmi": 8.0,
+    "densityPerSqKm": 86.2,
+    "reachedThreshold": true,
+    "majorityExposed": true
+   },
+   {
+    "district": "Okhaldhunga",
+    "districtKey": "okhaldhunga",
+    "population": 127293,
+    "exposed": 127293,
+    "exposedPercent": 100.0,
+    "maxMmi": 7.0,
+    "densityPerSqKm": 118.4,
+    "reachedThreshold": true,
+    "majorityExposed": true
+   },
+   {
+    "district": "Palpa",
+    "districtKey": "palpa",
+    "population": 227705,
+    "exposed": 96405,
+    "exposedPercent": 42.34,
+    "maxMmi": 6.5,
+    "densityPerSqKm": 155.4,
+    "reachedThreshold": true,
+    "majorityExposed": false
+   },
+   {
+    "district": "Khotang",
+    "districtKey": "khotang",
+    "population": 174382,
+    "exposed": 47039,
+    "exposedPercent": 26.97,
+    "maxMmi": 6.0,
+    "densityPerSqKm": 109.8,
+    "reachedThreshold": true,
+    "majorityExposed": false
+   },
+   {
+    "district": "Solukhumbu",
+    "districtKey": "solukhumbu",
+    "population": 47867,
+    "exposed": 46297,
+    "exposedPercent": 96.72,
+    "maxMmi": 7.0,
+    "densityPerSqKm": 14.3,
+    "reachedThreshold": true,
+    "majorityExposed": true
+   },
+   {
+    "district": "Rasuwa",
+    "districtKey": "rasuwa",
+    "population": 38197,
+    "exposed": 38197,
+    "exposedPercent": 100.0,
+    "maxMmi": 8.0,
+    "densityPerSqKm": 25.5,
+    "reachedThreshold": true,
+    "majorityExposed": true
+   },
+   {
+    "district": "Saptari",
+    "districtKey": "saptari",
+    "population": 589363,
+    "exposed": 35622,
+    "exposedPercent": 6.04,
+    "maxMmi": 6.0,
+    "densityPerSqKm": 460.5,
+    "reachedThreshold": true,
+    "majorityExposed": false
+   },
+   {
+    "district": "Parbat",
+    "districtKey": "parbat",
+    "population": 82328,
+    "exposed": 26121,
+    "exposedPercent": 31.73,
+    "maxMmi": 6.0,
+    "densityPerSqKm": 151.9,
+    "reachedThreshold": true,
+    "majorityExposed": false
+   },
+   {
+    "district": "Manang",
+    "districtKey": "manang",
+    "population": 4639,
+    "exposed": 4594,
+    "exposedPercent": 99.02,
+    "maxMmi": 7.5,
+    "densityPerSqKm": 2.0,
+    "reachedThreshold": true,
+    "majorityExposed": true
+   },
+   {
+    "district": "Sankhuwasabha",
+    "districtKey": "sankhuwasabha",
+    "population": 139341,
+    "exposed": 217,
+    "exposedPercent": 0.16,
+    "maxMmi": 6.0,
+    "densityPerSqKm": 40.2,
+    "reachedThreshold": true,
+    "majorityExposed": false
+   },
+   {
+    "district": "Mustang",
+    "districtKey": "mustang",
+    "population": 10968,
+    "exposed": 51,
+    "exposedPercent": 0.47,
+    "maxMmi": 6.0,
+    "densityPerSqKm": 3.1,
+    "reachedThreshold": true,
+    "majorityExposed": false
+   },
+   {
+    "district": "Taplejung",
+    "districtKey": "taplejung",
+    "population": 109021,
+    "exposed": 0,
+    "exposedPercent": 0.0,
+    "maxMmi": 5.0,
+    "densityPerSqKm": 30.0,
+    "reachedThreshold": false,
+    "majorityExposed": false
+   },
+   {
+    "district": "Panchthar",
+    "districtKey": "panchthar",
+    "population": 164412,
+    "exposed": 0,
+    "exposedPercent": 0.0,
+    "maxMmi": 4.5,
+    "densityPerSqKm": 131.9,
+    "reachedThreshold": false,
+    "majorityExposed": false
+   },
+   {
+    "district": "Ilam",
+    "districtKey": "ilam",
+    "population": 262369,
+    "exposed": 0,
+    "exposedPercent": 0.0,
+    "maxMmi": 4.5,
+    "densityPerSqKm": 155.8,
+    "reachedThreshold": false,
+    "majorityExposed": false
+   },
+   {
+    "district": "Jhapa",
+    "districtKey": "jhapa",
+    "population": 765601,
+    "exposed": 0,
+    "exposedPercent": 0.0,
+    "maxMmi": 4.5,
+    "densityPerSqKm": 477.6,
+    "reachedThreshold": false,
+    "majorityExposed": false
+   },
+   {
+    "district": "Morang",
+    "districtKey": "morang",
+    "population": 943889,
+    "exposed": 0,
+    "exposedPercent": 0.0,
+    "maxMmi": 5.0,
+    "densityPerSqKm": 518.3,
+    "reachedThreshold": false,
+    "majorityExposed": false
+   },
+   {
+    "district": "Sunsari",
+    "districtKey": "sunsari",
+    "population": 1417173,
+    "exposed": 0,
+    "exposedPercent": 0.0,
+    "maxMmi": 5.5,
+    "densityPerSqKm": 1189.7,
+    "reachedThreshold": false,
+    "majorityExposed": false
+   },
+   {
+    "district": "Dhankuta",
+    "districtKey": "dhankuta",
+    "population": 142692,
+    "exposed": 0,
+    "exposedPercent": 0.0,
+    "maxMmi": 5.0,
+    "densityPerSqKm": 158.8,
+    "reachedThreshold": false,
+    "majorityExposed": false
+   },
+   {
+    "district": "Terhathum",
+    "districtKey": "terhathum",
+    "population": 86068,
+    "exposed": 0,
+    "exposedPercent": 0.0,
+    "maxMmi": 4.5,
+    "densityPerSqKm": 128.5,
+    "reachedThreshold": false,
+    "majorityExposed": false
+   },
+   {
+    "district": "Bhojpur",
+    "districtKey": "bhojpur",
+    "population": 153208,
+    "exposed": 0,
+    "exposedPercent": 0.0,
+    "maxMmi": 5.5,
+    "densityPerSqKm": 100.6,
+    "reachedThreshold": false,
+    "majorityExposed": false
+   },
+   {
+    "district": "Baglung",
+    "districtKey": "baglung",
+    "population": 235503,
+    "exposed": 0,
+    "exposedPercent": 0.0,
+    "maxMmi": 5.5,
+    "densityPerSqKm": 128.0,
+    "reachedThreshold": false,
+    "majorityExposed": false
+   },
+   {
+    "district": "Myagdi",
+    "districtKey": "myagdi",
+    "population": 99200,
+    "exposed": 0,
+    "exposedPercent": 0.0,
+    "maxMmi": 5.5,
+    "densityPerSqKm": 43.3,
+    "reachedThreshold": false,
+    "majorityExposed": false
+   },
+   {
+    "district": "Kapilbastu",
+    "districtKey": "kapilbastu",
+    "population": 590309,
+    "exposed": 0,
+    "exposedPercent": 0.0,
+    "maxMmi": 5.5,
+    "densityPerSqKm": 356.5,
+    "reachedThreshold": false,
+    "majorityExposed": false
+   },
+   {
+    "district": "Arghakhanchi",
+    "districtKey": "arghakhanchi",
+    "population": 170840,
+    "exposed": 0,
+    "exposedPercent": 0.0,
+    "maxMmi": 5.0,
+    "densityPerSqKm": 137.5,
+    "reachedThreshold": false,
+    "majorityExposed": false
+   },
+   {
+    "district": "Gulmi",
+    "districtKey": "gulmi",
+    "population": 238589,
+    "exposed": 0,
+    "exposedPercent": 0.0,
+    "maxMmi": 5.5,
+    "densityPerSqKm": 214.9,
+    "reachedThreshold": false,
+    "majorityExposed": false
+   },
+   {
+    "district": "Rukum",
+    "districtKey": "rukum",
+    "population": 193233,
+    "exposed": 0,
+    "exposedPercent": 0.0,
+    "maxMmi": 4.5,
+    "densityPerSqKm": 66.5,
+    "reachedThreshold": false,
+    "majorityExposed": false
+   },
+   {
+    "district": "Rolpa",
+    "districtKey": "rolpa",
+    "population": 203040,
+    "exposed": 0,
+    "exposedPercent": 0.0,
+    "maxMmi": 4.5,
+    "densityPerSqKm": 107.3,
+    "reachedThreshold": false,
+    "majorityExposed": false
+   },
+   {
+    "district": "Pyuthan",
+    "districtKey": "pyuthan",
+    "population": 206158,
+    "exposed": 0,
+    "exposedPercent": 0.0,
+    "maxMmi": 5.0,
+    "densityPerSqKm": 155.6,
+    "reachedThreshold": false,
+    "majorityExposed": false
+   },
+   {
+    "district": "Dang",
+    "districtKey": "dang",
+    "population": 521639,
+    "exposed": 0,
+    "exposedPercent": 0.0,
+    "maxMmi": 4.5,
+    "densityPerSqKm": 169.8,
+    "reachedThreshold": false,
+    "majorityExposed": false
+   },
+   {
+    "district": "Banke",
+    "districtKey": "banke",
+    "population": 478011,
+    "exposed": 0,
+    "exposedPercent": 0.0,
+    "maxMmi": null,
+    "densityPerSqKm": 252.7,
+    "reachedThreshold": false,
+    "majorityExposed": false
+   },
+   {
+    "district": "Bardiya",
+    "districtKey": "bardiya",
+    "population": 394396,
+    "exposed": 0,
+    "exposedPercent": 0.0,
+    "maxMmi": null,
+    "densityPerSqKm": 195.8,
+    "reachedThreshold": false,
+    "majorityExposed": false
+   },
+   {
+    "district": "Salyan",
+    "districtKey": "salyan",
+    "population": 222146,
+    "exposed": 0,
+    "exposedPercent": 0.0,
+    "maxMmi": null,
+    "densityPerSqKm": 117.6,
+    "reachedThreshold": false,
+    "majorityExposed": false
+   },
+   {
+    "district": "Surkhet",
+    "districtKey": "surkhet",
+    "population": 244961,
+    "exposed": 0,
+    "exposedPercent": 0.0,
+    "maxMmi": null,
+    "densityPerSqKm": 98.0,
+    "reachedThreshold": false,
+    "majorityExposed": false
+   },
+   {
+    "district": "Jajarkot",
+    "districtKey": "jajarkot",
+    "population": 164271,
+    "exposed": 0,
+    "exposedPercent": 0.0,
+    "maxMmi": null,
+    "densityPerSqKm": 73.6,
+    "reachedThreshold": false,
+    "majorityExposed": false
+   },
+   {
+    "district": "Dailekh",
+    "districtKey": "dailekh",
+    "population": 244719,
+    "exposed": 0,
+    "exposedPercent": 0.0,
+    "maxMmi": null,
+    "densityPerSqKm": 163.9,
+    "reachedThreshold": false,
+    "majorityExposed": false
+   },
+   {
+    "district": "Dolpa",
+    "districtKey": "dolpa",
+    "population": 34147,
+    "exposed": 0,
+    "exposedPercent": 0.0,
+    "maxMmi": 5.0,
+    "densityPerSqKm": 4.3,
+    "reachedThreshold": false,
+    "majorityExposed": false
+   },
+   {
+    "district": "Jumla",
+    "districtKey": "jumla",
+    "population": 103730,
+    "exposed": 0,
+    "exposedPercent": 0.0,
+    "maxMmi": null,
+    "densityPerSqKm": 40.4,
+    "reachedThreshold": false,
+    "majorityExposed": false
+   },
+   {
+    "district": "Kalikot",
+    "districtKey": "kalikot",
+    "population": 65570,
+    "exposed": 0,
+    "exposedPercent": 0.0,
+    "maxMmi": null,
+    "densityPerSqKm": 39.8,
+    "reachedThreshold": false,
+    "majorityExposed": false
+   },
+   {
+    "district": "Mugu",
+    "districtKey": "mugu",
+    "population": 53594,
+    "exposed": 0,
+    "exposedPercent": 0.0,
+    "maxMmi": null,
+    "densityPerSqKm": 16.5,
+    "reachedThreshold": false,
+    "majorityExposed": false
+   },
+   {
+    "district": "Humla",
+    "districtKey": "humla",
+    "population": 47753,
+    "exposed": 0,
+    "exposedPercent": 0.0,
+    "maxMmi": null,
+    "densityPerSqKm": 7.9,
+    "reachedThreshold": false,
+    "majorityExposed": false
+   },
+   {
+    "district": "Bajhang",
+    "districtKey": "bajhang",
+    "population": 183007,
+    "exposed": 0,
+    "exposedPercent": 0.0,
+    "maxMmi": null,
+    "densityPerSqKm": 52.5,
+    "reachedThreshold": false,
+    "majorityExposed": false
+   },
+   {
+    "district": "Bajura",
+    "districtKey": "bajura",
+    "population": 128988,
+    "exposed": 0,
+    "exposedPercent": 0.0,
+    "maxMmi": null,
+    "densityPerSqKm": 55.8,
+    "reachedThreshold": false,
+    "majorityExposed": false
+   },
+   {
+    "district": "Achham",
+    "districtKey": "achham",
+    "population": 236293,
+    "exposed": 0,
+    "exposedPercent": 0.0,
+    "maxMmi": null,
+    "densityPerSqKm": 138.1,
+    "reachedThreshold": false,
+    "majorityExposed": false
+   },
+   {
+    "district": "Doti",
+    "districtKey": "doti",
+    "population": 188315,
+    "exposed": 0,
+    "exposedPercent": 0.0,
+    "maxMmi": null,
+    "densityPerSqKm": 91.1,
+    "reachedThreshold": false,
+    "majorityExposed": false
+   },
+   {
+    "district": "Kailali",
+    "districtKey": "kailali",
+    "population": 901546,
+    "exposed": 0,
+    "exposedPercent": 0.0,
+    "maxMmi": null,
+    "densityPerSqKm": 272.3,
+    "reachedThreshold": false,
+    "majorityExposed": false
+   },
+   {
+    "district": "Kanchanpur",
+    "districtKey": "kanchanpur",
+    "population": 707888,
+    "exposed": 0,
+    "exposedPercent": 0.0,
+    "maxMmi": null,
+    "densityPerSqKm": 433.2,
+    "reachedThreshold": false,
+    "majorityExposed": false
+   },
+   {
+    "district": "Dadeldhura",
+    "districtKey": "dadeldhura",
+    "population": 130227,
+    "exposed": 0,
+    "exposedPercent": 0.0,
+    "maxMmi": null,
+    "densityPerSqKm": 85.9,
+    "reachedThreshold": false,
+    "majorityExposed": false
+   },
+   {
+    "district": "Baitadi",
+    "districtKey": "baitadi",
+    "population": 225974,
+    "exposed": 0,
+    "exposedPercent": 0.0,
+    "maxMmi": null,
+    "densityPerSqKm": 150.0,
+    "reachedThreshold": false,
+    "majorityExposed": false
+   },
+   {
+    "district": "Darchula",
+    "districtKey": "darchula",
+    "population": 121135,
+    "exposed": 0,
+    "exposedPercent": 0.0,
+    "maxMmi": null,
+    "densityPerSqKm": 51.4,
+    "reachedThreshold": false,
+    "majorityExposed": false
+   }
+  ],
+  "exposureStrictContainment": {
+   "threshold": 6,
+   "totalPopulationInDistricts": 26891098,
+   "totalExposed": 13774783,
+   "populationOutsideAnyDistrict": 119471,
+   "districtsWithExposure": 37
+  },
+  "exposureTotalsByThreshold": {
+   "4.5": {
+    "threshold": 4.5,
+    "totalExposed": 20846924,
+    "districtsWithExposure": 56
+   },
+   "5": {
+    "threshold": 5,
+    "totalExposed": 18930889,
+    "districtsWithExposure": 49
+   },
+   "5.5": {
+    "threshold": 5.5,
+    "totalExposed": 15908941,
+    "districtsWithExposure": 43
+   },
+   "6": {
+    "threshold": 6,
+    "totalExposed": 13835518,
+    "districtsWithExposure": 37
+   },
+   "6.5": {
+    "threshold": 6.5,
+    "totalExposed": 11688706,
+    "districtsWithExposure": 31
+   },
+   "7": {
+    "threshold": 7,
+    "totalExposed": 7453534,
+    "districtsWithExposure": 27
+   },
+   "7.5": {
+    "threshold": 7.5,
+    "totalExposed": 1431894,
+    "districtsWithExposure": 18
+   },
+   "8": {
+    "threshold": 8,
+    "totalExposed": 235116,
+    "districtsWithExposure": 6
+   }
+  },
+  "contours": {
+   "usableLevels": [
+    4.5,
+    5,
+    5.5,
+    6,
+    6.5,
+    7,
+    7.5,
+    8
+   ],
+   "excluded": [
+    {
+     "mmi": 3,
+     "reason": "contour is not closed; it runs beyond the ShakeMap grid",
+     "positions": 7
+    },
+    {
+     "mmi": 3,
+     "reason": "contour is not closed; it runs beyond the ShakeMap grid",
+     "positions": 6
+    },
+    {
+     "mmi": 3,
+     "reason": "contour is not closed; it runs beyond the ShakeMap grid",
+     "positions": 4
+    },
+    {
+     "mmi": 3,
+     "reason": "LEVEL DROPPED: 3 of 4 parts run beyond the ShakeMap grid and cannot be closed, so a containment count here would silently omit the rest of the area at this intensity",
+     "positions": null
+    },
+    {
+     "mmi": 3.5,
+     "reason": "contour is not closed; it runs beyond the ShakeMap grid",
+     "positions": 52
+    },
+    {
+     "mmi": 3.5,
+     "reason": "contour is not closed; it runs beyond the ShakeMap grid",
+     "positions": 103
+    },
+    {
+     "mmi": 3.5,
+     "reason": "contour is not closed; it runs beyond the ShakeMap grid",
+     "positions": 6
+    },
+    {
+     "mmi": 3.5,
+     "reason": "contour is not closed; it runs beyond the ShakeMap grid",
+     "positions": 5
+    },
+    {
+     "mmi": 3.5,
+     "reason": "contour is not closed; it runs beyond the ShakeMap grid",
+     "positions": 19
+    },
+    {
+     "mmi": 3.5,
+     "reason": "contour is not closed; it runs beyond the ShakeMap grid",
+     "positions": 48
+    },
+    {
+     "mmi": 3.5,
+     "reason": "contour is not closed; it runs beyond the ShakeMap grid",
+     "positions": 5
+    },
+    {
+     "mmi": 3.5,
+     "reason": "fewer positions than a ring needs",
+     "positions": 2
+    },
+    {
+     "mmi": 3.5,
+     "reason": "LEVEL DROPPED: 7 of 16 parts run beyond the ShakeMap grid and cannot be closed, so a containment count here would silently omit the rest of the area at this intensity",
+     "positions": null
+    },
+    {
+     "mmi": 4,
+     "reason": "contour is not closed; it runs beyond the ShakeMap grid",
+     "positions": 363
+    },
+    {
+     "mmi": 4,
+     "reason": "fewer positions than a ring needs",
+     "positions": 3
+    },
+    {
+     "mmi": 4,
+     "reason": "fewer positions than a ring needs",
+     "positions": 3
+    },
+    {
+     "mmi": 4,
+     "reason": "LEVEL DROPPED: 1 of 14 parts run beyond the ShakeMap grid and cannot be closed, so a containment count here would silently omit the rest of the area at this intensity",
+     "positions": null
+    },
+    {
+     "mmi": 4.5,
+     "reason": "fewer positions than a ring needs",
+     "positions": 3
+    },
+    {
+     "mmi": 4.5,
+     "reason": "fewer positions than a ring needs",
+     "positions": 3
+    },
+    {
+     "mmi": 5.5,
+     "reason": "fewer positions than a ring needs",
+     "positions": 3
+    },
+    {
+     "mmi": 5.5,
+     "reason": "fewer positions than a ring needs",
+     "positions": 2
+    },
+    {
+     "mmi": 6,
+     "reason": "fewer positions than a ring needs",
+     "positions": 2
+    },
+    {
+     "mmi": 7.5,
+     "reason": "fewer positions than a ring needs",
+     "positions": 3
+    }
+   ]
+  }
+ },
+ "comparison": {
+  "verdict": "NOT COMPARABLE",
+  "differenceComputed": false,
+  "districtsPairedForDisplay": 66,
+  "districtsWhereOchaExceedsDistrictPopulation": 52,
+  "ratioStatistics": {
+   "count": 52,
+   "median": 1.35,
+   "min": 1.12,
+   "max": 2.71
+  },
+  "examplesOfTheInconsistency": [
+   {
+    "district": "Morang",
+    "ochaFigure": 1251498,
+    "ourDistrictPopulation": 943889,
+    "ratio": 1.33
+   },
+   {
+    "district": "Rupandehi",
+    "ochaFigure": 1106381,
+    "ourDistrictPopulation": 833505,
+    "ratio": 1.33
+   },
+   {
+    "district": "Sarlahi",
+    "ochaFigure": 930939,
+    "ourDistrictPopulation": 730125,
+    "ratio": 1.28
+   },
+   {
+    "district": "Lalitpur",
+    "ochaFigure": 911815,
+    "ourDistrictPopulation": 481584,
+    "ratio": 1.89
+   },
+   {
+    "district": "Bara",
+    "ochaFigure": 863620,
+    "ourDistrictPopulation": 657572,
+    "ratio": 1.31
+   }
+  ],
+  "ochaDistrictsTotal": 66,
+  "notResolvedToAPolygon": [],
+  "rows": [
+   {
+    "district": "Kathmandu",
+    "districtKey": "kathmandu",
+    "ourDistrictPopulation": 2779012,
+    "ourExposedAtMmi6": 2779012,
+    "ourMaxMmi": 7.5,
+    "ochaPublishedFigure": 1870561,
+    "ochaPgaG": 0.08,
+    "ochaSeverity": "Moderate",
+    "ochaExceedsOurDistrictPopulation": false
+   },
+   {
+    "district": "Morang",
+    "districtKey": "morang",
+    "ourDistrictPopulation": 943889,
+    "ourExposedAtMmi6": 0,
+    "ourMaxMmi": 5.0,
+    "ochaPublishedFigure": 1251498,
+    "ochaPgaG": 0.02,
+    "ochaSeverity": "Light",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Rupandehi",
+    "districtKey": "rupandehi",
+    "ourDistrictPopulation": 833505,
+    "ourExposedAtMmi6": 219392,
+    "ourMaxMmi": 6.0,
+    "ochaPublishedFigure": 1106381,
+    "ochaPgaG": 0.12,
+    "ochaSeverity": "Strong",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Sarlahi",
+    "districtKey": "sarlahi",
+    "ourDistrictPopulation": 730125,
+    "ourExposedAtMmi6": 730125,
+    "ourMaxMmi": 7.5,
+    "ochaPublishedFigure": 930939,
+    "ochaPgaG": 0.04,
+    "ochaSeverity": "Moderate",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Lalitpur",
+    "districtKey": "lalitpur",
+    "ourDistrictPopulation": 481584,
+    "ourExposedAtMmi6": 481584,
+    "ourMaxMmi": 7.0,
+    "ochaPublishedFigure": 911815,
+    "ochaPgaG": 0.08,
+    "ochaSeverity": "Moderate",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Bara",
+    "districtKey": "bara",
+    "ourDistrictPopulation": 657572,
+    "ourExposedAtMmi6": 657572,
+    "ourMaxMmi": 7.0,
+    "ochaPublishedFigure": 863620,
+    "ochaPgaG": 0.08,
+    "ochaSeverity": "Moderate",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Sunsari",
+    "districtKey": "sunsari",
+    "ourDistrictPopulation": 1417173,
+    "ourExposedAtMmi6": 0,
+    "ourMaxMmi": 5.5,
+    "ochaPublishedFigure": 828607,
+    "ochaPgaG": 0.04,
+    "ochaSeverity": "Moderate",
+    "ochaExceedsOurDistrictPopulation": false
+   },
+   {
+    "district": "Saptari",
+    "districtKey": "saptari",
+    "ourDistrictPopulation": 589363,
+    "ourExposedAtMmi6": 35622,
+    "ourMaxMmi": 6.0,
+    "ochaPublishedFigure": 806433,
+    "ochaPgaG": 0.04,
+    "ochaSeverity": "Moderate",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Rautahat",
+    "districtKey": "rautahat",
+    "ourDistrictPopulation": 663222,
+    "ourExposedAtMmi6": 663222,
+    "ourMaxMmi": 7.0,
+    "ochaPublishedFigure": 771359,
+    "ochaPgaG": 0.12,
+    "ochaSeverity": "Strong",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Siraha",
+    "districtKey": "siraha",
+    "ourDistrictPopulation": 753897,
+    "ourExposedAtMmi6": 748962,
+    "ourMaxMmi": 6.5,
+    "ochaPublishedFigure": 769722,
+    "ochaPgaG": 0.04,
+    "ochaSeverity": "Moderate",
+    "ochaExceedsOurDistrictPopulation": false
+   },
+   {
+    "district": "Mahottari",
+    "districtKey": "mahottari",
+    "ourDistrictPopulation": 576228,
+    "ourExposedAtMmi6": 576228,
+    "ourMaxMmi": 7.5,
+    "ochaPublishedFigure": 768232,
+    "ochaPgaG": 0.04,
+    "ochaSeverity": "Moderate",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Nawalparasi",
+    "districtKey": "nawalparasi",
+    "ourDistrictPopulation": 609012,
+    "ourExposedAtMmi6": 608969,
+    "ourMaxMmi": 7.0,
+    "ochaPublishedFigure": 743787,
+    "ochaPgaG": 0.08,
+    "ochaSeverity": "Moderate",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Chitawan",
+    "districtKey": "chitawan",
+    "ourDistrictPopulation": 553958,
+    "ourExposedAtMmi6": 553958,
+    "ourMaxMmi": 7.5,
+    "ochaPublishedFigure": 740838,
+    "ochaPgaG": 0.08,
+    "ochaSeverity": "Moderate",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Parsa",
+    "districtKey": "parsa",
+    "ourDistrictPopulation": 896158,
+    "ourExposedAtMmi6": 896158,
+    "ourMaxMmi": 7.0,
+    "ochaPublishedFigure": 737118,
+    "ochaPgaG": 0.16,
+    "ochaSeverity": "Strong",
+    "ochaExceedsOurDistrictPopulation": false
+   },
+   {
+    "district": "Dang",
+    "districtKey": "dang",
+    "ourDistrictPopulation": 521639,
+    "ourExposedAtMmi6": 0,
+    "ourMaxMmi": 4.5,
+    "ochaPublishedFigure": 693566,
+    "ochaPgaG": 0.02,
+    "ochaSeverity": "Light",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Kapilbastu",
+    "districtKey": "kapilbastu",
+    "ourDistrictPopulation": 590309,
+    "ourExposedAtMmi6": 0,
+    "ourMaxMmi": 5.5,
+    "ochaPublishedFigure": 674846,
+    "ochaPgaG": 0.04,
+    "ochaSeverity": "Moderate",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Kaski",
+    "districtKey": "kaski",
+    "ourDistrictPopulation": 436075,
+    "ourExposedAtMmi6": 433509,
+    "ourMaxMmi": 7.0,
+    "ochaPublishedFigure": 634933,
+    "ochaPgaG": 0.08,
+    "ochaSeverity": "Moderate",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Makawanpur",
+    "districtKey": "makwanpur",
+    "ourDistrictPopulation": 378031,
+    "ourExposedAtMmi6": 378031,
+    "ourMaxMmi": 7.5,
+    "ochaPublishedFigure": 515214,
+    "ochaPgaG": 0.08,
+    "ochaSeverity": "Moderate",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Kabhrepalanchok",
+    "districtKey": "kavrepalanchok",
+    "ourDistrictPopulation": 222171,
+    "ourExposedAtMmi6": 222171,
+    "ourMaxMmi": 7.5,
+    "ochaPublishedFigure": 478438,
+    "ochaPgaG": 0.08,
+    "ochaSeverity": "Moderate",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Udayapur",
+    "districtKey": "udayapur",
+    "ourDistrictPopulation": 289674,
+    "ourExposedAtMmi6": 159235,
+    "ourMaxMmi": 6.5,
+    "ochaPublishedFigure": 440802,
+    "ochaPgaG": 0.02,
+    "ochaSeverity": "Light",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Bhaktapur",
+    "districtKey": "bhaktapur",
+    "ourDistrictPopulation": 330195,
+    "ourExposedAtMmi6": 330195,
+    "ourMaxMmi": 7.5,
+    "ochaPublishedFigure": 417659,
+    "ochaPgaG": 0.08,
+    "ochaSeverity": "Moderate",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Tanahu",
+    "districtKey": "tanahu",
+    "ourDistrictPopulation": 286970,
+    "ourExposedAtMmi6": 286970,
+    "ourMaxMmi": 7.5,
+    "ochaPublishedFigure": 409691,
+    "ochaPgaG": 0.36,
+    "ochaSeverity": "Severe",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Dhading",
+    "districtKey": "dhading",
+    "ourDistrictPopulation": 295056,
+    "ourExposedAtMmi6": 295056,
+    "ourMaxMmi": 8.0,
+    "ochaPublishedFigure": 397348,
+    "ochaPgaG": 0.12,
+    "ochaSeverity": "Strong",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Sindhuli",
+    "districtKey": "sindhuli",
+    "ourDistrictPopulation": 253059,
+    "ourExposedAtMmi6": 253059,
+    "ourMaxMmi": 7.5,
+    "ochaPublishedFigure": 353354,
+    "ochaPgaG": 0.04,
+    "ochaSeverity": "Moderate",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Sindhupalchok",
+    "districtKey": "sindhupalchok",
+    "ourDistrictPopulation": 255630,
+    "ourExposedAtMmi6": 255630,
+    "ourMaxMmi": 8.0,
+    "ochaPublishedFigure": 336829,
+    "ochaPgaG": 0.12,
+    "ochaSeverity": "Strong",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Banke",
+    "districtKey": "banke",
+    "ourDistrictPopulation": 478011,
+    "ourExposedAtMmi6": 0,
+    "ourMaxMmi": null,
+    "ochaPublishedFigure": 335280,
+    "ochaPgaG": 0.02,
+    "ochaSeverity": "Light",
+    "ochaExceedsOurDistrictPopulation": false
+   },
+   {
+    "district": "Gorkha",
+    "districtKey": "gorkha",
+    "ourDistrictPopulation": 234151,
+    "ourExposedAtMmi6": 234151,
+    "ourMaxMmi": 8.0,
+    "ochaPublishedFigure": 328649,
+    "ochaPgaG": 0.12,
+    "ochaSeverity": "Strong",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Nuwakot",
+    "districtKey": "nuwakot",
+    "ourDistrictPopulation": 240044,
+    "ourExposedAtMmi6": 240044,
+    "ourMaxMmi": 8.0,
+    "ochaPublishedFigure": 327111,
+    "ochaPgaG": 0.24,
+    "ochaSeverity": "Very Strong",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Baglung",
+    "districtKey": "baglung",
+    "ourDistrictPopulation": 235503,
+    "ourExposedAtMmi6": 0,
+    "ourMaxMmi": 5.5,
+    "ochaPublishedFigure": 324566,
+    "ochaPgaG": 0.04,
+    "ochaSeverity": "Moderate",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Palpa",
+    "districtKey": "palpa",
+    "ourDistrictPopulation": 227705,
+    "ourExposedAtMmi6": 96405,
+    "ourMaxMmi": 6.5,
+    "ochaPublishedFigure": 315743,
+    "ochaPgaG": 0.16,
+    "ochaSeverity": "Strong",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Gulmi",
+    "districtKey": "gulmi",
+    "ourDistrictPopulation": 238589,
+    "ourExposedAtMmi6": 0,
+    "ourMaxMmi": 5.5,
+    "ochaPublishedFigure": 311075,
+    "ochaPgaG": 0.04,
+    "ochaSeverity": "Moderate",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Syangja",
+    "districtKey": "syangja",
+    "ourDistrictPopulation": 253597,
+    "ourExposedAtMmi6": 230505,
+    "ourMaxMmi": 6.5,
+    "ochaPublishedFigure": 308334,
+    "ochaPgaG": 0.12,
+    "ochaSeverity": "Strong",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Salyan",
+    "districtKey": "salyan",
+    "ourDistrictPopulation": 222146,
+    "ourExposedAtMmi6": 0,
+    "ourMaxMmi": null,
+    "ochaPublishedFigure": 296452,
+    "ochaPgaG": 0.04,
+    "ochaSeverity": "Moderate",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Pyuthan",
+    "districtKey": "pyuthan",
+    "ourDistrictPopulation": 206158,
+    "ourExposedAtMmi6": 0,
+    "ourMaxMmi": 5.0,
+    "ochaPublishedFigure": 287672,
+    "ochaPgaG": 0.04,
+    "ochaSeverity": "Moderate",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Arghakhanchi",
+    "districtKey": "arghakhanchi",
+    "ourDistrictPopulation": 170840,
+    "ourExposedAtMmi6": 0,
+    "ourMaxMmi": 5.0,
+    "ochaPublishedFigure": 275903,
+    "ochaPgaG": 0.04,
+    "ochaSeverity": "Moderate",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Rolpa",
+    "districtKey": "rolpa",
+    "ourDistrictPopulation": 203040,
+    "ourExposedAtMmi6": 0,
+    "ourMaxMmi": 4.5,
+    "ochaPublishedFigure": 264249,
+    "ochaPgaG": 0.04,
+    "ochaSeverity": "Moderate",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Rukum",
+    "districtKey": "rukum",
+    "ourDistrictPopulation": 193233,
+    "ourExposedAtMmi6": 0,
+    "ourMaxMmi": 4.5,
+    "ochaPublishedFigure": 250547,
+    "ochaPgaG": 0.04,
+    "ochaSeverity": "Moderate",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Ramechhap",
+    "districtKey": "ramechhap",
+    "ourDistrictPopulation": 175583,
+    "ourExposedAtMmi6": 175583,
+    "ourMaxMmi": 7.5,
+    "ochaPublishedFigure": 246381,
+    "ochaPgaG": 0.04,
+    "ochaSeverity": "Moderate",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Khotang",
+    "districtKey": "khotang",
+    "ourDistrictPopulation": 174382,
+    "ourExposedAtMmi6": 47039,
+    "ourMaxMmi": 6.0,
+    "ochaPublishedFigure": 236203,
+    "ochaPgaG": 0.02,
+    "ochaSeverity": "Light",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Dolakha",
+    "districtKey": "dolakha",
+    "ourDistrictPopulation": 159133,
+    "ourExposedAtMmi6": 159133,
+    "ourMaxMmi": 7.5,
+    "ochaPublishedFigure": 213802,
+    "ochaPgaG": 0.04,
+    "ochaSeverity": "Moderate",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Jajarkot",
+    "districtKey": "jajarkot",
+    "ourDistrictPopulation": 164271,
+    "ourExposedAtMmi6": 0,
+    "ourMaxMmi": null,
+    "ochaPublishedFigure": 208409,
+    "ochaPgaG": 0.02,
+    "ochaSeverity": "Light",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Bhojpur",
+    "districtKey": "bhojpur",
+    "ourDistrictPopulation": 153208,
+    "ourExposedAtMmi6": 0,
+    "ourMaxMmi": 5.5,
+    "ochaPublishedFigure": 207461,
+    "ochaPgaG": 0.02,
+    "ochaSeverity": "Light",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Lamjung",
+    "districtKey": "lamjung",
+    "ourDistrictPopulation": 143496,
+    "ourExposedAtMmi6": 143496,
+    "ourMaxMmi": 8.0,
+    "ochaPublishedFigure": 198233,
+    "ochaPgaG": 0.16,
+    "ochaSeverity": "Strong",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Dhankuta",
+    "districtKey": "dhankuta",
+    "ourDistrictPopulation": 142692,
+    "ourExposedAtMmi6": 0,
+    "ourMaxMmi": 5.0,
+    "ochaPublishedFigure": 193626,
+    "ochaPgaG": 0.02,
+    "ochaSeverity": "Light",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Sankhuwasabha",
+    "districtKey": "sankhuwasabha",
+    "ourDistrictPopulation": 139341,
+    "ourExposedAtMmi6": 217,
+    "ourMaxMmi": 6.0,
+    "ochaPublishedFigure": 187609,
+    "ochaPgaG": 0.04,
+    "ochaSeverity": "Moderate",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Dailekh",
+    "districtKey": "dailekh",
+    "ourDistrictPopulation": 244719,
+    "ourExposedAtMmi6": 0,
+    "ourMaxMmi": null,
+    "ochaPublishedFigure": 184163,
+    "ochaPgaG": 0.02,
+    "ochaSeverity": "Light",
+    "ochaExceedsOurDistrictPopulation": false
+   },
+   {
+    "district": "Okhaldhunga",
+    "districtKey": "okhaldhunga",
+    "ourDistrictPopulation": 127293,
+    "ourExposedAtMmi6": 127293,
+    "ourMaxMmi": 7.0,
+    "ochaPublishedFigure": 170827,
+    "ochaPgaG": 0.04,
+    "ochaSeverity": "Moderate",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Parbat",
+    "districtKey": "parbat",
+    "ourDistrictPopulation": 82328,
+    "ourExposedAtMmi6": 26121,
+    "ourMaxMmi": 6.0,
+    "ochaPublishedFigure": 170055,
+    "ochaPgaG": 0.12,
+    "ochaSeverity": "Strong",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Surkhet",
+    "districtKey": "surkhet",
+    "ourDistrictPopulation": 244961,
+    "ourExposedAtMmi6": 0,
+    "ourMaxMmi": null,
+    "ochaPublishedFigure": 142299,
+    "ochaPgaG": 0.04,
+    "ochaSeverity": "Moderate",
+    "ochaExceedsOurDistrictPopulation": false
+   },
+   {
+    "district": "Myagdi",
+    "districtKey": "myagdi",
+    "ourDistrictPopulation": 99200,
+    "ourExposedAtMmi6": 0,
+    "ourMaxMmi": 5.5,
+    "ochaPublishedFigure": 136357,
+    "ochaPgaG": 0.04,
+    "ochaSeverity": "Moderate",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Jumla",
+    "districtKey": "jumla",
+    "ourDistrictPopulation": 103730,
+    "ourExposedAtMmi6": 0,
+    "ourMaxMmi": null,
+    "ochaPublishedFigure": 135002,
+    "ochaPgaG": 0.04,
+    "ochaSeverity": "Moderate",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Solukhumbu",
+    "districtKey": "solukhumbu",
+    "ourDistrictPopulation": 47867,
+    "ourExposedAtMmi6": 46297,
+    "ourMaxMmi": 7.0,
+    "ochaPublishedFigure": 129883,
+    "ochaPgaG": 0.04,
+    "ochaSeverity": "Moderate",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Kalikot",
+    "districtKey": "kalikot",
+    "ourDistrictPopulation": 65570,
+    "ourExposedAtMmi6": 0,
+    "ourMaxMmi": null,
+    "ochaPublishedFigure": 118917,
+    "ochaPgaG": 0.02,
+    "ochaSeverity": "Light",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Terhathum",
+    "districtKey": "terhathum",
+    "ourDistrictPopulation": 86068,
+    "ourExposedAtMmi6": 0,
+    "ourMaxMmi": 4.5,
+    "ochaPublishedFigure": 92354,
+    "ochaPgaG": 0.02,
+    "ochaSeverity": "Light",
+    "ochaExceedsOurDistrictPopulation": false
+   },
+   {
+    "district": "Panchthar",
+    "districtKey": "panchthar",
+    "ourDistrictPopulation": 164412,
+    "ourExposedAtMmi6": 0,
+    "ourMaxMmi": 4.5,
+    "ochaPublishedFigure": 67463,
+    "ochaPgaG": 0.02,
+    "ochaSeverity": "Light",
+    "ochaExceedsOurDistrictPopulation": false
+   },
+   {
+    "district": "Mugu",
+    "districtKey": "mugu",
+    "ourDistrictPopulation": 53594,
+    "ourExposedAtMmi6": 0,
+    "ourMaxMmi": null,
+    "ochaPublishedFigure": 65852,
+    "ochaPgaG": 0.02,
+    "ochaSeverity": "Light",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Bajura",
+    "districtKey": "bajura",
+    "ourDistrictPopulation": 128988,
+    "ourExposedAtMmi6": 0,
+    "ourMaxMmi": null,
+    "ochaPublishedFigure": 56318,
+    "ochaPgaG": 0.02,
+    "ochaSeverity": "Light",
+    "ochaExceedsOurDistrictPopulation": false
+   },
+   {
+    "district": "Rasuwa",
+    "districtKey": "rasuwa",
+    "ourDistrictPopulation": 38197,
+    "ourExposedAtMmi6": 38197,
+    "ourMaxMmi": 8.0,
+    "ochaPublishedFigure": 54144,
+    "ochaPgaG": 0.2,
+    "ochaSeverity": "Very Strong",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Humla",
+    "districtKey": "humla",
+    "ourDistrictPopulation": 47753,
+    "ourExposedAtMmi6": 0,
+    "ourMaxMmi": null,
+    "ochaPublishedFigure": 53405,
+    "ochaPgaG": 0.02,
+    "ochaSeverity": "Light",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Dolpa",
+    "districtKey": "dolpa",
+    "ourDistrictPopulation": 34147,
+    "ourExposedAtMmi6": 0,
+    "ourMaxMmi": 5.0,
+    "ochaPublishedFigure": 46442,
+    "ochaPgaG": 0.04,
+    "ochaSeverity": "Moderate",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Taplejung",
+    "districtKey": "taplejung",
+    "ourDistrictPopulation": 109021,
+    "ourExposedAtMmi6": 0,
+    "ourMaxMmi": 5.0,
+    "ochaPublishedFigure": 30490,
+    "ochaPgaG": 0.02,
+    "ochaSeverity": "Light",
+    "ochaExceedsOurDistrictPopulation": false
+   },
+   {
+    "district": "Bardiya",
+    "districtKey": "bardiya",
+    "ourDistrictPopulation": 394396,
+    "ourExposedAtMmi6": 0,
+    "ourMaxMmi": null,
+    "ochaPublishedFigure": 19235,
+    "ochaPgaG": 0.02,
+    "ochaSeverity": "Light",
+    "ochaExceedsOurDistrictPopulation": false
+   },
+   {
+    "district": "Mustang",
+    "districtKey": "mustang",
+    "ourDistrictPopulation": 10968,
+    "ourExposedAtMmi6": 51,
+    "ourMaxMmi": 6.0,
+    "ochaPublishedFigure": 16583,
+    "ochaPgaG": 0.04,
+    "ochaSeverity": "Moderate",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Manang",
+    "districtKey": "manang",
+    "ourDistrictPopulation": 4639,
+    "ourExposedAtMmi6": 4594,
+    "ourMaxMmi": 7.5,
+    "ochaPublishedFigure": 9471,
+    "ochaPgaG": 0.08,
+    "ochaSeverity": "Moderate",
+    "ochaExceedsOurDistrictPopulation": true
+   },
+   {
+    "district": "Ilam",
+    "districtKey": "ilam",
+    "ourDistrictPopulation": 262369,
+    "ourExposedAtMmi6": 0,
+    "ourMaxMmi": 4.5,
+    "ochaPublishedFigure": 2144,
+    "ochaPgaG": 0.02,
+    "ochaSeverity": "Light",
+    "ochaExceedsOurDistrictPopulation": false
+   },
+   {
+    "district": "Jhapa",
+    "districtKey": "jhapa",
+    "ourDistrictPopulation": 765601,
+    "ourExposedAtMmi6": 0,
+    "ourMaxMmi": 4.5,
+    "ochaPublishedFigure": 1511,
+    "ochaPgaG": 0.02,
+    "ochaSeverity": "Light",
+    "ochaExceedsOurDistrictPopulation": false
+   }
+  ]
+ },
+ "validation": {
+  "cellsProcessed": 177679,
+  "populationDecoded": 27010569,
+  "decodeReconciles": true,
+  "districtAssignmentReconciles": true,
+  "strictContainment": {
+   "populationInDistricts": 26891098,
+   "populationOutside": 119471,
+   "outsidePercent": 0.44,
+   "cellsOutside": 1248,
+   "exposedAtHeadline": 13774783
+  },
+  "nearestDistrictFill": {
+   "toleranceKm": 20,
+   "people": 119471,
+   "cells": 1248,
+   "remainingOutside": 0,
+   "exposedAtHeadline": 13835518
+  },
+  "roundingResidualPeople": 1.9,
+  "sensitivityIsMonotonic": true,
+  "usableContourLevels": [
+   4.5,
+   5,
+   5.5,
+   6,
+   6.5,
+   7,
+   7.5,
+   8
+  ],
+  "excludedContourParts": 23
+ }
+}

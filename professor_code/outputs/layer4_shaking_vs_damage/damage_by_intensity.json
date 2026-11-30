@@ -1,0 +1,161 @@
+{
+ "results": {
+  "bands": [
+   {
+    "mmi": 7.0,
+    "count": 1479,
+    "counts": {
+     "Destroyed": 573,
+     "Moderate Damage": 353,
+     "Severe Damage": 497,
+     "Possible Damage": 56
+    },
+    "destroyedShare": 38.7,
+    "composition": {
+     "Destroyed": 38.7,
+     "Moderate Damage": 23.9,
+     "Severe Damage": 33.6,
+     "Possible Damage": 3.8
+    }
+   },
+   {
+    "mmi": 7.5,
+    "count": 895,
+    "counts": {
+     "Moderate Damage": 318,
+     "Destroyed": 278,
+     "Severe Damage": 292,
+     "Possible Damage": 7
+    },
+    "destroyedShare": 31.1,
+    "composition": {
+     "Moderate Damage": 35.5,
+     "Destroyed": 31.1,
+     "Severe Damage": 32.6,
+     "Possible Damage": 0.8
+    }
+   },
+   {
+    "mmi": 8.0,
+    "count": 2209,
+    "counts": {
+     "Severe Damage": 558,
+     "Destroyed": 1233,
+     "Moderate Damage": 386,
+     "Possible Damage": 32
+    },
+    "destroyedShare": 55.8,
+    "composition": {
+     "Severe Damage": 25.3,
+     "Destroyed": 55.8,
+     "Moderate Damage": 17.5,
+     "Possible Damage": 1.4
+    }
+   }
+  ],
+  "outsideContours": 0,
+  "outsideCounts": {},
+  "classes": [
+   "Possible Damage",
+   "Moderate Damage",
+   "Severe Damage",
+   "Destroyed"
+  ],
+  "contingencyTable": [
+   [
+    56,
+    353,
+    497,
+    573
+   ],
+   [
+    7,
+    318,
+    292,
+    278
+   ],
+   [
+    32,
+    386,
+    558,
+    1233
+   ]
+  ],
+  "independenceTest": {
+   "usable": true,
+   "statistic": 255.48345412121523,
+   "df": 6,
+   "p": 2.7599911960117723e-52,
+   "cramersV": 0.16695193736929512,
+   "total": 4583,
+   "expected": [
+    [
+     30.657866026620116,
+     341.10909884355226,
+     434.69626881955054,
+     672.5367663102771
+    ],
+    [
+     18.55225834606153,
+     206.41828496617936,
+     263.05149465415667,
+     406.97796203360247
+    ],
+    [
+     45.78987562731835,
+     509.4726161902684,
+     649.2522365262928,
+     1004.4852716561204
+    ]
+   ],
+   "minExpected": 18.55225834606153,
+   "cellsBelowFive": 0,
+   "shareBelowFive": 0.0,
+   "cochranSatisfied": true
+  },
+  "destroyedShareTrendSpearman": 0.5,
+  "withinAnalysisArea": [
+   {
+    "area": "Sundar Bazar",
+    "totalPoints": 250,
+    "bands": [
+     {
+      "mmi": 7.0,
+      "observations": 172,
+      "destroyed": 35,
+      "destroyedSharePercent": 20.3
+     },
+     {
+      "mmi": 7.5,
+      "observations": 78,
+      "destroyed": 11,
+      "destroyedSharePercent": 14.1
+     }
+    ],
+    "direction": "DOES_NOT_INCREASE_WITH_INTENSITY",
+    "spearman": -1.0
+   },
+   {
+    "area": "Manbu Area",
+    "totalPoints": 1524,
+    "bands": [
+     {
+      "mmi": 7.5,
+      "observations": 271,
+      "destroyed": 150,
+      "destroyedSharePercent": 55.4
+     },
+     {
+      "mmi": 8.0,
+      "observations": 1253,
+      "destroyed": 636,
+      "destroyedSharePercent": 50.8
+     }
+    ],
+    "direction": "DOES_NOT_INCREASE_WITH_INTENSITY",
+    "spearman": -1.0
+   }
+  ]
+ },
+ "withinAreaSummary": "In 0 of 2 analysis areas spanning two intensity bands the destroyed share is higher in the stronger band."
+}

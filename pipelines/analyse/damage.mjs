@@ -331,8 +331,14 @@ export async function analyseDamage() {
       destroyedRatePercent: rate(band.destroyed, band.graded),
       areasOfInterest: [...band.aois].sort(),
     }));
+  /*
+   * The rows above are renamed (graded -> structuresGraded), so the test must
+   * read the new name. It once read `band.graded`, which no longer exists: the
+   * table became [destroyed, NaN] and the test reported chi-square 0, p = 1.
+   * The independent Python re-implementation (professor_code/layer3) caught it.
+   */
   const copernicusDoseTest = chiSquareTest(
-    copernicusDose.map((band) => [band.destroyed, band.graded - band.destroyed]),
+    copernicusDose.map((band) => [band.destroyed, band.structuresGraded - band.destroyed]),
   );
   const copernicusDoseTrend = spearman(
     copernicusDose.map((band) => band.mmi),

@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "stage": 5,
- "generatedAt": "2026-09-21",
+ "generatedAt": "2026-11-30",
  "dataClass": "OBSERVED",
  "coverageStatement": {
   "headline": "EVERY FIGURE IN THIS FILE DESCRIBES THE AREAS THAT WERE EXAMINED, NOT NEPAL.",
@@ -273,7 +273,7 @@
     "chi-square and Spearman trend"
    ],
    "visualisation": "Destruction rate against intensity band, with each point labelled by the towns it contains.",
-   "validation": "Rates computed over 38589 graded structures; Cochran’s rule does NOT hold.",
+   "validation": "Rates computed over 38589 graded structures; Cochran’s rule holds.",
    "dataClass": "DERIVED",
    "limitations": [
     "INTENSITY BAND AND TOWN ARE THE SAME VARIABLE HERE. No area of interest spans two bands, so the gradient cannot be separated from which towns were graded.",
@@ -3888,30 +3888,30 @@
     "spearman": 1,
     "independenceTest": {
      "usable": true,
-     "statistic": 0,
+     "statistic": 797.3916974069167,
      "df": 2,
-     "p": 1,
-     "cramersV": null,
-     "total": null,
+     "p": 7.056558566607944e-174,
+     "cramersV": 0.14374875517890276,
+     "total": 38589,
      "expected": [
       [
-       null,
-       null
+       168.82572753893598,
+       14373.174272461065
       ],
       [
-       null,
-       null
+       221.27756614579283,
+       18838.722433854207
       ],
       [
-       null,
-       null
+       57.89670631527119,
+       4929.103293684729
       ]
      ],
-     "minExpected": null,
+     "minExpected": 57.89670631527119,
      "cellsBelowFive": 0,
      "shareBelowFive": 0,
-     "cochranSatisfied": false,
-     "cochranNote": "Cochran’s rule does NOT hold for this table, so the p-value is an approximation the cell counts do not support. Read the effect size, not the p-value."
+     "cochranSatisfied": true,
+     "cochranNote": "Cochran’s rule holds: no expected count below 1 and at most a fifth below 5."
     },
     "bandsAreDisjointByArea": true,
     "confound": "NO AREA OF INTEREST SPANS TWO INTENSITY BANDS. Intensity band and town are therefore the same variable in this table: the gradient shown is \"destruction rates were higher in the towns nearer the rupture\", which is consistent with a shaking effect and does not isolate one from building stock, terrain or the analyst who graded each area."

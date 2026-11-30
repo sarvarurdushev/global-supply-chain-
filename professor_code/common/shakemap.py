@@ -104,7 +104,8 @@ def contours_to_rings(features, min_ring_positions=4):
         if rings and open_parts == 0:
             levels[mmi] = rings
         elif rings:
-            excluded.append({"mmi": mmi, "reason": f"LEVEL DROPPED: {open_parts} of {len(parts)} parts run beyond the ShakeMap grid", "positions": None})
+            excluded.append({"mmi": mmi, "reason": (f"LEVEL DROPPED: {open_parts} of {len(parts)} parts run beyond the ShakeMap grid and cannot be closed, "
+                                       "so a containment count here would silently omit the rest of the area at this intensity"), "positions": None})
 
     ordered = sorted(levels)
     return {

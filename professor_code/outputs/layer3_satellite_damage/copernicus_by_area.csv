@@ -1,0 +1,8 @@
+aoi,total,graded,damaged,destroyed,slight,notAffected,notGraded,damagedShareOfGraded,destroyedShareOfGraded,destroyedShareOfAllRecords,ungradedShare,areaSqKm,structuresPerSqKm,damagedRatePercent,destroyedRatePercent,ungradedRatePercent
+BHARATPUR,18076,18076,50,6,44,18026,0,0.3,0.0,0.0,0.0,35.49,509.3,0.28,0.033,0.0
+POKHARA,16192,14542,42,8,34,14500,1650,0.3,0.1,0.0,10.2,35.09,461.4,0.29,0.055,10.2
+BIDUR,4791,4128,180,120,60,3948,663,4.4,2.9,2.5,13.8,36.87,129.9,4.4,2.9,13.8
+KATHMANDU,958,939,723,183,540,216,19,77.0,19.5,19.1,2.0,37.06,25.8,77.0,19.5,2.0
+CHILIME,859,859,200,129,71,659,0,23.3,15.0,15.0,0.0,35.05,24.5,23.3,15.0,0.0
+GORKHA,121,0,0,0,0,0,121,,,0.0,100.0,31.67,3.8,,,100.0
+HETAUDA,45,45,45,2,43,0,0,100.0,4.4,4.4,0.0,30.3,1.5,100.0,4.4,0.0

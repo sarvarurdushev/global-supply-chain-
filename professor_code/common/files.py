@@ -115,7 +115,9 @@ def section(title):
 
 def show(label, value):
     """Print one labelled result on one line."""
-    if isinstance(value, float):
+    if isinstance(value, (bool, np.bool_)):
+        value = "yes" if value else "NO"
+    elif isinstance(value, float):
         value = f"{value:,.4f}".rstrip("0").rstrip(".")
     elif isinstance(value, (int, np.integer)):
         value = f"{value:,}"
