@@ -1,0 +1,15 @@
+from,to,label,district,destinationSnapMetres,outcome,baselineKm,damagedKm,extraKm,extraShare
+n:190042:61679,n:189333:62008,Kathmandu → Dhading,Dhading,7259,UNCHANGED,61.74,61.74,0.0,0.0
+n:190042:61679,n:191908:61802,Kathmandu → Dolakha,Dolakha,4044,UNCHANGED,170.1,170.1,0.0,0.0
+n:190042:61679,n:188825:62440,Kathmandu → Gorkha,Gorkha,30390,NOT_ROUTABLE_BASELINE,,,,
+n:190042:61679,n:190638:61358,Kathmandu → Kavrepalanchok,Kavrepalanchok,4014,UNCHANGED,46.89,46.89,0.0,0.0
+n:190042:61679,n:190009:61374,Kathmandu → Lalitpur,Lalitpur,1821,UNCHANGED,67.14,67.14,0.0,0.0
+n:190042:61679,n:187846:62867,Kathmandu → Lamjung,Lamjung,5254,UNCHANGED,179.89,179.89,0.0,0.0
+n:190042:61679,n:189341:61131,Kathmandu → Makwanpur,Makwanpur,4105,UNCHANGED,84.43,84.43,0.0,0.0
+n:190042:61679,n:189704:62116,Kathmandu → Nuwakot,Nuwakot,1066,DETOUR,74.33,83.49,9.16,12.3
+n:190042:61679,n:192295:60536,Kathmandu → Okhaldhunga,Okhaldhunga,14449,NOT_ROUTABLE_BASELINE,,,,
+n:190042:61679,n:191735:61174,Kathmandu → Ramechhap,Ramechhap,7804,NOT_ROUTABLE_BASELINE,,,,
+n:190042:61679,n:190006:62709,Kathmandu → Rasuwa,Rasuwa,4792,NOT_ROUTABLE_BASELINE,,,,
+n:190042:61679,n:191310:60546,Kathmandu → Sindhuli,Sindhuli,1447,NOT_ROUTABLE_BASELINE,,,,
+n:190042:61679,n:190749:61873,Kathmandu → Sindhupalchok,Sindhupalchok,6786,UNCHANGED,87.54,87.54,0.0,0.0
+n:190042:61679,n:187579:62295,Kathmandu → Tanahu,Tanahu,2891,UNCHANGED,156.03,156.03,0.0,0.0

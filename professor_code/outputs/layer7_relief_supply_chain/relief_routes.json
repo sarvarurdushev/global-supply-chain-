@@ -1,0 +1,748 @@
+{
+ "results": {
+  "network": {
+   "routes": {
+    "pairs": 14,
+    "outcomes": {
+     "UNCHANGED": 8,
+     "NOT_ROUTABLE_BASELINE": 5,
+     "DETOUR": 1
+    },
+    "routes": [
+     {
+      "from": "n:190042:61679",
+      "to": "n:189333:62008",
+      "label": "Kathmandu → Dhading",
+      "district": "Dhading",
+      "destinationSnapMetres": 7259,
+      "outcome": "UNCHANGED",
+      "baselineKm": 61.74,
+      "damagedKm": 61.74,
+      "extraKm": 0.0,
+      "extraShare": 0.0
+     },
+     {
+      "from": "n:190042:61679",
+      "to": "n:191908:61802",
+      "label": "Kathmandu → Dolakha",
+      "district": "Dolakha",
+      "destinationSnapMetres": 4044,
+      "outcome": "UNCHANGED",
+      "baselineKm": 170.1,
+      "damagedKm": 170.1,
+      "extraKm": 0.0,
+      "extraShare": 0.0
+     },
+     {
+      "from": "n:190042:61679",
+      "to": "n:188825:62440",
+      "label": "Kathmandu → Gorkha",
+      "district": "Gorkha",
+      "destinationSnapMetres": 30390,
+      "outcome": "NOT_ROUTABLE_BASELINE",
+      "baselineKm": null,
+      "damagedKm": null,
+      "extraKm": null,
+      "extraShare": null
+     },
+     {
+      "from": "n:190042:61679",
+      "to": "n:190638:61358",
+      "label": "Kathmandu → Kavrepalanchok",
+      "district": "Kavrepalanchok",
+      "destinationSnapMetres": 4014,
+      "outcome": "UNCHANGED",
+      "baselineKm": 46.89,
+      "damagedKm": 46.89,
+      "extraKm": 0.0,
+      "extraShare": 0.0
+     },
+     {
+      "from": "n:190042:61679",
+      "to": "n:190009:61374",
+      "label": "Kathmandu → Lalitpur",
+      "district": "Lalitpur",
+      "destinationSnapMetres": 1821,
+      "outcome": "UNCHANGED",
+      "baselineKm": 67.14,
+      "damagedKm": 67.14,
+      "extraKm": 0.0,
+      "extraShare": 0.0
+     },
+     {
+      "from": "n:190042:61679",
+      "to": "n:187846:62867",
+      "label": "Kathmandu → Lamjung",
+      "district": "Lamjung",
+      "destinationSnapMetres": 5254,
+      "outcome": "UNCHANGED",
+      "baselineKm": 179.89,
+      "damagedKm": 179.89,
+      "extraKm": 0.0,
+      "extraShare": 0.0
+     },
+     {
+      "from": "n:190042:61679",
+      "to": "n:189341:61131",
+      "label": "Kathmandu → Makwanpur",
+      "district": "Makwanpur",
+      "destinationSnapMetres": 4105,
+      "outcome": "UNCHANGED",
+      "baselineKm": 84.43,
+      "damagedKm": 84.43,
+      "extraKm": 0.0,
+      "extraShare": 0.0
+     },
+     {
+      "from": "n:190042:61679",
+      "to": "n:189704:62116",
+      "label": "Kathmandu → Nuwakot",
+      "district": "Nuwakot",
+      "destinationSnapMetres": 1066,
+      "outcome": "DETOUR",
+      "baselineKm": 74.33,
+      "damagedKm": 83.49,
+      "extraKm": 9.16,
+      "extraShare": 12.3
+     },
+     {
+      "from": "n:190042:61679",
+      "to": "n:192295:60536",
+      "label": "Kathmandu → Okhaldhunga",
+      "district": "Okhaldhunga",
+      "destinationSnapMetres": 14449,
+      "outcome": "NOT_ROUTABLE_BASELINE",
+      "baselineKm": null,
+      "damagedKm": null,
+      "extraKm": null,
+      "extraShare": null
+     },
+     {
+      "from": "n:190042:61679",
+      "to": "n:191735:61174",
+      "label": "Kathmandu → Ramechhap",
+      "district": "Ramechhap",
+      "destinationSnapMetres": 7804,
+      "outcome": "NOT_ROUTABLE_BASELINE",
+      "baselineKm": null,
+      "damagedKm": null,
+      "extraKm": null,
+      "extraShare": null
+     },
+     {
+      "from": "n:190042:61679",
+      "to": "n:190006:62709",
+      "label": "Kathmandu → Rasuwa",
+      "district": "Rasuwa",
+      "destinationSnapMetres": 4792,
+      "outcome": "NOT_ROUTABLE_BASELINE",
+      "baselineKm": null,
+      "damagedKm": null,
+      "extraKm": null,
+      "extraShare": null
+     },
+     {
+      "from": "n:190042:61679",
+      "to": "n:191310:60546",
+      "label": "Kathmandu → Sindhuli",
+      "district": "Sindhuli",
+      "destinationSnapMetres": 1447,
+      "outcome": "NOT_ROUTABLE_BASELINE",
+      "baselineKm": null,
+      "damagedKm": null,
+      "extraKm": null,
+      "extraShare": null
+     },
+     {
+      "from": "n:190042:61679",
+      "to": "n:190749:61873",
+      "label": "Kathmandu → Sindhupalchok",
+      "district": "Sindhupalchok",
+      "destinationSnapMetres": 6786,
+      "outcome": "UNCHANGED",
+      "baselineKm": 87.54,
+      "damagedKm": 87.54,
+      "extraKm": 0.0,
+      "extraShare": 0.0
+     },
+     {
+      "from": "n:190042:61679",
+      "to": "n:187579:62295",
+      "label": "Kathmandu → Tanahu",
+      "district": "Tanahu",
+      "destinationSnapMetres": 2891,
+      "outcome": "UNCHANGED",
+      "baselineKm": 156.03,
+      "damagedKm": 156.03,
+      "extraKm": 0.0,
+      "extraShare": 0.0
+     }
+    ],
+    "detourExtraKm": {
+     "count": 1,
+     "totalExtraKm": 9.16,
+     "maxExtraKm": 9.16,
+     "medianExtraKm": 9.16
+    },
+    "origin": {
+     "district": "Kathmandu",
+     "snapMetres": 478
+    }
+   },
+   "alternativeRoutes": {
+    "k": 4,
+    "pairs": 14,
+    "routes": [
+     {
+      "from": "n:190042:61679",
+      "to": "n:189333:62008",
+      "label": "Kathmandu → Dhading",
+      "district": "Dhading",
+      "destinationSnapMetres": 7259,
+      "alternativesBaseline": 4,
+      "alternativesDamaged": 4,
+      "lost": 0,
+      "baselineKm": 61.74,
+      "baselineLongestAlternativeKm": 61.74
+     },
+     {
+      "from": "n:190042:61679",
+      "to": "n:191908:61802",
+      "label": "Kathmandu → Dolakha",
+      "district": "Dolakha",
+      "destinationSnapMetres": 4044,
+      "alternativesBaseline": 4,
+      "alternativesDamaged": 4,
+      "lost": 0,
+      "baselineKm": 170.1,
+      "baselineLongestAlternativeKm": 170.1
+     },
+     {
+      "from": "n:190042:61679",
+      "to": "n:188825:62440",
+      "label": "Kathmandu → Gorkha",
+      "district": "Gorkha",
+      "destinationSnapMetres": 30390,
+      "alternativesBaseline": 0,
+      "alternativesDamaged": 0,
+      "lost": 0,
+      "baselineKm": null,
+      "baselineLongestAlternativeKm": null
+     },
+     {
+      "from": "n:190042:61679",
+      "to": "n:190638:61358",
+      "label": "Kathmandu → Kavrepalanchok",
+      "district": "Kavrepalanchok",
+      "destinationSnapMetres": 4014,
+      "alternativesBaseline": 4,
+      "alternativesDamaged": 4,
+      "lost": 0,
+      "baselineKm": 46.89,
+      "baselineLongestAlternativeKm": 46.9
+     },
+     {
+      "from": "n:190042:61679",
+      "to": "n:190009:61374",
+      "label": "Kathmandu → Lalitpur",
+      "district": "Lalitpur",
+      "destinationSnapMetres": 1821,
+      "alternativesBaseline": 4,
+      "alternativesDamaged": 4,
+      "lost": 0,
+      "baselineKm": 67.14,
+      "baselineLongestAlternativeKm": 67.18
+     },
+     {
+      "from": "n:190042:61679",
+      "to": "n:187846:62867",
+      "label": "Kathmandu → Lamjung",
+      "district": "Lamjung",
+      "destinationSnapMetres": 5254,
+      "alternativesBaseline": 4,
+      "alternativesDamaged": 4,
+      "lost": 0,
+      "baselineKm": 179.89,
+      "baselineLongestAlternativeKm": 179.89
+     },
+     {
+      "from": "n:190042:61679",
+      "to": "n:189341:61131",
+      "label": "Kathmandu → Makwanpur",
+      "district": "Makwanpur",
+      "destinationSnapMetres": 4105,
+      "alternativesBaseline": 4,
+      "alternativesDamaged": 4,
+      "lost": 0,
+      "baselineKm": 84.43,
+      "baselineLongestAlternativeKm": 84.43
+     },
+     {
+      "from": "n:190042:61679",
+      "to": "n:189704:62116",
+      "label": "Kathmandu → Nuwakot",
+      "district": "Nuwakot",
+      "destinationSnapMetres": 1066,
+      "alternativesBaseline": 4,
+      "alternativesDamaged": 4,
+      "lost": 0,
+      "baselineKm": 74.33,
+      "baselineLongestAlternativeKm": 74.36
+     },
+     {
+      "from": "n:190042:61679",
+      "to": "n:192295:60536",
+      "label": "Kathmandu → Okhaldhunga",
+      "district": "Okhaldhunga",
+      "destinationSnapMetres": 14449,
+      "alternativesBaseline": 0,
+      "alternativesDamaged": 0,
+      "lost": 0,
+      "baselineKm": null,
+      "baselineLongestAlternativeKm": null
+     },
+     {
+      "from": "n:190042:61679",
+      "to": "n:191735:61174",
+      "label": "Kathmandu → Ramechhap",
+      "district": "Ramechhap",
+      "destinationSnapMetres": 7804,
+      "alternativesBaseline": 0,
+      "alternativesDamaged": 0,
+      "lost": 0,
+      "baselineKm": null,
+      "baselineLongestAlternativeKm": null
+     },
+     {
+      "from": "n:190042:61679",
+      "to": "n:190006:62709",
+      "label": "Kathmandu → Rasuwa",
+      "district": "Rasuwa",
+      "destinationSnapMetres": 4792,
+      "alternativesBaseline": 0,
+      "alternativesDamaged": 0,
+      "lost": 0,
+      "baselineKm": null,
+      "baselineLongestAlternativeKm": null
+     },
+     {
+      "from": "n:190042:61679",
+      "to": "n:191310:60546",
+      "label": "Kathmandu → Sindhuli",
+      "district": "Sindhuli",
+      "destinationSnapMetres": 1447,
+      "alternativesBaseline": 0,
+      "alternativesDamaged": 0,
+      "lost": 0,
+      "baselineKm": null,
+      "baselineLongestAlternativeKm": null
+     },
+     {
+      "from": "n:190042:61679",
+      "to": "n:190749:61873",
+      "label": "Kathmandu → Sindhupalchok",
+      "district": "Sindhupalchok",
+      "destinationSnapMetres": 6786,
+      "alternativesBaseline": 4,
+      "alternativesDamaged": 4,
+      "lost": 0,
+      "baselineKm": 87.54,
+      "baselineLongestAlternativeKm": 87.55
+     },
+     {
+      "from": "n:190042:61679",
+      "to": "n:187579:62295",
+      "label": "Kathmandu → Tanahu",
+      "district": "Tanahu",
+      "destinationSnapMetres": 2891,
+      "alternativesBaseline": 4,
+      "alternativesDamaged": 4,
+      "lost": 0,
+      "baselineKm": 156.03,
+      "baselineLongestAlternativeKm": 156.03
+     }
+    ],
+    "pairsWithAlternativeBaseline": 9,
+    "pairsThatLostAnAlternative": 0,
+    "routablePairs": 9,
+    "saturated": true
+   },
+   "bridgesOnly": {
+    "bridges": 5,
+    "matchedToNetwork": 1,
+    "disabledEdgeIds": [
+     "e2015f",
+     "e2015r"
+    ],
+    "unmatched": 4,
+    "components": 41,
+    "newComponents": 1,
+    "largestComponent": 1913,
+    "routeOutcomes": {
+     "UNCHANGED": 9,
+     "NOT_ROUTABLE_BASELINE": 5
+    }
+   },
+   "destinations": [
+    {
+     "district": "Dhading",
+     "centroid": [
+      84.97264,
+      27.87837
+     ],
+     "nodeId": "n:189333:62008",
+     "snapMetres": 7259,
+     "componentSize": 1927
+    },
+    {
+     "district": "Dolakha",
+     "centroid": [
+      86.20957,
+      27.7931
+     ],
+     "nodeId": "n:191908:61802",
+     "snapMetres": 4044,
+     "componentSize": 1927
+    },
+    {
+     "district": "Gorkha",
+     "centroid": [
+      84.77672,
+      28.31783
+     ],
+     "nodeId": "n:188825:62440",
+     "snapMetres": 30390,
+     "componentSize": 8
+    },
+    {
+     "district": "Kavrepalanchok",
+     "centroid": [
+      85.59687,
+      27.53396
+     ],
+     "nodeId": "n:190638:61358",
+     "snapMetres": 4014,
+     "componentSize": 1927
+    },
+    {
+     "district": "Lalitpur",
+     "centroid": [
+      85.34571,
+      27.55024
+     ],
+     "nodeId": "n:190009:61374",
+     "snapMetres": 1821,
+     "componentSize": 1927
+    },
+    {
+     "district": "Lamjung",
+     "centroid": [
+      84.41816,
+      28.26146
+     ],
+     "nodeId": "n:187846:62867",
+     "snapMetres": 5254,
+     "componentSize": 1927
+    },
+    {
+     "district": "Makwanpur",
+     "centroid": [
+      85.08499,
+      27.45506
+     ],
+     "nodeId": "n:189341:61131",
+     "snapMetres": 4105,
+     "componentSize": 1927
+    },
+    {
+     "district": "Nuwakot",
+     "centroid": [
+      85.20573,
+      27.90917
+     ],
+     "nodeId": "n:189704:62116",
+     "snapMetres": 1066,
+     "componentSize": 1927
+    },
+    {
+     "district": "Okhaldhunga",
+     "centroid": [
+      86.38875,
+      27.31946
+     ],
+     "nodeId": "n:192295:60536",
+     "snapMetres": 14449,
+     "componentSize": 104
+    },
+    {
+     "district": "Ramechhap",
+     "centroid": [
+      86.18368,
+      27.51684
+     ],
+     "nodeId": "n:191735:61174",
+     "snapMetres": 7804,
+     "componentSize": 27
+    },
+    {
+     "district": "Rasuwa",
+     "centroid": [
+      85.39099,
+      28.16961
+     ],
+     "nodeId": "n:190006:62709",
+     "snapMetres": 4792,
+     "componentSize": 29
+    },
+    {
+     "district": "Sindhuli",
+     "centroid": [
+      85.94213,
+      27.19749
+     ],
+     "nodeId": "n:191310:60546",
+     "snapMetres": 1447,
+     "componentSize": 104
+    },
+    {
+     "district": "Sindhupalchok",
+     "centroid": [
+      85.70031,
+      27.84788
+     ],
+     "nodeId": "n:190749:61873",
+     "snapMetres": 6786,
+     "componentSize": 1927
+    },
+    {
+     "district": "Tanahu",
+     "centroid": [
+      84.23892,
+      27.95702
+     ],
+     "nodeId": "n:187579:62295",
+     "snapMetres": 2891,
+     "componentSize": 1927
+    }
+   ],
+   "centrality": {
+    "nodes": 2268,
+    "weight": "hop count",
+    "mostChanged": [
+     {
+      "id": "n:189670:61965",
+      "before": 0.014997,
+      "after": 0.0,
+      "change": -0.014997
+     },
+     {
+      "id": "n:189640:61957",
+      "before": 0.014707,
+      "after": 0.0,
+      "change": -0.014707
+     },
+     {
+      "id": "n:189674:61995",
+      "before": 0.015288,
+      "after": 0.000742,
+      "change": -0.014546
+     },
+     {
+      "id": "n:189713:61948",
+      "before": 0.01558,
+      "after": 0.001483,
+      "change": -0.014098
+     },
+     {
+      "id": "n:189593:61961",
+      "before": 0.014417,
+      "after": 0.000742,
+      "change": -0.013676
+     },
+     {
+      "id": "n:189743:61941",
+      "before": 0.015874,
+      "after": 0.002223,
+      "change": -0.013651
+     },
+     {
+      "id": "n:189793:61929",
+      "before": 0.016174,
+      "after": 0.002962,
+      "change": -0.013212
+     },
+     {
+      "id": "n:189578:61990",
+      "before": 0.014323,
+      "after": 0.001483,
+      "change": -0.012841
+     },
+     {
+      "id": "n:189796:61927",
+      "before": 0.016482,
+      "after": 0.003701,
+      "change": -0.012781
+     },
+     {
+      "id": "n:189797:61926",
+      "before": 0.016795,
+      "after": 0.004438,
+      "change": -0.012357
+     },
+     {
+      "id": "n:189545:62028",
+      "before": 0.014438,
+      "after": 0.002223,
+      "change": -0.012215
+     },
+     {
+      "id": "n:189544:62028",
+      "before": 0.014582,
+      "after": 0.002962,
+      "change": -0.01162
+     },
+     {
+      "id": "n:189776:61645",
+      "before": 0.142953,
+      "after": 0.154093,
+      "change": 0.011139
+     },
+     {
+      "id": "n:189750:61647",
+      "before": 0.142648,
+      "after": 0.153787,
+      "change": 0.011139
+     },
+     {
+      "id": "n:189730:61657",
+      "before": 0.142343,
+      "after": 0.153481,
+      "change": 0.011138
+     }
+    ],
+    "mostCentralBaseline": [
+     {
+      "id": "n:189912:61637",
+      "betweenness": 0.261561,
+      "node": {
+       "lon": 85.300239,
+       "lat": 27.684823
+      }
+     },
+     {
+      "id": "n:189984:61597",
+      "betweenness": 0.259584,
+      "node": {
+       "lon": 85.332194,
+       "lat": 27.666649
+      }
+     },
+     {
+      "id": "n:189962:61578",
+      "betweenness": 0.235964,
+      "node": {
+       "lon": 85.322395,
+       "lat": 27.658054
+      }
+     },
+     {
+      "id": "n:189906:61638",
+      "betweenness": 0.234006,
+      "node": {
+       "lon": 85.297239,
+       "lat": 27.684933
+      }
+     },
+     {
+      "id": "n:189908:61638",
+      "betweenness": 0.233266,
+      "node": {
+       "lon": 85.298053,
+       "lat": 27.684843
+      }
+     },
+     {
+      "id": "n:189931:61597",
+      "betweenness": 0.232777,
+      "node": {
+       "lon": 85.308374,
+       "lat": 27.666804
+      }
+     },
+     {
+      "id": "n:189913:61637",
+      "betweenness": 0.231757,
+      "node": {
+       "lon": 85.300271,
+       "lat": 27.684698
+      }
+     },
+     {
+      "id": "n:189914:61637",
+      "betweenness": 0.231632,
+      "node": {
+       "lon": 85.300756,
+       "lat": 27.684535
+      }
+     },
+     {
+      "id": "n:189917:61614",
+      "betweenness": 0.231524,
+      "node": {
+       "lon": 85.302244,
+       "lat": 27.674469
+      }
+     },
+     {
+      "id": "n:189926:61602",
+      "betweenness": 0.231442,
+      "node": {
+       "lon": 85.306272,
+       "lat": 27.668889
+      }
+     },
+     {
+      "id": "n:189930:61597",
+      "betweenness": 0.230455,
+      "node": {
+       "lon": 85.307985,
+       "lat": 27.666586
+      }
+     },
+     {
+      "id": "n:189967:61579",
+      "betweenness": 0.229075,
+      "node": {
+       "lon": 85.324801,
+       "lat": 27.658762
+      }
+     },
+     {
+      "id": "n:189953:61585",
+      "betweenness": 0.226861,
+      "node": {
+       "lon": 85.318243,
+       "lat": 27.661427
+      }
+     },
+     {
+      "id": "n:189958:61581",
+      "betweenness": 0.224552,
+      "node": {
+       "lon": 85.320911,
+       "lat": 27.65926
+      }
+     },
+     {
+      "id": "n:189959:61580",
+      "betweenness": 0.22448,
+      "node": {
+       "lon": 85.321001,
+       "lat": 27.659185
+      }
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,6 @@
+toleranceMetres,matched,matchedShare,distinctEdges
+25,21,11.4,10
+50,22,12.0,10
+100,22,12.0,10
+250,24,13.0,12
+500,27,14.7,12

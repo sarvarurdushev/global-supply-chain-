@@ -1,0 +1,1316 @@
+{
+ "results": {
+  "geometry": {
+   "blockedRoads": {
+    "features": 179,
+    "totalLengthKm": 19.93,
+    "lengthMetres": {
+     "min": 7,
+     "p25": 39,
+     "median": 65,
+     "p75": 115,
+     "max": 1178
+    },
+    "vertices": {
+     "min": 2,
+     "median": 5,
+     "max": 68
+    },
+    "vertexSpacingMetres": {
+     "p10": 5.2,
+     "median": 13.7,
+     "p90": 34.4
+    }
+   },
+   "landslides": {
+    "features": 51,
+    "totalAreaHectares": 325.9,
+    "totalAreaSqKm": 3.259,
+    "areaSqMetres": {
+     "min": 568,
+     "median": 9144,
+     "p90": 152189,
+     "max": 840871
+    },
+    "equivalentRadiusMetres": {
+     "min": 13,
+     "median": 54,
+     "p90": 220,
+     "max": 517
+    }
+   }
+  },
+  "distribution": {
+   "blockedRoads": {
+    "byDistrict": [
+     {
+      "id": "Sindhupalchok",
+      "count": 65,
+      "lengthMetres": 5804,
+      "areaHectares": 0.0
+     },
+     {
+      "id": "Dolakha",
+      "count": 33,
+      "lengthMetres": 3327,
+      "areaHectares": 0.0
+     },
+     {
+      "id": "Rasuwa",
+      "count": 22,
+      "lengthMetres": 5283,
+      "areaHectares": 0.0
+     },
+     {
+      "id": "Gorkha",
+      "count": 20,
+      "lengthMetres": 2370,
+      "areaHectares": 0.0
+     },
+     {
+      "id": "Okhaldhunga",
+      "count": 11,
+      "lengthMetres": 1101,
+      "areaHectares": 0.0
+     },
+     {
+      "id": "Nuwakot",
+      "count": 8,
+      "lengthMetres": 369,
+      "areaHectares": 0.0
+     },
+     {
+      "id": "Dhading",
+      "count": 5,
+      "lengthMetres": 286,
+      "areaHectares": 0.0
+     },
+     {
+      "id": "Kavrepalanchok",
+      "count": 5,
+      "lengthMetres": 438,
+      "areaHectares": 0.0
+     },
+     {
+      "id": "Sindhuli",
+      "count": 3,
+      "lengthMetres": 160,
+      "areaHectares": 0.0
+     },
+     {
+      "id": "Lalitpur",
+      "count": 1,
+      "lengthMetres": 125,
+      "areaHectares": 0.0
+     },
+     {
+      "id": "Makwanpur",
+      "count": 1,
+      "lengthMetres": 93,
+      "areaHectares": 0.0
+     },
+     {
+      "id": "Kathmandu",
+      "count": 1,
+      "lengthMetres": 37,
+      "areaHectares": 0.0
+     },
+     {
+      "id": "Tanahu",
+      "count": 1,
+      "lengthMetres": 25,
+      "areaHectares": 0.0
+     },
+     {
+      "id": "Ramechhap",
+      "count": 1,
+      "lengthMetres": 67,
+      "areaHectares": 0.0
+     },
+     {
+      "id": "(outside the district layer)",
+      "count": 1,
+      "lengthMetres": 432,
+      "areaHectares": 0.0
+     },
+     {
+      "id": "Lamjung",
+      "count": 1,
+      "lengthMetres": 18,
+      "areaHectares": 0.0
+     }
+    ],
+    "byIntensity": [
+     {
+      "id": "MMI 6",
+      "count": 8,
+      "lengthMetres": 779,
+      "areaHectares": 0.0
+     },
+     {
+      "id": "MMI 6.5",
+      "count": 3,
+      "lengthMetres": 322,
+      "areaHectares": 0.0
+     },
+     {
+      "id": "MMI 7",
+      "count": 13,
+      "lengthMetres": 880,
+      "areaHectares": 0.0
+     },
+     {
+      "id": "MMI 7.5",
+      "count": 114,
+      "lengthMetres": 13909,
+      "areaHectares": 0.0
+     },
+     {
+      "id": "MMI 8",
+      "count": 41,
+      "lengthMetres": 4044,
+      "areaHectares": 0.0
+     }
+    ]
+   },
+   "bridgesOut": {
+    "byDistrict": [
+     {
+      "id": "Kavrepalanchok",
+      "count": 2,
+      "lengthMetres": 0,
+      "areaHectares": 0.0
+     },
+     {
+      "id": "Sindhupalchok",
+      "count": 2,
+      "lengthMetres": 0,
+      "areaHectares": 0.0
+     },
+     {
+      "id": "Okhaldhunga",
+      "count": 1,
+      "lengthMetres": 0,
+      "areaHectares": 0.0
+     }
+    ],
+    "byIntensity": [
+     {
+      "id": "MMI 6.5",
+      "count": 1,
+      "lengthMetres": 0,
+      "areaHectares": 0.0
+     },
+     {
+      "id": "MMI 7.5",
+      "count": 4,
+      "lengthMetres": 0,
+      "areaHectares": 0.0
+     }
+    ]
+   },
+   "landslides": {
+    "byDistrict": [
+     {
+      "id": "Sindhupalchok",
+      "count": 23,
+      "lengthMetres": 0,
+      "areaHectares": 173.71
+     },
+     {
+      "id": "Gorkha",
+      "count": 9,
+      "lengthMetres": 0,
+      "areaHectares": 34.48
+     },
+     {
+      "id": "Rasuwa",
+      "count": 5,
+      "lengthMetres": 0,
+      "areaHectares": 103.04
+     },
+     {
+      "id": "Dhading",
+      "count": 5,
+      "lengthMetres": 0,
+      "areaHectares": 2.24
+     },
+     {
+      "id": "Dolakha",
+      "count": 4,
+      "lengthMetres": 0,
+      "areaHectares": 6.1
+     },
+     {
+      "id": "Ramechhap",
+      "count": 3,
+      "lengthMetres": 0,
+      "areaHectares": 1.76
+     },
+     {
+      "id": "(outside the district layer)",
+      "count": 2,
+      "lengthMetres": 0,
+      "areaHectares": 4.6
+     }
+    ],
+    "byIntensity": [
+     {
+      "id": "MMI 7",
+      "count": 3,
+      "lengthMetres": 0,
+      "areaHectares": 5.02
+     },
+     {
+      "id": "MMI 7.5",
+      "count": 36,
+      "lengthMetres": 0,
+      "areaHectares": 299.83
+     },
+     {
+      "id": "MMI 8",
+      "count": 12,
+      "lengthMetres": 0,
+      "areaHectares": 21.07
+     }
+    ]
+   }
+  },
+  "bridges": [
+   {
+    "lon": 86.43463,
+    "lat": 27.34119,
+    "district": "Okhaldhunga",
+    "mmi": 6.5,
+    "sensedOn": "2015-04-26",
+    "producedOn": "2015-04-29",
+    "nearestLandslideMetres": 43363
+   },
+   {
+    "lon": 85.78274,
+    "lat": 27.44397,
+    "district": "Kavrepalanchok",
+    "mmi": 7.5,
+    "sensedOn": "2015-05-04",
+    "producedOn": "2015-05-05",
+    "nearestLandslideMetres": 20050
+   },
+   {
+    "lon": 85.65188,
+    "lat": 27.93908,
+    "district": "Sindhupalchok",
+    "mmi": 7.5,
+    "sensedOn": "2015-05-03",
+    "producedOn": "2015-05-03",
+    "nearestLandslideMetres": 1408
+   },
+   {
+    "lon": 85.68713,
+    "lat": 27.98667,
+    "district": "Sindhupalchok",
+    "mmi": 7.5,
+    "sensedOn": "2015-05-03",
+    "producedOn": "2015-05-03",
+    "nearestLandslideMetres": 3256
+   },
+   {
+    "lon": 85.71658,
+    "lat": 27.62395,
+    "district": "Kavrepalanchok",
+    "mmi": 7.5,
+    "sensedOn": "2015-05-06",
+    "producedOn": "2015-05-06",
+    "nearestLandslideMetres": 21421
+   }
+  ],
+  "landslideRoadAssociation": {
+   "tolerance": {
+    "headlineMetres": 50,
+    "geometryFloorMetres": 13.7,
+    "landslideCharacteristicRadiusMetres": 54
+   },
+   "roadToLandslide": {
+    "roadFeatures": 179,
+    "landslideFeatures": 51,
+    "curve": [
+     {
+      "toleranceMetres": 0,
+      "features": 14,
+      "featureShare": 7.8,
+      "lengthMetres": 1377,
+      "lengthShare": 6.9
+     },
+     {
+      "toleranceMetres": 25,
+      "features": 16,
+      "featureShare": 8.9,
+      "lengthMetres": 1449,
+      "lengthShare": 7.3
+     },
+     {
+      "toleranceMetres": 50,
+      "features": 17,
+      "featureShare": 9.5,
+      "lengthMetres": 1550,
+      "lengthShare": 7.8
+     },
+     {
+      "toleranceMetres": 100,
+      "features": 20,
+      "featureShare": 11.2,
+      "lengthMetres": 1763,
+      "lengthShare": 8.8
+     },
+     {
+      "toleranceMetres": 250,
+      "features": 22,
+      "featureShare": 12.3,
+      "lengthMetres": 1853,
+      "lengthShare": 9.3
+     },
+     {
+      "toleranceMetres": 500,
+      "features": 26,
+      "featureShare": 14.5,
+      "lengthMetres": 2955,
+      "lengthShare": 14.8
+     },
+     {
+      "toleranceMetres": 1000,
+      "features": 26,
+      "featureShare": 14.5,
+      "lengthMetres": 2955,
+      "lengthShare": 14.8
+     }
+    ],
+    "distanceMetres": {
+     "min": 0,
+     "p25": 1968,
+     "median": 7684,
+     "p75": 11699,
+     "max": 58636
+    }
+   },
+   "landslideToRoad": {
+    "landslideFeatures": 51,
+    "perLandslide": [
+     {
+      "distanceMetres": 0,
+      "nearestRoad": 147
+     },
+     {
+      "distanceMetres": 8627,
+      "nearestRoad": 177
+     },
+     {
+      "distanceMetres": 12736,
+      "nearestRoad": 177
+     },
+     {
+      "distanceMetres": 3854,
+      "nearestRoad": 117
+     },
+     {
+      "distanceMetres": 5752,
+      "nearestRoad": 32
+     },
+     {
+      "distanceMetres": 370,
+      "nearestRoad": 40
+     },
+     {
+      "distanceMetres": 291,
+      "nearestRoad": 36
+     },
+     {
+      "distanceMetres": 0,
+      "nearestRoad": 40
+     },
+     {
+      "distanceMetres": 434,
+      "nearestRoad": 36
+     },
+     {
+      "distanceMetres": 533,
+      "nearestRoad": 36
+     },
+     {
+      "distanceMetres": 0,
+      "nearestRoad": 36
+     },
+     {
+      "distanceMetres": 478,
+      "nearestRoad": 40
+     },
+     {
+      "distanceMetres": 8934,
+      "nearestRoad": 47
+     },
+     {
+      "distanceMetres": 0,
+      "nearestRoad": 45
+     },
+     {
+      "distanceMetres": 11745,
+      "nearestRoad": 47
+     },
+     {
+      "distanceMetres": 15664,
+      "nearestRoad": 47
+     },
+     {
+      "distanceMetres": 13343,
+      "nearestRoad": 47
+     },
+     {
+      "distanceMetres": 3619,
+      "nearestRoad": 67
+     },
+     {
+      "distanceMetres": 3374,
+      "nearestRoad": 67
+     },
+     {
+      "distanceMetres": 2299,
+      "nearestRoad": 67
+     },
+     {
+      "distanceMetres": 2174,
+      "nearestRoad": 67
+     },
+     {
+      "distanceMetres": 1763,
+      "nearestRoad": 67
+     },
+     {
+      "distanceMetres": 2155,
+      "nearestRoad": 67
+     },
+     {
+      "distanceMetres": 3084,
+      "nearestRoad": 67
+     },
+     {
+      "distanceMetres": 2693,
+      "nearestRoad": 67
+     },
+     {
+      "distanceMetres": 2628,
+      "nearestRoad": 67
+     },
+     {
+      "distanceMetres": 2337,
+      "nearestRoad": 62
+     },
+     {
+      "distanceMetres": 822,
+      "nearestRoad": 60
+     },
+     {
+      "distanceMetres": 82,
+      "nearestRoad": 60
+     },
+     {
+      "distanceMetres": 89,
+      "nearestRoad": 59
+     },
+     {
+      "distanceMetres": 4742,
+      "nearestRoad": 111
+     },
+     {
+      "distanceMetres": 4428,
+      "nearestRoad": 111
+     },
+     {
+      "distanceMetres": 1186,
+      "nearestRoad": 68
+     },
+     {
+      "distanceMetres": 928,
+      "nearestRoad": 68
+     },
+     {
+      "distanceMetres": 482,
+      "nearestRoad": 68
+     },
+     {
+      "distanceMetres": 742,
+      "nearestRoad": 69
+     },
+     {
+      "distanceMetres": 0,
+      "nearestRoad": 68
+     },
+     {
+      "distanceMetres": 3163,
+      "nearestRoad": 71
+     },
+     {
+      "distanceMetres": 1773,
+      "nearestRoad": 69
+     },
+     {
+      "distanceMetres": 0,
+      "nearestRoad": 80
+     },
+     {
+      "distanceMetres": 10178,
+      "nearestRoad": 81
+     },
+     {
+      "distanceMetres": 1565,
+      "nearestRoad": 116
+     },
+     {
+      "distanceMetres": 1332,
+      "nearestRoad": 116
+     },
+     {
+      "distanceMetres": 0,
+      "nearestRoad": 115
+     },
+     {
+      "distanceMetres": 0,
+      "nearestRoad": 116
+     },
+     {
+      "distanceMetres": 0,
+      "nearestRoad": 140
+     },
+     {
+      "distanceMetres": 0,
+      "nearestRoad": 138
+     },
+     {
+      "distanceMetres": 4609,
+      "nearestRoad": 138
+     },
+     {
+      "distanceMetres": 3897,
+      "nearestRoad": 138
+     },
+     {
+      "distanceMetres": 3786,
+      "nearestRoad": 138
+     },
+     {
+      "distanceMetres": 6421,
+      "nearestRoad": 138
+     }
+    ],
+    "curve": [
+     {
+      "toleranceMetres": 0,
+      "features": 10,
+      "featureShare": 19.6
+     },
+     {
+      "toleranceMetres": 25,
+      "features": 10,
+      "featureShare": 19.6
+     },
+     {
+      "toleranceMetres": 50,
+      "features": 10,
+      "featureShare": 19.6
+     },
+     {
+      "toleranceMetres": 100,
+      "features": 12,
+      "featureShare": 23.5
+     },
+     {
+      "toleranceMetres": 250,
+      "features": 12,
+      "featureShare": 23.5
+     },
+     {
+      "toleranceMetres": 500,
+      "features": 17,
+      "featureShare": 33.3
+     },
+     {
+      "toleranceMetres": 1000,
+      "features": 21,
+      "featureShare": 41.2
+     }
+    ],
+    "distanceMetres": {
+     "min": 0,
+     "median": 1773,
+     "max": 15664
+    }
+   },
+   "headline": {
+    "toleranceMetres": 50,
+    "features": 17,
+    "featureShare": 9.5,
+    "lengthMetres": 1550,
+    "lengthShare": 7.8
+   }
+  },
+  "landslides": [
+   {
+    "index": 0,
+    "lon": 86.2218,
+    "lat": 27.85095,
+    "areaHectares": 1.2,
+    "district": "Dolakha",
+    "mmi": 7.5,
+    "nearestBlockedRoadMetres": 0,
+    "peopleWithin1Km": 337,
+    "nearestPopulatedCellKm": 0.12
+   },
+   {
+    "index": 1,
+    "lon": 86.14284,
+    "lat": 28.14205,
+    "areaHectares": 1.4,
+    "district": null,
+    "mmi": 7.0,
+    "nearestBlockedRoadMetres": 8627,
+    "peopleWithin1Km": 0,
+    "nearestPopulatedCellKm": null
+   },
+   {
+    "index": 2,
+    "lon": 86.1426,
+    "lat": 28.18194,
+    "areaHectares": 3.2,
+    "district": null,
+    "mmi": 7.0,
+    "nearestBlockedRoadMetres": 12736,
+    "peopleWithin1Km": 0,
+    "nearestPopulatedCellKm": null
+   },
+   {
+    "index": 3,
+    "lon": 84.79432,
+    "lat": 28.55564,
+    "areaHectares": 15.22,
+    "district": "Gorkha",
+    "mmi": 7.5,
+    "nearestBlockedRoadMetres": 3854,
+    "peopleWithin1Km": 19,
+    "nearestPopulatedCellKm": null
+   },
+   {
+    "index": 4,
+    "lon": 85.39817,
+    "lat": 28.15494,
+    "areaHectares": 0.71,
+    "district": "Rasuwa",
+    "mmi": 7.5,
+    "nearestBlockedRoadMetres": 5752,
+    "peopleWithin1Km": 74,
+    "nearestPopulatedCellKm": 4.96
+   },
+   {
+    "index": 5,
+    "lon": 84.72497,
+    "lat": 28.19634,
+    "areaHectares": 0.2,
+    "district": "Gorkha",
+    "mmi": 8.0,
+    "nearestBlockedRoadMetres": 370,
+    "peopleWithin1Km": 307,
+    "nearestPopulatedCellKm": 0.43
+   },
+   {
+    "index": 6,
+    "lon": 84.72411,
+    "lat": 28.19609,
+    "areaHectares": 0.6,
+    "district": "Gorkha",
+    "mmi": 8.0,
+    "nearestBlockedRoadMetres": 291,
+    "peopleWithin1Km": 345,
+    "nearestPopulatedCellKm": 0.37
+   },
+   {
+    "index": 7,
+    "lon": 84.72906,
+    "lat": 28.19673,
+    "areaHectares": 0.06,
+    "district": "Gorkha",
+    "mmi": 8.0,
+    "nearestBlockedRoadMetres": 0,
+    "peopleWithin1Km": 307,
+    "nearestPopulatedCellKm": 0.47
+   },
+   {
+    "index": 8,
+    "lon": 84.72401,
+    "lat": 28.19739,
+    "areaHectares": 0.18,
+    "district": "Gorkha",
+    "mmi": 8.0,
+    "nearestBlockedRoadMetres": 434,
+    "peopleWithin1Km": 307,
+    "nearestPopulatedCellKm": 0.44
+   },
+   {
+    "index": 9,
+    "lon": 84.72347,
+    "lat": 28.19869,
+    "areaHectares": 0.3,
+    "district": "Gorkha",
+    "mmi": 8.0,
+    "nearestBlockedRoadMetres": 533,
+    "peopleWithin1Km": 346,
+    "nearestPopulatedCellKm": 0.29
+   },
+   {
+    "index": 10,
+    "lon": 84.723,
+    "lat": 28.19265,
+    "areaHectares": 16.84,
+    "district": "Gorkha",
+    "mmi": 8.0,
+    "nearestBlockedRoadMetres": 0,
+    "peopleWithin1Km": 330,
+    "nearestPopulatedCellKm": 0.03
+   },
+   {
+    "index": 11,
+    "lon": 84.72451,
+    "lat": 28.19915,
+    "areaHectares": 0.28,
+    "district": "Gorkha",
+    "mmi": 8.0,
+    "nearestBlockedRoadMetres": 478,
+    "peopleWithin1Km": 307,
+    "nearestPopulatedCellKm": 0.28
+   },
+   {
+    "index": 12,
+    "lon": 85.45202,
+    "lat": 28.19861,
+    "areaHectares": 8.14,
+    "district": "Rasuwa",
+    "mmi": 7.5,
+    "nearestBlockedRoadMetres": 8934,
+    "peopleWithin1Km": 6,
+    "nearestPopulatedCellKm": 11.1
+   },
+   {
+    "index": 13,
+    "lon": 84.73196,
+    "lat": 28.20784,
+    "areaHectares": 0.81,
+    "district": "Gorkha",
+    "mmi": 8.0,
+    "nearestBlockedRoadMetres": 0,
+    "peopleWithin1Km": 297,
+    "nearestPopulatedCellKm": 0.21
+   },
+   {
+    "index": 14,
+    "lon": 85.48582,
+    "lat": 28.21137,
+    "areaHectares": 25.31,
+    "district": "Rasuwa",
+    "mmi": 7.5,
+    "nearestBlockedRoadMetres": 11745,
+    "peopleWithin1Km": 6,
+    "nearestPopulatedCellKm": null
+   },
+   {
+    "index": 15,
+    "lon": 85.52356,
+    "lat": 28.21636,
+    "areaHectares": 11.5,
+    "district": "Rasuwa",
+    "mmi": 7.5,
+    "nearestBlockedRoadMetres": 15664,
+    "peopleWithin1Km": 6,
+    "nearestPopulatedCellKm": null
+   },
+   {
+    "index": 16,
+    "lon": 85.50264,
+    "lat": 28.21507,
+    "areaHectares": 57.37,
+    "district": "Rasuwa",
+    "mmi": 7.5,
+    "nearestBlockedRoadMetres": 13343,
+    "peopleWithin1Km": 5,
+    "nearestPopulatedCellKm": null
+   },
+   {
+    "index": 17,
+    "lon": 85.68527,
+    "lat": 28.03275,
+    "areaHectares": 0.91,
+    "district": "Sindhupalchok",
+    "mmi": 7.5,
+    "nearestBlockedRoadMetres": 3619,
+    "peopleWithin1Km": 46,
+    "nearestPopulatedCellKm": 3.7
+   },
+   {
+    "index": 18,
+    "lon": 85.68502,
+    "lat": 28.03029,
+    "areaHectares": 0.76,
+    "district": "Sindhupalchok",
+    "mmi": 7.5,
+    "nearestBlockedRoadMetres": 3374,
+    "peopleWithin1Km": 46,
+    "nearestPopulatedCellKm": 3.43
+   },
+   {
+    "index": 19,
+    "lon": 85.68355,
+    "lat": 28.02166,
+    "areaHectares": 3.12,
+    "district": "Sindhupalchok",
+    "mmi": 7.5,
+    "nearestBlockedRoadMetres": 2299,
+    "peopleWithin1Km": 69,
+    "nearestPopulatedCellKm": 2.49
+   },
+   {
+    "index": 20,
+    "lon": 85.68765,
+    "lat": 28.02015,
+    "areaHectares": 0.81,
+    "district": "Sindhupalchok",
+    "mmi": 7.5,
+    "nearestBlockedRoadMetres": 2174,
+    "peopleWithin1Km": 69,
+    "nearestPopulatedCellKm": 2.55
+   },
+   {
+    "index": 21,
+    "lon": 85.68212,
+    "lat": 28.0164,
+    "areaHectares": 5.01,
+    "district": "Sindhupalchok",
+    "mmi": 7.5,
+    "nearestBlockedRoadMetres": 1763,
+    "peopleWithin1Km": 113,
+    "nearestPopulatedCellKm": 1.91
+   },
+   {
+    "index": 22,
+    "lon": 85.68292,
+    "lat": 28.01972,
+    "areaHectares": 1.4,
+    "district": "Sindhupalchok",
+    "mmi": 7.5,
+    "nearestBlockedRoadMetres": 2155,
+    "peopleWithin1Km": 69,
+    "nearestPopulatedCellKm": 2.27
+   },
+   {
+    "index": 23,
+    "lon": 85.68497,
+    "lat": 28.02749,
+    "areaHectares": 0.07,
+    "district": "Sindhupalchok",
+    "mmi": 7.5,
+    "nearestBlockedRoadMetres": 3084,
+    "peopleWithin1Km": 46,
+    "nearestPopulatedCellKm": 3.14
+   },
+   {
+    "index": 24,
+    "lon": 85.68408,
+    "lat": 28.02497,
+    "areaHectares": 0.75,
+    "district": "Sindhupalchok",
+    "mmi": 7.5,
+    "nearestBlockedRoadMetres": 2693,
+    "peopleWithin1Km": 69,
+    "nearestPopulatedCellKm": 2.85
+   },
+   {
+    "index": 25,
+    "lon": 85.68128,
+    "lat": 28.02441,
+    "areaHectares": 3.32,
+    "district": "Sindhupalchok",
+    "mmi": 7.5,
+    "nearestBlockedRoadMetres": 2628,
+    "peopleWithin1Km": 66,
+    "nearestPopulatedCellKm": 2.7
+   },
+   {
+    "index": 26,
+    "lon": 85.67399,
+    "lat": 28.02183,
+    "areaHectares": 0.94,
+    "district": "Sindhupalchok",
+    "mmi": 7.5,
+    "nearestBlockedRoadMetres": 2337,
+    "peopleWithin1Km": 83,
+    "nearestPopulatedCellKm": 2.28
+   },
+   {
+    "index": 27,
+    "lon": 85.66132,
+    "lat": 28.0185,
+    "areaHectares": 3.23,
+    "district": "Sindhupalchok",
+    "mmi": 7.5,
+    "nearestBlockedRoadMetres": 822,
+    "peopleWithin1Km": 73,
+    "nearestPopulatedCellKm": 2.23
+   },
+   {
+    "index": 28,
+    "lon": 85.65082,
+    "lat": 28.01465,
+    "areaHectares": 0.29,
+    "district": "Sindhupalchok",
+    "mmi": 7.5,
+    "nearestBlockedRoadMetres": 82,
+    "peopleWithin1Km": 126,
+    "nearestPopulatedCellKm": 1.51
+   },
+   {
+    "index": 29,
+    "lon": 85.65019,
+    "lat": 28.01485,
+    "areaHectares": 0.79,
+    "district": "Sindhupalchok",
+    "mmi": 7.5,
+    "nearestBlockedRoadMetres": 89,
+    "peopleWithin1Km": 126,
+    "nearestPopulatedCellKm": 1.52
+   },
+   {
+    "index": 30,
+    "lon": 85.57686,
+    "lat": 28.03159,
+    "areaHectares": 0.71,
+    "district": "Sindhupalchok",
+    "mmi": 7.5,
+    "nearestBlockedRoadMetres": 4742,
+    "peopleWithin1Km": 19,
+    "nearestPopulatedCellKm": 5.1
+   },
+   {
+    "index": 31,
+    "lon": 85.57544,
+    "lat": 28.02997,
+    "areaHectares": 10.19,
+    "district": "Sindhupalchok",
+    "mmi": 7.5,
+    "nearestBlockedRoadMetres": 4428,
+    "peopleWithin1Km": 19,
+    "nearestPopulatedCellKm": 4.9
+   },
+   {
+    "index": 32,
+    "lon": 85.68457,
+    "lat": 27.94829,
+    "areaHectares": 0.44,
+    "district": "Sindhupalchok",
+    "mmi": 7.5,
+    "nearestBlockedRoadMetres": 1186,
+    "peopleWithin1Km": 311,
+    "nearestPopulatedCellKm": 0.46
+   },
+   {
+    "index": 33,
+    "lon": 85.68447,
+    "lat": 27.94619,
+    "areaHectares": 2.44,
+    "district": "Sindhupalchok",
+    "mmi": 7.5,
+    "nearestBlockedRoadMetres": 928,
+    "peopleWithin1Km": 311,
+    "nearestPopulatedCellKm": 0.48
+   },
+   {
+    "index": 34,
+    "lon": 85.68283,
+    "lat": 27.94383,
+    "areaHectares": 5.54,
+    "district": "Sindhupalchok",
+    "mmi": 7.5,
+    "nearestBlockedRoadMetres": 482,
+    "peopleWithin1Km": 399,
+    "nearestPopulatedCellKm": 0.18
+   },
+   {
+    "index": 35,
+    "lon": 85.68022,
+    "lat": 27.94604,
+    "areaHectares": 1.06,
+    "district": "Sindhupalchok",
+    "mmi": 7.5,
+    "nearestBlockedRoadMetres": 742,
+    "peopleWithin1Km": 463,
+    "nearestPopulatedCellKm": 0.36
+   },
+   {
+    "index": 36,
+    "lon": 85.67434,
+    "lat": 27.93307,
+    "areaHectares": 45.34,
+    "district": "Sindhupalchok",
+    "mmi": 7.5,
+    "nearestBlockedRoadMetres": 0,
+    "peopleWithin1Km": 829,
+    "nearestPopulatedCellKm": 0.22
+   },
+   {
+    "index": 37,
+    "lon": 85.64036,
+    "lat": 27.94805,
+    "areaHectares": 2.26,
+    "district": "Sindhupalchok",
+    "mmi": 7.5,
+    "nearestBlockedRoadMetres": 3163,
+    "peopleWithin1Km": 497,
+    "nearestPopulatedCellKm": 0.36
+   },
+   {
+    "index": 38,
+    "lon": 85.68101,
+    "lat": 27.9553,
+    "areaHectares": 0.26,
+    "district": "Sindhupalchok",
+    "mmi": 7.5,
+    "nearestBlockedRoadMetres": 1773,
+    "peopleWithin1Km": 258,
+    "nearestPopulatedCellKm": 0.45
+   },
+   {
+    "index": 39,
+    "lon": 84.74232,
+    "lat": 27.74523,
+    "areaHectares": 0.42,
+    "district": "Dhading",
+    "mmi": 7.0,
+    "nearestBlockedRoadMetres": 0,
+    "peopleWithin1Km": 305,
+    "nearestPopulatedCellKm": 0.37
+   },
+   {
+    "index": 40,
+    "lon": 85.86931,
+    "lat": 27.76811,
+    "areaHectares": 84.09,
+    "district": "Sindhupalchok",
+    "mmi": 7.5,
+    "nearestBlockedRoadMetres": 10178,
+    "peopleWithin1Km": 772,
+    "nearestPopulatedCellKm": 0.36
+   },
+   {
+    "index": 41,
+    "lon": 84.92355,
+    "lat": 28.00682,
+    "areaHectares": 1.07,
+    "district": "Dhading",
+    "mmi": 8.0,
+    "nearestBlockedRoadMetres": 1565,
+    "peopleWithin1Km": 1299,
+    "nearestPopulatedCellKm": 0.31
+   },
+   {
+    "index": 42,
+    "lon": 84.92498,
+    "lat": 28.00893,
+    "areaHectares": 0.54,
+    "district": "Dhading",
+    "mmi": 8.0,
+    "nearestBlockedRoadMetres": 1332,
+    "peopleWithin1Km": 783,
+    "nearestPopulatedCellKm": 0.22
+   },
+   {
+    "index": 43,
+    "lon": 84.93181,
+    "lat": 28.02032,
+    "areaHectares": 0.07,
+    "district": "Dhading",
+    "mmi": 8.0,
+    "nearestBlockedRoadMetres": 0,
+    "peopleWithin1Km": 779,
+    "nearestPopulatedCellKm": 0.27
+   },
+   {
+    "index": 44,
+    "lon": 84.92693,
+    "lat": 28.02139,
+    "areaHectares": 0.13,
+    "district": "Dhading",
+    "mmi": 8.0,
+    "nearestBlockedRoadMetres": 0,
+    "peopleWithin1Km": 804,
+    "nearestPopulatedCellKm": 0.55
+   },
+   {
+    "index": 45,
+    "lon": 86.029,
+    "lat": 27.66486,
+    "areaHectares": 0.39,
+    "district": "Dolakha",
+    "mmi": 7.5,
+    "nearestBlockedRoadMetres": 0,
+    "peopleWithin1Km": 731,
+    "nearestPopulatedCellKm": 0.4
+   },
+   {
+    "index": 46,
+    "lon": 86.01859,
+    "lat": 27.46665,
+    "areaHectares": 0.31,
+    "district": "Ramechhap",
+    "mmi": 7.5,
+    "nearestBlockedRoadMetres": 0,
+    "peopleWithin1Km": 601,
+    "nearestPopulatedCellKm": 0.42
+   },
+   {
+    "index": 47,
+    "lon": 86.0338,
+    "lat": 27.5073,
+    "areaHectares": 1.14,
+    "district": "Dolakha",
+    "mmi": 7.5,
+    "nearestBlockedRoadMetres": 4609,
+    "peopleWithin1Km": 636,
+    "nearestPopulatedCellKm": 0.36
+   },
+   {
+    "index": 48,
+    "lon": 85.98172,
+    "lat": 27.48116,
+    "areaHectares": 0.88,
+    "district": "Ramechhap",
+    "mmi": 7.5,
+    "nearestBlockedRoadMetres": 3897,
+    "peopleWithin1Km": 1097,
+    "nearestPopulatedCellKm": 0.38
+   },
+   {
+    "index": 49,
+    "lon": 86.00071,
+    "lat": 27.49763,
+    "areaHectares": 0.57,
+    "district": "Ramechhap",
+    "mmi": 7.5,
+    "nearestBlockedRoadMetres": 3786,
+    "peopleWithin1Km": 430,
+    "nearestPopulatedCellKm": 0.49
+   },
+   {
+    "index": 50,
+    "lon": 86.00162,
+    "lat": 27.52381,
+    "areaHectares": 3.38,
+    "district": "Dolakha",
+    "mmi": 7.5,
+    "nearestBlockedRoadMetres": 6421,
+    "peopleWithin1Km": 597,
+    "nearestPopulatedCellKm": 0.45
+   }
+  ],
+  "network": {
+   "baseline": {
+    "ways": 2129,
+    "nodes": 2268,
+    "directedEdges": 5454,
+    "components": 40,
+    "largestComponent": 1927,
+    "mappingGrowthSince2015": 3.36
+   },
+   "blockageMatching": {
+    "snapToleranceMetres": 25,
+    "curve": [
+     {
+      "toleranceMetres": 25,
+      "matched": 21,
+      "matchedShare": 11.4,
+      "distinctEdges": 10
+     },
+     {
+      "toleranceMetres": 50,
+      "matched": 22,
+      "matchedShare": 12.0,
+      "distinctEdges": 10
+     },
+     {
+      "toleranceMetres": 100,
+      "matched": 22,
+      "matchedShare": 12.0,
+      "distinctEdges": 10
+     },
+     {
+      "toleranceMetres": 250,
+      "matched": 24,
+      "matchedShare": 13.0,
+      "distinctEdges": 12
+     },
+     {
+      "toleranceMetres": 500,
+      "matched": 27,
+      "matchedShare": 14.7,
+      "distinctEdges": 12
+     }
+    ],
+    "matched": 21,
+    "unmatched": 163,
+    "distinctEdgesDisabled": 10,
+    "disabledEdgeIds": [
+     "e2015f",
+     "e2015r",
+     "e2092f",
+     "e2092r",
+     "e2107f",
+     "e2107r",
+     "e2334f",
+     "e2334r",
+     "e2338f",
+     "e2338r",
+     "e2516f",
+     "e2516r",
+     "e416f",
+     "e416r",
+     "e667f",
+     "e667r",
+     "e727f",
+     "e727r",
+     "e794f",
+     "e794r"
+    ],
+    "whatTheBlockagesSitOn": {
+     "onMappedRoad": 66,
+     "onStrategicClassRoad": 21,
+     "onRoadBelowTertiary": 45,
+     "nearMappedRoadBeyondTolerance": 48,
+     "noMappedRoadWithinQueryBox": 70,
+     "byHighwayClass": {
+      "road": 2,
+      "tertiary": 15,
+      "primary": 2,
+      "residential": 3,
+      "track": 12,
+      "unclassified": 17,
+      "path": 11,
+      "secondary": 4
+     },
+     "distanceToNearestMappedRoadMetres": {
+      "min": 0,
+      "p25": 0,
+      "median": 12,
+      "p75": 200,
+      "max": 1163
+     }
+    }
+   },
+   "damaged": {
+    "components": 49,
+    "largestComponent": 1907,
+    "newComponents": 9
+   }
+  }
+ }
+}

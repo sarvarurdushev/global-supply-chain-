@@ -40,6 +40,10 @@ CHECKS = [
      ("nepal-2015-damage-population", ["results"])),
     ("layer4 damage mix by contour", ("layer4_shaking_vs_damage", "damage_by_intensity", ["results"]),
      ("nepal-2015-damage-analysis", ["results", "damageByIntensity"])),
+    ("layer6 road network", ("layer6_road_network", "road_network", ["results"]),
+     ("nepal-2015-infrastructure-analysis", ["results"])),
+    ("layer7 relief routes", ("layer7_relief_supply_chain", "relief_routes", ["results"]),
+     ("nepal-2015-infrastructure-analysis", ["results"])),
 ]
 
 TOLERANCE = 1e-9
