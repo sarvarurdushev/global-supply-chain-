@@ -51,7 +51,8 @@ page.on('console', (m) => {
   if (m.type() === 'error') errors.push(m.text().slice(0, 300));
 });
 page.on('pageerror', (e) => errors.push(`pageerror: ${String(e).slice(0, 400)}`));
-await page.goto(`${APP_URL}/`, { waitUntil: 'domcontentloaded' });
+/* The timed runs sit behind ?run= since the briefing is chosen by layer. */
+await page.goto(`${APP_URL}/?run=six`, { waitUntil: 'domcontentloaded' });
 await page.waitForSelector('.brf-begin:not([hidden])', { timeout: 120000 });
 await page.waitForFunction(() => /READY/.test(document.querySelector('.ndi-top__stats')?.innerText ?? ''), { timeout: 120000 });
 await sleep(1000);
@@ -235,10 +236,10 @@ const explored = await page.evaluate(() => {
 });
 check('Esc leaves to EXPLORE with the briefing hidden', explored.mode === 'EXPLORE' && explored.briefingHidden && !explored.active, explored);
 await page.screenshot({ path: `${OUT}/04-explore.jpg`, type: 'jpeg', quality: 70 });
-await page.evaluate(() => [...document.querySelectorAll('.ndi__top button')].find((b) => b.textContent.trim() === '6 MIN').click());
+await page.evaluate(() => [...document.querySelectorAll('.ndi__top button')].find((b) => b.textContent.trim() === 'PLAY ALL').click());
 await sleep(3000);
 const returned = await state();
-check('6 MIN from the top bar returns to a playing briefing', returned.status === 'playing' && returned.index >= 0, returned);
+check('PLAY ALL from the top bar returns to a playing briefing', returned.status === 'playing' && returned.index >= 0, returned);
 
 /* 10. The ends of the timeline. */
 const ends = await page.evaluate(async () => {

@@ -269,7 +269,8 @@ const clickControl = (prefix) =>
     return Boolean(button);
   }, prefix);
 const openApp = async () => {
-  await page.goto(`${APP_URL}/`, { waitUntil: 'domcontentloaded' });
+  /* The timed runs sit behind ?run= since the briefing is chosen by layer. */
+  await page.goto(`${APP_URL}/?run=six`, { waitUntil: 'domcontentloaded' });
   await page.waitForSelector('.brf-begin:not([hidden])', { timeout: 180000 });
   await page.waitForFunction(
     () =>

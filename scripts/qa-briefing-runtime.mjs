@@ -72,7 +72,8 @@ const errors = [];
 page.on('pageerror', (e) =>
   errors.push(`pageerror: ${String(e).slice(0, 300)}`),
 );
-await page.goto(`${APP_URL}/?narration=simulated`, {
+/* The timed runs sit behind ?run= since the briefing is chosen by layer. */
+await page.goto(`${APP_URL}/?narration=simulated&run=six`, {
   waitUntil: 'domcontentloaded',
   timeout: 180000,
 });
