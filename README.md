@@ -7,6 +7,22 @@ data. It is what the application's root address opens: `npm run build` then
 [`docs/NEPAL_2015_ENTRY_POINT.md`](docs/NEPAL_2015_ENTRY_POINT.md) for the
 entry point and [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md) for hosting.
 
+**Ten analysis layers.** The briefing is chosen by topic rather than by
+length: 0 data & quality · 1 earthquake · 2 population exposure · 3 satellite
+damage · 4 shaking vs damage (H1) · 5 machine learning · 6 road network ·
+7 relief supply chain · 8 health access & rescue · 9 synthesis. Each layer
+opens on *what it means* and *how it works*, plays its scenes, and ends on
+*the code*; press **C** during any scene to open the Python function that
+computed it. The header's **LAYERS** opens the picker, **PLAY ALL** plays every
+layer; the timed 3 / 6 / full runs remain behind `?run=three|six|full`.
+
+**All the data analysis is in Python, in [`professor_code/`](professor_code/README.md)** —
+the four teammates' work and an independent Python re-implementation of every
+analysis the app shows, one folder per layer. `python professor_code/run_all.py`
+runs it all and checks it against the app value by value (9,926 values, 0
+differ). [`docs/PPT_PROMPT_FOR_CHATGPT.md`](docs/PPT_PROMPT_FOR_CHATGPT.md) is a
+ready prompt for building the slide deck, layer by layer.
+
 The inherited workspace described below is still in the build and is reached
 at `/#/workspace`.
 

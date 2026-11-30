@@ -22,7 +22,7 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { fillTemplate } from '../src/nepal/briefing/facts.js';
-import { BRIEFING_SCENES } from '../src/nepal/briefing/scenes/index.js';
+import { LAYER_SCENES } from '../src/nepal/briefing/scenes/index.js';
 import { clipKey, neuralInput, sentencePlan } from '../src/nepal/briefing/speech.js';
 import { NARRATION_VOICES, PREVIEW_LINE, RENDER_VERSION } from '../src/nepal/briefing/voices.js';
 import { loadBriefingBook } from './generate-briefing-script.mjs';
@@ -41,7 +41,8 @@ const arg = (flag) => {
 export function narrationJobs(voices = NARRATION_VOICES) {
   const book = loadBriefingBook();
   const jobs = new Map();
-  for (const scene of BRIEFING_SCENES)
+  /* Every scene a run can play: the storyboard's forty and the team's (layer runs). */
+  for (const scene of LAYER_SCENES)
     for (const beat of scene.beats) {
       if (!beat.narration) continue;
       const text = fillTemplate(beat.narration, book);
