@@ -56,6 +56,25 @@ SNAP_TOLERANCES_METRES = [25, 50, 100, 250, 500]
 SNAP_CEILING_METRES = 100  # beyond this a marker can attach to a parallel street
 STRATEGIC = ["motorway", "trunk", "primary", "secondary", "tertiary"]
 
+# What this layer cannot answer, and what would answer it. Stated, not hidden.
+DATA_GAPS = [
+    {"gap": "Road speeds and surface condition for April 2015",
+     "consequence": "No travel time, and therefore no isochrone or response-time analysis.",
+     "couldBeFilledBy": "A contemporaneous road inventory from the Department of Roads; not found in open form."},
+    {"gap": "A digital elevation model for the study area",
+     "consequence": "Landslide susceptibility cannot be related to slope or aspect, so §5.6’s terrain question is unanswered.",
+     "couldBeFilledBy": "SRTM or ALOS AW3D30, both openly licensed; not ingested in this stage."},
+    {"gap": "Which roads were checked and found open",
+     "consequence": "Blockage counts have no denominator, exactly as the damage points have none.",
+     "couldBeFilledBy": "Nothing published: the NGA products do not record an examined-area footprint."},
+    {"gap": "Reopening dates for blocked roads",
+     "consequence": "Disruption cannot be given a duration; every network result is a single snapshot.",
+     "couldBeFilledBy": "Logistics Cluster access constraint updates; not machine-readable for this event."},
+    {"gap": "A settlement gazetteer with populations",
+     "consequence": "Landslide proximity is measured to modelled population cells rather than to named settlements.",
+     "couldBeFilledBy": "OCHA COD-PS settlement points; not ingested in this stage."},
+]
+
 
 def quantile(values, p):
     """The app's quantile: the sorted value at floor(p x (n - 1)) - no interpolation."""
@@ -345,6 +364,13 @@ def main():
     show("directed edges", graph.edge_count)
     show("connected components / largest", f"{baseline['components']} / {baseline['largest']:,} nodes")
 
+    # Cross-check with a standard library: networkx must find the same number of pieces.
+    import networkx as nx
+    undirected = nx.Graph()
+    undirected.add_nodes_from(graph.nodes)
+    undirected.add_edges_from((e["from"], e["to"]) for e in graph.edges)
+    show("networkx agrees on the component count", nx.number_connected_components(undirected) == baseline["components"])
+
     section("STEP 5: snap blockages to the network")
     matches, snap = net["matches"], net["snapMetres"]
     for r in matches["curve"]:
@@ -404,6 +430,7 @@ def main():
             "damaged": {"components": damaged["components"], "largestComponent": damaged["largest"],
                         "newComponents": damaged["components"] - baseline["components"]},
         },
+        "dataGaps": DATA_GAPS,
     }
     save_csv(LAYER, "blocked_roads_by_district", pd.DataFrame(distribution["blockedRoads"]["byDistrict"]))
     save_csv(LAYER, "blockage_matching", pd.DataFrame(matches["curve"]))

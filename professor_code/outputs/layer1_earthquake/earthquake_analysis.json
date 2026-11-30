@@ -7,7 +7,9 @@
   "longitude": 84.7314,
   "latitude": 28.2305,
   "depthKm": 8.22,
-  "place": "67 km NNE of Bharatpur, Nepal"
+  "place": "67 km NNE of Bharatpur, Nepal",
+  "mmi": 8.718,
+  "alert": "red"
  },
  "counts": {
   "total": 316,

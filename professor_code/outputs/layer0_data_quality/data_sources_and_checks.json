@@ -20,7 +20,8 @@
   "depthKm": 8.2
  },
  "reportStatus": {
-  "completed check": 20,
-  "documented": 4
+  "completed check": 19,
+  "documented": 4,
+  "limitation": 1
  }
 }

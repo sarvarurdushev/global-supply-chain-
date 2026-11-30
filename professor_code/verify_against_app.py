@@ -44,6 +44,8 @@ CHECKS = [
      ("nepal-2015-infrastructure-analysis", ["results"])),
     ("layer7 relief routes", ("layer7_relief_supply_chain", "relief_routes", ["results"]),
      ("nepal-2015-infrastructure-analysis", ["results"])),
+    ("layer8 health access", ("layer8_health_access", "health_access", ["results"]),
+     ("nepal-2015-health-access", ["results"])),
 ]
 
 TOLERANCE = 1e-9
@@ -98,7 +100,13 @@ def count_leaves(value):
     return 1
 
 
-def run(selected=None):
+def run(selected=None, quiet=False):
+    """Compare every check; print the result; return (number of failed checks, one row per check)."""
+    if quiet:
+        import contextlib
+        import io
+        with contextlib.redirect_stdout(io.StringIO()):
+            return run(selected)
     failures = 0
     rows = []
     for name, (layer, file, our_path), (artefact, app_path) in CHECKS:
@@ -116,7 +124,8 @@ def run(selected=None):
         compared = count_leaves(ours)
         status = "PASS" if not problems else "FAIL"
         failures += bool(problems)
-        rows.append((name, status, compared, len(problems)))
+        rows.append({"check": name, "status": status, "valuesCompared": compared, "valuesDiffering": len(problems),
+                     "pythonScript": f"{layer}/{file}.py", "appFile": f"data/analysis/{artefact}.json"})
         print(f"[{status}] {name}: {compared:,} values compared, {len(problems)} differ, "
               f"{len(extra)} Python-only keys")
         for p in problems[:15]:
@@ -125,8 +134,9 @@ def run(selected=None):
             print(f"         ... and {len(problems) - 15} more")
     print()
     print(f"{len(rows) - failures} of {len(rows)} checks pass" if rows else "no checks selected")
-    return failures
+    return failures, rows
 
 
 if __name__ == "__main__":
-    sys.exit(1 if run(sys.argv[1] if len(sys.argv) > 1 else None) else 0)
+    failed, _rows = run(sys.argv[1] if len(sys.argv) > 1 else None)
+    sys.exit(1 if failed else 0)

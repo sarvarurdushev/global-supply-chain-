@@ -1,0 +1,1043 @@
+{
+ "findings": [
+  {
+   "layer": 0,
+   "name": "Data & quality",
+   "finding": "4,583 UNOSAT sites read, 4,488 kept after excluding 'Possible Damage'; the independent audit ran 36 checks with 0 failures."
+  },
+  {
+   "layer": 1,
+   "name": "Earthquake",
+   "finding": "M7.8 main shock at 8.22 km depth; 316 events in the catalogue; Gutenberg-Richter b = 0.799."
+  },
+  {
+   "layer": 2,
+   "name": "Population exposure",
+   "finding": "13,835,518 people inside the MMI VI contour and 7,453,534 inside MMI VII (app method); the team's pixel method gives 5,838,922 at MMI VII on the 2017 grid."
+  },
+  {
+   "layer": 3,
+   "name": "Satellite damage",
+   "finding": "4,583 UNOSAT sites reproduced exactly; damage is far more concentrated than people (Gini 0.99 vs 0.84)."
+  },
+  {
+   "layer": 4,
+   "name": "Shaking vs damage",
+   "finding": "Destroyed share differs by band (chi-square 255, V 0.17); at cell level Spearman rho = 0.30: H1 partially supported."
+  },
+  {
+   "layer": 5,
+   "name": "Machine learning",
+   "finding": "A depth-7 decision tree on PGA/PGV/MMI reaches Macro-F1 0.402 vs 0.244 for the baseline; shaking alone cannot separate the damage classes."
+  },
+  {
+   "layer": 6,
+   "name": "Road network",
+   "finding": "Only 21 of 184 blockages sit on the 2015 strategic network; 70 have no mapped road within 600 m."
+  },
+  {
+   "layer": 7,
+   "name": "Relief supply chain",
+   "finding": "From Kathmandu to 14 districts: 8 unchanged, 1 detour (+9.16 km), 0 severed, 5 with no route on the 2015 map."
+  },
+  {
+   "layer": 8,
+   "name": "Health access",
+   "finding": "85,783 road-connected people lost every road route to a hospital; median distance stays 7.45 km; Pareto front: Chitawan, Dhading, Gorkha, Kathmandu, Nuwakot, Sindhuli, Sindhupalchok."
+  }
+ ],
+ "facts": [
+  {
+   "fact": "quake.magnitude",
+   "value": "7.8",
+   "status": "matches the app",
+   "pythonScript": "layer1_earthquake/earthquake_analysis.py",
+   "path": "results/mainShock/magnitude",
+   "source": "USGS",
+   "class": "OBSERVED"
+  },
+  {
+   "fact": "quake.magType",
+   "value": "\"mww\"",
+   "status": "matches the app",
+   "pythonScript": "layer1_earthquake/earthquake_analysis.py",
+   "path": "results/mainShock/magType",
+   "source": "USGS",
+   "class": "OBSERVED"
+  },
+  {
+   "fact": "quake.depthKm",
+   "value": "8.22",
+   "status": "matches the app",
+   "pythonScript": "layer1_earthquake/earthquake_analysis.py",
+   "path": "results/mainShock/depthKm",
+   "source": "USGS",
+   "class": "OBSERVED"
+  },
+  {
+   "fact": "quake.time",
+   "value": "\"2015-04-25T06:11:25.950Z\"",
+   "status": "matches the app",
+   "pythonScript": "layer1_earthquake/earthquake_analysis.py",
+   "path": "results/mainShock/time",
+   "source": "USGS",
+   "class": "OBSERVED"
+  },
+  {
+   "fact": "quake.place",
+   "value": "\"67 km NNE of Bharatpur, Nepal\"",
+   "status": "matches the app",
+   "pythonScript": "layer1_earthquake/earthquake_analysis.py",
+   "path": "results/mainShock/place",
+   "source": "USGS",
+   "class": "OBSERVED"
+  },
+  {
+   "fact": "quake.lon",
+   "value": "84.7314",
+   "status": "matches the app",
+   "pythonScript": "layer1_earthquake/earthquake_analysis.py",
+   "path": "results/mainShock/longitude",
+   "source": "USGS",
+   "class": "OBSERVED"
+  },
+  {
+   "fact": "quake.lat",
+   "value": "28.2305",
+   "status": "matches the app",
+   "pythonScript": "layer1_earthquake/earthquake_analysis.py",
+   "path": "results/mainShock/latitude",
+   "source": "USGS",
+   "class": "OBSERVED"
+  },
+  {
+   "fact": "quake.id",
+   "value": "\"us20002926\"",
+   "status": "matches the app",
+   "pythonScript": "layer1_earthquake/earthquake_analysis.py",
+   "path": "results/mainShock/id",
+   "source": "USGS",
+   "class": "OBSERVED"
+  },
+  {
+   "fact": "seq.total",
+   "value": "316",
+   "status": "matches the app",
+   "pythonScript": "layer1_earthquake/earthquake_analysis.py",
+   "path": "results/counts/total",
+   "source": "USGS",
+   "class": "OBSERVED"
+  },
+  {
+   "fact": "seq.firstDay",
+   "value": "89",
+   "status": "matches the app",
+   "pythonScript": "layer1_earthquake/earthquake_analysis.py",
+   "path": "results/temporal/firstDayCount",
+   "source": "USGS",
+   "class": "OBSERVED"
+  },
+  {
+   "fact": "seq.firstWeek",
+   "value": "135",
+   "status": "matches the app",
+   "pythonScript": "layer1_earthquake/earthquake_analysis.py",
+   "path": "results/temporal/firstWeekCount",
+   "source": "USGS",
+   "class": "OBSERVED"
+  },
+  {
+   "fact": "seq.hourly",
+   "value": "[{\"hour\": 0, \"count\": 21, \"cumulative\": 21}, {\"hour\": 1, \"count\": 12, \"cumula...",
+   "status": "matches the app",
+   "pythonScript": "layer1_earthquake/earthquake_analysis.py",
+   "path": "results/temporal/firstThreeDaysHourly",
+   "source": "USGS",
+   "class": "OBSERVED"
+  },
+  {
+   "fact": "seq.daily",
+   "value": "[{\"day\": 0, \"count\": 88}, {\"day\": 1, \"count\": 23}, {\"day\": 2, \"count\": 8}, {\"...",
+   "status": "matches the app",
+   "pythonScript": "layer1_earthquake/earthquake_analysis.py",
+   "path": "results/omori/whole/points",
+   "source": "USGS",
+   "class": "OBSERVED"
+  },
+  {
+   "fact": "seq.largest",
+   "value": "[{\"id\": \"us20002926\", \"magnitude\": 7.8, \"time\": \"2015-04-25T06:11:25.950Z\", \"...",
+   "status": "matches the app",
+   "pythonScript": "layer1_earthquake/earthquake_analysis.py",
+   "path": "results/largestEvents",
+   "source": "USGS",
+   "class": "OBSERVED"
+  },
+  {
+   "fact": "seq.extentKm",
+   "value": "494.6",
+   "status": "matches the app",
+   "pythonScript": "layer1_earthquake/earthquake_analysis.py",
+   "path": "results/spatial/extentEastWestKm",
+   "source": "USGS",
+   "class": "OBSERVED"
+  },
+  {
+   "fact": "seq.bands",
+   "value": "[{\"label\": \"M2.5-4\", \"min\": 2.5, \"max\": 4, \"count\": 10}, {\"label\": \"M4-5\", \"m...",
+   "status": "matches the app",
+   "pythonScript": "layer1_earthquake/earthquake_analysis.py",
+   "path": "results/magnitude/bands",
+   "source": "USGS",
+   "class": "OBSERVED"
+  },
+  {
+   "fact": "seq.secondary",
+   "value": "{\"id\": \"us20002ejl\", \"magnitude\": 7.3, \"time\": \"2015-05-12T07:05:19.730Z\", \"d...",
+   "status": "matches the app",
+   "pythonScript": "layer1_earthquake/earthquake_analysis.py",
+   "path": "results/omori/secondary",
+   "source": "USGS",
+   "class": "OBSERVED"
+  },
+  {
+   "fact": "omori.whole",
+   "value": "{\"pValue\": 0.418, \"kValue\": 8.256, \"cFixedAt\": 0.1, \"rSquared\": 0.4434, \"days...",
+   "status": "matches the app",
+   "pythonScript": "layer1_earthquake/earthquake_analysis.py",
+   "path": "results/omori/whole",
+   "source": "USGS · OMORI FIT",
+   "class": "MODEL_FIT"
+  },
+  {
+   "fact": "omori.before",
+   "value": "{\"pValue\": 1.065, \"kValue\": 26.55, \"cFixedAt\": 0.1, \"rSquared\": 0.7201, \"days...",
+   "status": "matches the app",
+   "pythonScript": "layer1_earthquake/earthquake_analysis.py",
+   "path": "results/omori/beforeSecondary",
+   "source": "USGS · OMORI FIT",
+   "class": "MODEL_FIT"
+  },
+  {
+   "fact": "omori.after",
+   "value": "{\"pValue\": 0.253, \"kValue\": 3.578, \"cFixedAt\": 0.1, \"rSquared\": 0.3306, \"days...",
+   "status": "matches the app",
+   "pythonScript": "layer1_earthquake/earthquake_analysis.py",
+   "path": "results/omori/afterSecondary",
+   "source": "USGS · OMORI FIT",
+   "class": "MODEL_FIT"
+  },
+  {
+   "fact": "exposure.bands",
+   "value": "[{\"mmi\": 4.5, \"meaning\": {\"roman\": \"IV-V\", \"perceived\": \"Light to moderate\", ...",
+   "status": "matches the app",
+   "pythonScript": "layer2_population_exposure/exposure_contours.py",
+   "path": "results/intensity/bands",
+   "source": "USGS SHAKEMAP × WORLDPOP",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "exposure.mmi6",
+   "value": "13835518",
+   "status": "matches the app",
+   "pythonScript": "layer2_population_exposure/exposure_contours.py",
+   "path": "results/exposureTotalsByThreshold/6/totalExposed",
+   "source": "USGS SHAKEMAP × WORLDPOP",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "exposure.mmi7",
+   "value": "7453534",
+   "status": "matches the app",
+   "pythonScript": "layer2_population_exposure/exposure_contours.py",
+   "path": "results/exposureTotalsByThreshold/7/totalExposed",
+   "source": "USGS SHAKEMAP × WORLDPOP",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "exposure.mmi8",
+   "value": "235116",
+   "status": "matches the app",
+   "pythonScript": "layer2_population_exposure/exposure_contours.py",
+   "path": "results/exposureTotalsByThreshold/8/totalExposed",
+   "source": "USGS SHAKEMAP × WORLDPOP",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "exposure.districts",
+   "value": "[{\"district\": \"Kathmandu\", \"districtKey\": \"kathmandu\", \"areaSqKm\": 413.62, \"p...",
+   "status": "matches the app",
+   "pythonScript": "layer2_population_exposure/exposure_contours.py",
+   "path": "results/exposureAtHeadlineThreshold/districts",
+   "source": "USGS SHAKEMAP × WORLDPOP",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "exposure.quadrants",
+   "value": "{\"parameters\": {\"intensityThreshold\": 6, \"densityQuantile\": 0.75, \"densityCut...",
+   "status": "matches the app",
+   "pythonScript": "layer2_population_exposure/exposure_contours.py",
+   "path": "results/populationIntensityQuadrants",
+   "source": "USGS SHAKEMAP × WORLDPOP",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "damage.total",
+   "value": "4583",
+   "status": "matches the app",
+   "pythonScript": "layer3_satellite_damage/satellite_damage.py (+ layer4_shaking_vs_damage/damage_by_intensity.py)",
+   "path": "results/unosat/reproduction/total",
+   "source": "UNOSAT",
+   "class": "OBSERVED"
+  },
+  {
+   "fact": "damage.counts",
+   "value": "{\"Possible Damage\": 95, \"Moderate Damage\": 1057, \"Severe Damage\": 1347, \"Dest...",
+   "status": "matches the app",
+   "pythonScript": "layer3_satellite_damage/satellite_damage.py (+ layer4_shaking_vs_damage/damage_by_intensity.py)",
+   "path": "results/unosat/reproduction/observed",
+   "source": "UNOSAT",
+   "class": "OBSERVED"
+  },
+  {
+   "fact": "damage.shares",
+   "value": "{\"Possible Damage\": 2.1, \"Moderate Damage\": 23.1, \"Severe Damage\": 29.4, \"Des...",
+   "status": "matches the app",
+   "pythonScript": "layer3_satellite_damage/satellite_damage.py (+ layer4_shaking_vs_damage/damage_by_intensity.py)",
+   "path": "results/unosat/composition/shares",
+   "source": "UNOSAT",
+   "class": "STATISTIC"
+  },
+  {
+   "fact": "damage.bySensorDate",
+   "value": "{\"2015-04-29\": 2528, \"2015-05-03\": 1221, \"2015-04-27\": 778, \"2015-04-26\": 56}",
+   "status": "matches the app",
+   "pythonScript": "layer3_satellite_damage/satellite_damage.py (+ layer4_shaking_vs_damage/damage_by_intensity.py)",
+   "path": "results/unosat/bySensorDate",
+   "source": "UNOSAT",
+   "class": "OBSERVED"
+  },
+  {
+   "fact": "damage.byArea",
+   "value": "{\"Manbu Area\": 1524, \"Daraudi valley\": 651, \"Parkhalchaur\": 473, \"Bhaktapur\":...",
+   "status": "matches the app",
+   "pythonScript": "layer3_satellite_damage/satellite_damage.py (+ layer4_shaking_vs_damage/damage_by_intensity.py)",
+   "path": "results/unosat/byAnalysisArea",
+   "source": "UNOSAT",
+   "class": "OBSERVED"
+  },
+  {
+   "fact": "damage.byDistrict",
+   "value": "[{\"district\": \"Gorkha\", \"count\": 1847, \"counts\": {\"Severe Damage\": 516, \"Dest...",
+   "status": "matches the app",
+   "pythonScript": "layer3_satellite_damage/satellite_damage.py (+ layer4_shaking_vs_damage/damage_by_intensity.py)",
+   "path": "results/unosat/byDistrict",
+   "source": "UNOSAT",
+   "class": "OBSERVED"
+  },
+  {
+   "fact": "damage.byIntensity",
+   "value": "[{\"mmi\": 7.0, \"count\": 1479, \"counts\": {\"Destroyed\": 573, \"Moderate Damage\": ...",
+   "status": "matches the app",
+   "pythonScript": "layer3_satellite_damage/satellite_damage.py (+ layer4_shaking_vs_damage/damage_by_intensity.py)",
+   "path": "results/damageByIntensity/bands",
+   "source": "UNOSAT × USGS SHAKEMAP",
+   "class": "STATISTIC"
+  },
+  {
+   "fact": "damage.independence",
+   "value": "{\"usable\": true, \"statistic\": 255.48345412121523, \"df\": 6, \"p\": 2.75999119601...",
+   "status": "matches the app",
+   "pythonScript": "layer3_satellite_damage/satellite_damage.py (+ layer4_shaking_vs_damage/damage_by_intensity.py)",
+   "path": "results/damageByIntensity/independenceTest",
+   "source": "UNOSAT × USGS SHAKEMAP",
+   "class": "STATISTIC"
+  },
+  {
+   "fact": "damage.withinArea",
+   "value": "[{\"area\": \"Sundar Bazar\", \"totalPoints\": 250, \"bands\": [{\"mmi\": 7.0, \"observa...",
+   "status": "matches the app",
+   "pythonScript": "layer3_satellite_damage/satellite_damage.py (+ layer4_shaking_vs_damage/damage_by_intensity.py)",
+   "path": "results/damageByIntensity/withinAnalysisArea",
+   "source": "UNOSAT × USGS SHAKEMAP",
+   "class": "STATISTIC"
+  },
+  {
+   "fact": "damage.withinAreaVerdict",
+   "value": "\"In 0 of 2 analysis areas spanning two intensity bands the destroyed share is...",
+   "status": "text only - not recomputed",
+   "pythonScript": "layer3_satellite_damage/satellite_damage.py (+ layer4_shaking_vs_damage/damage_by_intensity.py)",
+   "path": "results/damageByIntensity/withinAreaVerdict",
+   "source": "UNOSAT × USGS SHAKEMAP",
+   "class": "STATISTIC"
+  },
+  {
+   "fact": "damage.selectionWarning",
+   "value": "\"OBSERVATION COUNTS PER BAND ARE NOT COMPARABLE ACROSS BANDS. Both damage pro...",
+   "status": "text only - not recomputed",
+   "pythonScript": "layer3_satellite_damage/satellite_damage.py (+ layer4_shaking_vs_damage/damage_by_intensity.py)",
+   "path": "results/damageByIntensity/selectionWarning",
+   "source": "UNOSAT × USGS SHAKEMAP",
+   "class": "STATISTIC"
+  },
+  {
+   "fact": "damage.grid1km",
+   "value": "{\"cellMetres\": 1000, \"occupiedCells\": 362, \"observedFootprintSqKm\": 362.0, \"m...",
+   "status": "matches the app",
+   "pythonScript": "layer3_satellite_damage/satellite_damage.py (+ layer4_shaking_vs_damage/damage_by_intensity.py)",
+   "path": "results/spatialDistribution/grids/0",
+   "source": "UNOSAT",
+   "class": "STATISTIC"
+  },
+  {
+   "fact": "damage.destroyed",
+   "value": "2084",
+   "status": "matches the app",
+   "pythonScript": "layer3_satellite_damage/satellite_damage.py (+ layer4_shaking_vs_damage/damage_by_intensity.py)",
+   "path": "results/unosat/reproduction/observed/Destroyed",
+   "source": "UNOSAT",
+   "class": "OBSERVED"
+  },
+  {
+   "fact": "damage.severe",
+   "value": "1347",
+   "status": "matches the app",
+   "pythonScript": "layer3_satellite_damage/satellite_damage.py (+ layer4_shaking_vs_damage/damage_by_intensity.py)",
+   "path": "results/unosat/reproduction/observed/Severe Damage",
+   "source": "UNOSAT",
+   "class": "OBSERVED"
+  },
+  {
+   "fact": "damage.moderate",
+   "value": "1057",
+   "status": "matches the app",
+   "pythonScript": "layer3_satellite_damage/satellite_damage.py (+ layer4_shaking_vs_damage/damage_by_intensity.py)",
+   "path": "results/unosat/reproduction/observed/Moderate Damage",
+   "source": "UNOSAT",
+   "class": "OBSERVED"
+  },
+  {
+   "fact": "damage.possible",
+   "value": "95",
+   "status": "matches the app",
+   "pythonScript": "layer3_satellite_damage/satellite_damage.py (+ layer4_shaking_vs_damage/damage_by_intensity.py)",
+   "path": "results/unosat/reproduction/observed/Possible Damage",
+   "source": "UNOSAT",
+   "class": "OBSERVED"
+  },
+  {
+   "fact": "damage.shareDestroyed",
+   "value": "45.5",
+   "status": "matches the app",
+   "pythonScript": "layer3_satellite_damage/satellite_damage.py (+ layer4_shaking_vs_damage/damage_by_intensity.py)",
+   "path": "results/unosat/composition/shares/Destroyed",
+   "source": "UNOSAT",
+   "class": "STATISTIC"
+  },
+  {
+   "fact": "damage.shareSevere",
+   "value": "29.4",
+   "status": "matches the app",
+   "pythonScript": "layer3_satellite_damage/satellite_damage.py (+ layer4_shaking_vs_damage/damage_by_intensity.py)",
+   "path": "results/unosat/composition/shares/Severe Damage",
+   "source": "UNOSAT",
+   "class": "STATISTIC"
+  },
+  {
+   "fact": "damage.shareModerate",
+   "value": "23.1",
+   "status": "matches the app",
+   "pythonScript": "layer3_satellite_damage/satellite_damage.py (+ layer4_shaking_vs_damage/damage_by_intensity.py)",
+   "path": "results/unosat/composition/shares/Moderate Damage",
+   "source": "UNOSAT",
+   "class": "STATISTIC"
+  },
+  {
+   "fact": "damage.sharePossible",
+   "value": "2.1",
+   "status": "matches the app",
+   "pythonScript": "layer3_satellite_damage/satellite_damage.py (+ layer4_shaking_vs_damage/damage_by_intensity.py)",
+   "path": "results/unosat/composition/shares/Possible Damage",
+   "source": "UNOSAT",
+   "class": "STATISTIC"
+  },
+  {
+   "fact": "damage.areaManbu",
+   "value": "1524",
+   "status": "matches the app",
+   "pythonScript": "layer3_satellite_damage/satellite_damage.py (+ layer4_shaking_vs_damage/damage_by_intensity.py)",
+   "path": "results/unosat/byAnalysisArea/Manbu Area",
+   "source": "UNOSAT",
+   "class": "OBSERVED"
+  },
+  {
+   "fact": "damage.manbu",
+   "value": "{\"area\": \"Manbu Area\", \"totalPoints\": 1524, \"bands\": [{\"mmi\": 7.5, \"observati...",
+   "status": "matches the app",
+   "pythonScript": "layer3_satellite_damage/satellite_damage.py (+ layer4_shaking_vs_damage/damage_by_intensity.py)",
+   "path": "results/damageByIntensity/withinAnalysisArea/{\"area\": \"Manbu Area\"}",
+   "source": "UNOSAT × USGS SHAKEMAP",
+   "class": "STATISTIC"
+  },
+  {
+   "fact": "damage.sundarBazar",
+   "value": "{\"area\": \"Sundar Bazar\", \"totalPoints\": 250, \"bands\": [{\"mmi\": 7.0, \"observat...",
+   "status": "matches the app",
+   "pythonScript": "layer3_satellite_damage/satellite_damage.py (+ layer4_shaking_vs_damage/damage_by_intensity.py)",
+   "path": "results/damageByIntensity/withinAnalysisArea/{\"area\": \"Sundar Bazar\"}",
+   "source": "UNOSAT × USGS SHAKEMAP",
+   "class": "STATISTIC"
+  },
+  {
+   "fact": "exposure.kathmandu",
+   "value": "{\"district\": \"Kathmandu\", \"districtKey\": \"kathmandu\", \"areaSqKm\": 413.62, \"po...",
+   "status": "matches the app",
+   "pythonScript": "layer2_population_exposure/exposure_contours.py",
+   "path": "results/exposureAtHeadlineThreshold/districts/{\"districtKey\": \"kathmandu\"}",
+   "source": "USGS SHAKEMAP × WORLDPOP",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "geo.districtCount",
+   "value": "75",
+   "status": "matches the app",
+   "pythonScript": "layer9_synthesis/synthesis.py",
+   "path": "counts/districts",
+   "source": "OCHA COD-AB",
+   "class": "OFFICIAL"
+  },
+  {
+   "fact": "exposure.highHigh",
+   "value": "{\"id\": \"HIGH_INTENSITY_HIGH_DENSITY\", \"label\": \"High shaking, high density\", ...",
+   "status": "matches the app",
+   "pythonScript": "layer2_population_exposure/exposure_contours.py",
+   "path": "results/populationIntensityQuadrants/quadrants/{\"id\": \"HIGH_INTENSITY_HIGH_DENSITY\"}",
+   "source": "USGS SHAKEMAP × WORLDPOP",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "exposure.quadrantParams",
+   "value": "{\"intensityThreshold\": 6, \"densityQuantile\": 0.75, \"densityCutPeoplePerCell\":...",
+   "status": "matches the app",
+   "pythonScript": "layer2_population_exposure/exposure_contours.py",
+   "path": "results/populationIntensityQuadrants/parameters",
+   "source": "USGS SHAKEMAP × WORLDPOP",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "damage.gridHalf",
+   "value": "{\"share\": 0.5, \"units\": 37, \"unitShare\": 0.10220994475138122, \"cumulative\": 2...",
+   "status": "matches the app",
+   "pythonScript": "layer3_satellite_damage/satellite_damage.py (+ layer4_shaking_vs_damage/damage_by_intensity.py)",
+   "path": "results/spatialDistribution/grids/0/concentration/curve/points/{\"share\": 0.5}",
+   "source": "UNOSAT",
+   "class": "STATISTIC"
+  },
+  {
+   "fact": "damage.gridEighty",
+   "value": "{\"share\": 0.8, \"units\": 112, \"unitShare\": 0.30939226519337015, \"cumulative\": ...",
+   "status": "matches the app",
+   "pythonScript": "layer3_satellite_damage/satellite_damage.py (+ layer4_shaking_vs_damage/damage_by_intensity.py)",
+   "path": "results/spatialDistribution/grids/0/concentration/curve/points/{\"share\": 0.8}",
+   "source": "UNOSAT",
+   "class": "STATISTIC"
+  },
+  {
+   "fact": "coverage.unrecorded",
+   "value": "{\"cells\": 7907, \"people\": 4939366, \"damagePoints\": 0, \"examples\": [{\"lon\": 85...",
+   "status": "matches the app",
+   "pythonScript": "layer3_satellite_damage/damage_and_population.py",
+   "path": "results/quadrants/byPresence/quadrants/HIGH_POPULATION_LOW_DAMAGE",
+   "source": "WORLDPOP × UNOSAT",
+   "class": "DATA GAP"
+  },
+  {
+   "fact": "coverage.recorded",
+   "value": "{\"cells\": 350, \"people\": 162214, \"damagePoints\": 3666, \"examples\": [{\"lon\": 8...",
+   "status": "matches the app",
+   "pythonScript": "layer3_satellite_damage/damage_and_population.py",
+   "path": "results/quadrants/byPresence/quadrants/HIGH_POPULATION_HIGH_DAMAGE",
+   "source": "WORLDPOP × UNOSAT",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "coverage.universe",
+   "value": "{\"districts\": [\"Bhaktapur\", \"Chitawan\", \"Dhading\", \"Gorkha\", \"Kathmandu\", \"Ka...",
+   "status": "matches the app",
+   "pythonScript": "layer3_satellite_damage/damage_and_population.py",
+   "path": "results/concentration/universe",
+   "source": "WORLDPOP × UNOSAT",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "infra.baseline",
+   "value": "{\"ways\": 2129, \"nodes\": 2268, \"directedEdges\": 5454, \"components\": 40, \"large...",
+   "status": "matches the app",
+   "pythonScript": "layer6_road_network/road_network.py (+ layer7_relief_supply_chain/relief_routes.py)",
+   "path": "results/network/baseline",
+   "source": "OSM 2015 MAJOR ROADS",
+   "class": "OBSERVED"
+  },
+  {
+   "fact": "infra.damaged",
+   "value": "{\"components\": 49, \"largestComponent\": 1907, \"newComponents\": 9}",
+   "status": "matches the app",
+   "pythonScript": "layer6_road_network/road_network.py (+ layer7_relief_supply_chain/relief_routes.py)",
+   "path": "results/network/damaged",
+   "source": "OSM 2015 × NGA",
+   "class": "SCENARIO"
+  },
+  {
+   "fact": "infra.routes",
+   "value": "{\"pairs\": 14, \"outcomes\": {\"UNCHANGED\": 8, \"NOT_ROUTABLE_BASELINE\": 5, \"DETOU...",
+   "status": "matches the app",
+   "pythonScript": "layer6_road_network/road_network.py (+ layer7_relief_supply_chain/relief_routes.py)",
+   "path": "results/network/routes",
+   "source": "OSM 2015 × NGA",
+   "class": "SCENARIO"
+  },
+  {
+   "fact": "infra.destinations",
+   "value": "[{\"district\": \"Dhading\", \"centroid\": [84.97264, 27.87837], \"nodeId\": \"n:18933...",
+   "status": "matches the app",
+   "pythonScript": "layer6_road_network/road_network.py (+ layer7_relief_supply_chain/relief_routes.py)",
+   "path": "results/network/destinations",
+   "source": "OCHA COD-AB",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "infra.detour",
+   "value": "{\"from\": \"n:190042:61679\", \"to\": \"n:189704:62116\", \"label\": \"Kathmandu → Nuwa...",
+   "status": "matches the app",
+   "pythonScript": "layer6_road_network/road_network.py (+ layer7_relief_supply_chain/relief_routes.py)",
+   "path": "results/network/routes/routes/{\"outcome\": \"DETOUR\"}",
+   "source": "OSM 2015 × NGA",
+   "class": "SCENARIO"
+  },
+  {
+   "fact": "infra.gaps",
+   "value": "[{\"gap\": \"Road speeds and surface condition for April 2015\", \"consequence\": \"...",
+   "status": "matches the app",
+   "pythonScript": "layer6_road_network/road_network.py (+ layer7_relief_supply_chain/relief_routes.py)",
+   "path": "results/dataGaps",
+   "source": "STAGE 5",
+   "class": "DATA GAP"
+  },
+  {
+   "fact": "access.gaps",
+   "value": "[{\"gap\": \"Road speeds and surface condition for April 2015\", \"consequence\": \"...",
+   "status": "matches the app",
+   "pythonScript": "layer8_health_access/health_access.py",
+   "path": "results/dataGaps",
+   "source": "STAGE 9",
+   "class": "DATA GAP"
+  },
+  {
+   "fact": "seq.depthBands",
+   "value": "[{\"label\": \"0-10 km\", \"min\": 0, \"max\": 10, \"count\": 15}, {\"label\": \"10-20 km\"...",
+   "status": "matches the app",
+   "pythonScript": "layer1_earthquake/earthquake_analysis.py",
+   "path": "results/depth/bands",
+   "source": "USGS",
+   "class": "OBSERVED"
+  },
+  {
+   "fact": "seq.gr",
+   "value": "{\"bValue\": 0.799, \"aValue\": 5.572, \"rSquared\": 0.9696, \"completenessMagnitude...",
+   "status": "matches the app",
+   "pythonScript": "layer1_earthquake/earthquake_analysis.py",
+   "path": "results/gutenbergRichter",
+   "source": "USGS · GUTENBERG–RICHTER FIT",
+   "class": "MODEL_FIT"
+  },
+  {
+   "fact": "seq.completeness",
+   "value": "{\"mc\": 4.0, \"method\": \"maximum curvature (mode of the non-cumulative magnitud...",
+   "status": "matches the app",
+   "pythonScript": "layer1_earthquake/earthquake_analysis.py",
+   "path": "results/completeness",
+   "source": "USGS",
+   "class": "STATISTIC"
+  },
+  {
+   "fact": "seq.threshold",
+   "value": "{\"magnitude\": 4.0, \"countAtThreshold\": 41, \"countBelow\": 2, \"ratio\": 20.5}",
+   "status": "matches the app",
+   "pythonScript": "layer1_earthquake/earthquake_analysis.py",
+   "path": "results/reportingThreshold",
+   "source": "USGS",
+   "class": "STATISTIC"
+  },
+  {
+   "fact": "seq.catalogue",
+   "value": "\"the validated event catalogue, 316 events of M2.5+ within 300 km in the year...",
+   "status": "text only - not recomputed",
+   "pythonScript": "layer1_earthquake/earthquake_analysis.py",
+   "path": "methodology/{\"id\": \"seismic-magnitude-distribution\"}/inputs/0/role",
+   "source": "USGS",
+   "class": "OBSERVED"
+  },
+  {
+   "fact": "exposure.total",
+   "value": "27010569",
+   "status": "matches the app",
+   "pythonScript": "layer2_population_exposure/exposure_contours.py",
+   "path": "results/intensity/totalPopulationConsidered",
+   "source": "WORLDPOP 2015",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "damage.byDate",
+   "value": "{\"2015-04-29\": 2528, \"2015-05-03\": 1221, \"2015-04-27\": 778, \"2015-04-26\": 56}",
+   "status": "matches the app",
+   "pythonScript": "layer3_satellite_damage/satellite_damage.py (+ layer4_shaking_vs_damage/damage_by_intensity.py)",
+   "path": "results/unosat/bySensorDate",
+   "source": "UNOSAT",
+   "class": "OBSERVED"
+  },
+  {
+   "fact": "damage.lags",
+   "value": "{\"eventToAcquisition\": {\"observations\": 4818, \"min\": 1, \"median\": 4, \"max\": 1...",
+   "status": "matches the app",
+   "pythonScript": "layer3_satellite_damage/satellite_damage.py (+ layer4_shaking_vs_damage/damage_by_intensity.py)",
+   "path": "results/observationTimeline/lags",
+   "source": "UNOSAT × NGA × COPERNICUS",
+   "class": "STATISTIC"
+  },
+  {
+   "fact": "damage.event",
+   "value": "{\"mainShock\": \"2015-04-25T06:11:26Z\", \"mainShockMagnitude\": 7.8, \"largestAfte...",
+   "status": "matches the app",
+   "pythonScript": "layer3_satellite_damage/satellite_damage.py (+ layer4_shaking_vs_damage/damage_by_intensity.py)",
+   "path": "results/observationTimeline/event",
+   "source": "USGS",
+   "class": "OBSERVED"
+  },
+  {
+   "fact": "copernicus.totals",
+   "value": "{\"total\": 41042, \"graded\": 38589, \"damaged\": 1240, \"destroyed\": 448, \"notAffe...",
+   "status": "matches the app",
+   "pythonScript": "layer3_satellite_damage/satellite_damage.py (+ layer4_shaking_vs_damage/damage_by_intensity.py)",
+   "path": "results/copernicus/totals",
+   "source": "COPERNICUS EMSR125",
+   "class": "OBSERVED"
+  },
+  {
+   "fact": "copernicus.grades",
+   "value": "[{\"aoi\": \"BHARATPUR\", \"total\": 18076, \"graded\": 18076, \"damaged\": 50, \"destro...",
+   "status": "matches the app",
+   "pythonScript": "layer3_satellite_damage/satellite_damage.py (+ layer4_shaking_vs_damage/damage_by_intensity.py)",
+   "path": "results/copernicus/grades",
+   "source": "COPERNICUS EMSR125",
+   "class": "OBSERVED"
+  },
+  {
+   "fact": "copernicus.kathmandu",
+   "value": "{\"aoi\": \"KATHMANDU\", \"total\": 958, \"graded\": 939, \"damaged\": 723, \"destroyed\"...",
+   "status": "matches the app",
+   "pythonScript": "layer3_satellite_damage/satellite_damage.py (+ layer4_shaking_vs_damage/damage_by_intensity.py)",
+   "path": "results/copernicus/grades/{\"aoi\": \"KATHMANDU\"}",
+   "source": "COPERNICUS EMSR125",
+   "class": "OBSERVED"
+  },
+  {
+   "fact": "copernicus.bharatpur",
+   "value": "{\"aoi\": \"BHARATPUR\", \"total\": 18076, \"graded\": 18076, \"damaged\": 50, \"destroy...",
+   "status": "matches the app",
+   "pythonScript": "layer3_satellite_damage/satellite_damage.py (+ layer4_shaking_vs_damage/damage_by_intensity.py)",
+   "path": "results/copernicus/grades/{\"aoi\": \"BHARATPUR\"}",
+   "source": "COPERNICUS EMSR125",
+   "class": "OBSERVED"
+  },
+  {
+   "fact": "infra.geometry",
+   "value": "{\"features\": 179, \"totalLengthKm\": 19.93, \"lengthMetres\": {\"min\": 7, \"p25\": 3...",
+   "status": "matches the app",
+   "pythonScript": "layer6_road_network/road_network.py (+ layer7_relief_supply_chain/relief_routes.py)",
+   "path": "results/geometry/blockedRoads",
+   "source": "NGA",
+   "class": "OBSERVED"
+  },
+  {
+   "fact": "infra.association",
+   "value": "{\"toleranceMetres\": 50, \"features\": 17, \"featureShare\": 9.5, \"lengthMetres\": ...",
+   "status": "matches the app",
+   "pythonScript": "layer6_road_network/road_network.py (+ layer7_relief_supply_chain/relief_routes.py)",
+   "path": "results/landslideRoadAssociation/headline",
+   "source": "NGA",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "infra.landslides",
+   "value": "[{\"index\": 0, \"lon\": 86.2218, \"lat\": 27.85095, \"areaHectares\": 1.2, \"district...",
+   "status": "matches the app",
+   "pythonScript": "layer6_road_network/road_network.py (+ layer7_relief_supply_chain/relief_routes.py)",
+   "path": "results/landslides",
+   "source": "NGA",
+   "class": "OBSERVED"
+  },
+  {
+   "fact": "infra.slideOnRoad",
+   "value": "{\"index\": 0, \"lon\": 86.2218, \"lat\": 27.85095, \"areaHectares\": 1.2, \"district\"...",
+   "status": "matches the app",
+   "pythonScript": "layer6_road_network/road_network.py (+ layer7_relief_supply_chain/relief_routes.py)",
+   "path": "results/landslides/{\"nearestBlockedRoadMetres\": 0}",
+   "source": "NGA",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "infra.bridges",
+   "value": "[{\"lon\": 86.43463, \"lat\": 27.34119, \"district\": \"Okhaldhunga\", \"mmi\": 6.5, \"s...",
+   "status": "matches the app",
+   "pythonScript": "layer6_road_network/road_network.py (+ layer7_relief_supply_chain/relief_routes.py)",
+   "path": "results/bridges",
+   "source": "NGA",
+   "class": "OBSERVED"
+  },
+  {
+   "fact": "dp.gorkha",
+   "value": "{\"district\": \"Gorkha\", \"cells\": 4786, \"cellsWithObservedDamage\": 151, \"shareO...",
+   "status": "matches the app",
+   "pythonScript": "layer3_satellite_damage/damage_and_population.py",
+   "path": "results/byDistrict/{\"district\": \"Gorkha\"}",
+   "source": "UNOSAT × WORLDPOP",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "access.airfields",
+   "value": "{\"instant\": \"2015-04-24T00:00:00Z\", \"aerodromeCount\": 17, \"helipadCount\": 45,...",
+   "status": "matches the app",
+   "pythonScript": "layer8_health_access/health_access.py",
+   "path": "results/airfields",
+   "source": "OPENSTREETMAP · 24 APR 2015",
+   "class": "OBSERVED"
+  },
+  {
+   "fact": "access.display",
+   "value": "{\"cellMetres\": 1000, \"noRoadCellMetres\": 3000, \"categories\": [\"SIMILAR\", \"LON...",
+   "status": "map drawing data - not recomputed",
+   "pythonScript": "layer8_health_access/health_access.py",
+   "path": "results/display",
+   "source": "OSM 2015 × DOHS 2010 × NGA",
+   "class": "SCENARIO"
+  },
+  {
+   "fact": "access.params",
+   "value": "{\"originSnapMetres\": 2000, \"facilitySnapMetres\": 1000, \"similarMetres\": 1000,...",
+   "status": "matches the app",
+   "pythonScript": "layer8_health_access/health_access.py",
+   "path": "parameters",
+   "source": "THIS ANALYSIS",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "access.network",
+   "value": "{\"ways\": 30337, \"nodes\": 50947, \"edges\": 62583, \"lengthKm\": 19911.1, \"compone...",
+   "status": "matches the app",
+   "pythonScript": "layer8_health_access/health_access.py",
+   "path": "results/network",
+   "source": "OSM 2015-04-24",
+   "class": "OBSERVED"
+  },
+  {
+   "fact": "access.study",
+   "value": "9781313",
+   "status": "matches the app",
+   "pythonScript": "layer8_health_access/health_access.py",
+   "path": "results/studyPopulation",
+   "source": "WORLDPOP 2015",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "access.hospital",
+   "value": "{\"originSnapMetres\": 2000, \"similarMetres\": 1000, \"peopleNoMappedRoadNearby\":...",
+   "status": "matches the app",
+   "pythonScript": "layer8_health_access/health_access.py",
+   "path": "results/headline/codHospital",
+   "source": "OSM 2015 × DOHS 2010 × NGA",
+   "class": "SCENARIO"
+  },
+  {
+   "fact": "access.matching",
+   "value": "{\"blockages\": 184, \"curve\": [{\"toleranceMetres\": 25, \"matched\": 54, \"matchedS...",
+   "status": "matches the app",
+   "pythonScript": "layer8_health_access/health_access.py",
+   "path": "results/blockageMatching",
+   "source": "NGA × OSM 2015",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "access.lists",
+   "value": "{\"envelope\": [83.8, 27, 86.8, 28.8], \"codCompiled\": \"2010-09-21\", \"osmInstant...",
+   "status": "matches the app",
+   "pythonScript": "layer8_health_access/health_access.py",
+   "path": "results/listAgreement",
+   "source": "DOHS 2010 × OSM 2015",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "access.codNearOsm500",
+   "value": "{\"withinMetres\": 500, \"count\": 12, \"share\": 31.6}",
+   "status": "matches the app",
+   "pythonScript": "layer8_health_access/health_access.py",
+   "path": "results/listAgreement/codNearestOsmHospital/{\"withinMetres\": 500}",
+   "source": "DOHS 2010 × OSM 2015",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "access.detour",
+   "value": "{\"selectionRule\": \"Among the 1 km cells whose nearest-hospital route became l...",
+   "status": "map drawing data - not recomputed",
+   "pythonScript": "layer8_health_access/health_access.py",
+   "path": "results/exampleRoutes/detour",
+   "source": "OSM 2015 × DOHS 2010 × NGA",
+   "class": "SCENARIO"
+  },
+  {
+   "fact": "access.cut",
+   "value": "{\"selectionRule\": \"The most populous 1 km cell that had a mapped road route t...",
+   "status": "map drawing data - not recomputed",
+   "pythonScript": "layer8_health_access/health_access.py",
+   "path": "results/exampleRoutes/cut",
+   "source": "OSM 2015 × DOHS 2010 × NGA",
+   "class": "SCENARIO"
+  },
+  {
+   "fact": "access.detours",
+   "value": "{\"people\": 42181, \"medianExtraKm\": 3.65, \"maxExtraKm\": 18.17}",
+   "status": "matches the app",
+   "pythonScript": "layer8_health_access/health_access.py",
+   "path": "results/exampleRoutes/detourDistribution",
+   "source": "OSM 2015 × DOHS 2010 × NGA",
+   "class": "SCENARIO"
+  },
+  {
+   "fact": "access.areaRoutes",
+   "value": "[{\"area\": \"Banepa\", \"sites\": 20, \"lon\": 85.5194, \"lat\": 27.63292, \"onNetwork\"...",
+   "status": "matches the app",
+   "pythonScript": "layer8_health_access/health_access.py",
+   "path": "results/areaRoutes",
+   "source": "UNOSAT × OSM 2015 × NGA",
+   "class": "SCENARIO"
+  },
+  {
+   "fact": "access.areaSummary",
+   "value": "{\"minimumSites\": 20, \"areas\": 11, \"unchanged\": 8, \"changed\": 0, \"noBaselinePa...",
+   "status": "matches the app",
+   "pythonScript": "layer8_health_access/health_access.py",
+   "path": "results/areaRouteSummary",
+   "source": "UNOSAT × OSM 2015 × NGA",
+   "class": "SCENARIO"
+  },
+  {
+   "fact": "access.manbu",
+   "value": "{\"area\": \"Manbu Area\", \"sites\": 1524, \"lon\": 84.83157, \"lat\": 28.03968, \"onNe...",
+   "status": "matches the app",
+   "pythonScript": "layer8_health_access/health_access.py",
+   "path": "results/areaRoutes/{\"area\": \"Manbu Area\"}",
+   "source": "UNOSAT × OSM 2015",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "access.gorkha",
+   "value": "{\"district\": \"Gorkha\", \"people\": 234076, \"coverageShare\": 1.0, \"peopleMmi7\": ...",
+   "status": "matches the app",
+   "pythonScript": "layer8_health_access/health_access.py",
+   "path": "results/byDistrict/{\"district\": \"Gorkha\"}",
+   "source": "OSM 2015 × WORLDPOP",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "access.mostDisrupted",
+   "value": "[{\"district\": \"Sindhuli\", \"disruptedShare\": 0.7006, \"disruptedPercent\": 70.1,...",
+   "status": "matches the app",
+   "pythonScript": "layer8_health_access/health_access.py",
+   "path": "results/mostDisrupted",
+   "source": "OSM 2015 × DOHS 2010 × NGA",
+   "class": "SCENARIO"
+  },
+  {
+   "fact": "access.mostDisruptedNames",
+   "value": "[\"Sindhuli\", \"Okhaldhunga\", \"Rasuwa\", \"Nuwakot\", \"Ramechhap\"]",
+   "status": "matches the app",
+   "pythonScript": "layer8_health_access/health_access.py",
+   "path": "results/mostDisruptedNames",
+   "source": "OSM 2015 × DOHS 2010 × NGA",
+   "class": "SCENARIO"
+  },
+  {
+   "fact": "access.pressure",
+   "value": "{\"comparedDistricts\": [\"Bhaktapur\", \"Chitawan\", \"Dhading\", \"Dolakha\", \"Gorkha...",
+   "status": "matches the app",
+   "pythonScript": "layer8_health_access/health_access.py",
+   "path": "results/pressure",
+   "source": "THIS ANALYSIS",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "access.bridges",
+   "value": "[{\"id\": \"bridge-0\", \"lon\": 86.43463, \"lat\": 27.34119, \"matched\": false, \"dist...",
+   "status": "matches the app",
+   "pythonScript": "layer8_health_access/health_access.py",
+   "path": "results/bridgeWhatIf",
+   "source": "OSM 2015 × DOHS 2010 × NGA",
+   "class": "SCENARIO"
+  },
+  {
+   "fact": "access.pareto",
+   "value": "[\"Chitawan\", \"Dhading\", \"Gorkha\", \"Kathmandu\", \"Nuwakot\", \"Sindhuli\", \"Sindhu...",
+   "status": "matches the app",
+   "pythonScript": "layer8_health_access/health_access.py",
+   "path": "results/pressure/paretoFront",
+   "source": "THIS ANALYSIS",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "access.stableTop",
+   "value": "[\"Ramechhap\", \"Sindhuli\"]",
+   "status": "matches the app",
+   "pythonScript": "layer8_health_access/health_access.py",
+   "path": "results/pressure/weighting/stableTop",
+   "source": "THIS ANALYSIS",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "geo.epicentreDistrict",
+   "value": "\"Gorkha\"",
+   "status": "matches the app",
+   "pythonScript": "layer9_synthesis/synthesis.py",
+   "path": "places/epicentre/district",
+   "source": "USGS × COD-AB",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "summary.shaking",
+   "value": "{\"mmi\": 8.0, \"districts\": [\"Dhading\", \"Gorkha\", \"Lamjung\", \"Nuwakot\", \"Rasuwa...",
+   "status": "matches the app",
+   "pythonScript": "layer9_synthesis/synthesis.py",
+   "path": "summary/strongestShaking",
+   "source": "USGS SHAKEMAP × COD-AB",
+   "class": "DERIVED"
+  },
+  {
+   "fact": "summary.damageAreas",
+   "value": "[\"Manbu Area\", \"Daraudi valley\", \"Parkhalchaur\"]",
+   "status": "matches the app",
+   "pythonScript": "layer9_synthesis/synthesis.py",
+   "path": "summary/damageAreas",
+   "source": "UNOSAT",
+   "class": "OBSERVED"
+  },
+  {
+   "fact": "summary.nga",
+   "value": "{\"blockedRoads\": 179, \"bridgesOut\": 5, \"landslides\": 51}",
+   "status": "matches the app",
+   "pythonScript": "layer9_synthesis/synthesis.py",
+   "path": "summary/ngaObservations",
+   "source": "NGA",
+   "class": "OBSERVED"
+  }
+ ],
+ "factsMatching": 104,
+ "factsTotal": 110
+}

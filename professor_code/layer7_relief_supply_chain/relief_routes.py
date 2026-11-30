@@ -147,6 +147,16 @@ def main():
         show(r["district"], f"{r['outcome']}: {km}{extra}")
     show("outcomes", routes["outcomes"])
 
+    # Cross-check with a standard library: networkx's Dijkstra must give the same distances.
+    import networkx as nx
+    nxg = nx.DiGraph()
+    for e in graph.edges:  # parallel road pieces between the same two junctions: keep the shorter
+        if not nxg.has_edge(e["from"], e["to"]) or e["km"] < nxg[e["from"]][e["to"]]["km"]:
+            nxg.add_edge(e["from"], e["to"], km=e["km"])
+    agree = all(abs(nx.dijkstra_path_length(nxg, p["from"], p["to"], weight="km") - r["baselineKm"]) < 0.006
+                for p, r in zip(pairs, routes["routes"]) if r["baselineKm"] is not None)
+    show("networkx agrees on every baseline distance", agree)
+
     section("STEP 3: spare routes (Yen, k = 4)")
     alternatives = alternative_routes(graph, damaged, pairs)
     show("routable pairs", alternatives["routablePairs"])

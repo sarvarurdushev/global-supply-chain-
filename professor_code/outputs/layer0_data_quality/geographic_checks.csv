@@ -1,7 +1,7 @@
 section,item,result,status,evidence_or_note
 boundaries,Number of districts,75,completed check,expected 75
 boundaries,Missing / duplicate names,0 / 0,completed check,0 / 0 is good
-boundaries,Invalid polygons,2,completed check,0 is good
+boundaries,Invalid polygons,"2 (Nawalparasi, Rukum)",limitation,a tiny self-intersection where two 2017 halves were merged back into one 2015 district; repairing it changes the area by about 0.01 %
 boundaries,"Older structure (Rukum, Nawalparasi unsplit)",True,completed check,split in 2017
 boundaries,Source,"OCHA COD-AB, current divisions merged back to the 75 of 2015, simplified to 100 m",documented,GADM 2.8 (the team's file) may not be redistributed
 worldpop,CRS / cell size,EPSG:4326 / 0.000833 deg (~100 m),completed check,

@@ -1311,6 +1311,33 @@
     "largestComponent": 1907,
     "newComponents": 9
    }
-  }
+  },
+  "dataGaps": [
+   {
+    "gap": "Road speeds and surface condition for April 2015",
+    "consequence": "No travel time, and therefore no isochrone or response-time analysis.",
+    "couldBeFilledBy": "A contemporaneous road inventory from the Department of Roads; not found in open form."
+   },
+   {
+    "gap": "A digital elevation model for the study area",
+    "consequence": "Landslide susceptibility cannot be related to slope or aspect, so §5.6’s terrain question is unanswered.",
+    "couldBeFilledBy": "SRTM or ALOS AW3D30, both openly licensed; not ingested in this stage."
+   },
+   {
+    "gap": "Which roads were checked and found open",
+    "consequence": "Blockage counts have no denominator, exactly as the damage points have none.",
+    "couldBeFilledBy": "Nothing published: the NGA products do not record an examined-area footprint."
+   },
+   {
+    "gap": "Reopening dates for blocked roads",
+    "consequence": "Disruption cannot be given a duration; every network result is a single snapshot.",
+    "couldBeFilledBy": "Logistics Cluster access constraint updates; not machine-readable for this event."
+   },
+   {
+    "gap": "A settlement gazetteer with populations",
+    "consequence": "Landslide proximity is measured to modelled population cells rather than to named settlements.",
+    "couldBeFilledBy": "OCHA COD-PS settlement points; not ingested in this stage."
+   }
+  ]
  }
 }

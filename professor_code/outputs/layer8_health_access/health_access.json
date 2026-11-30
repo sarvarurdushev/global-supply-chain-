@@ -1,0 +1,2131 @@
+{
+ "parameters": {
+  "originSnapMetres": 2000,
+  "facilitySnapMetres": 1000,
+  "similarMetres": 1000,
+  "blockageSnapMetres": 25,
+  "districtCoverageFloor": 0.9
+ },
+ "results": {
+  "network": {
+   "ways": 30337,
+   "nodes": 50947,
+   "edges": 62583,
+   "lengthKm": 19911.1,
+   "components": 369,
+   "largestComponentShare": 0.95,
+   "damagedComponents": 389,
+   "newComponents": 20
+  },
+  "blockageMatching": {
+   "blockages": 184,
+   "curve": [
+    {
+     "toleranceMetres": 25,
+     "matched": 54,
+     "matchedShare": 29.3,
+     "distinctEdges": 29
+    },
+    {
+     "toleranceMetres": 50,
+     "matched": 58,
+     "matchedShare": 31.5,
+     "distinctEdges": 29
+    },
+    {
+     "toleranceMetres": 100,
+     "matched": 64,
+     "matchedShare": 34.8,
+     "distinctEdges": 29
+    },
+    {
+     "toleranceMetres": 250,
+     "matched": 78,
+     "matchedShare": 42.4,
+     "distinctEdges": 32
+    },
+    {
+     "toleranceMetres": 500,
+     "matched": 88,
+     "matchedShare": 47.8,
+     "distinctEdges": 33
+    }
+   ],
+   "snapToleranceMetres": 25,
+   "matched": 54,
+   "disabledEdges": 29,
+   "matchedByRoadClass": {
+    "road": 2,
+    "tertiary": 14,
+    "primary": 2,
+    "residential": 3,
+    "track": 12,
+    "unclassified": 17,
+    "secondary": 4
+   }
+  },
+  "studyPopulation": 9781313,
+  "headline": {
+   "codHospital": {
+    "originSnapMetres": 2000,
+    "similarMetres": 1000,
+    "peopleNoMappedRoadNearby": 1839332,
+    "peopleNoMappedRoadNearbyShare": 18.8,
+    "peopleWithRoad": 7941981,
+    "byCategory": {
+     "SIMILAR": 7354371,
+     "LONGER": 31885,
+     "DIFFERENT_FACILITY": 10296,
+     "DISCONNECTED": 85783,
+     "NO_BASELINE_PATH": 459646
+    },
+    "byCategoryShareOfRoadConnected": {
+     "SIMILAR": 92.6,
+     "LONGER": 0.4,
+     "DIFFERENT_FACILITY": 0.1,
+     "DISCONNECTED": 1.1,
+     "NO_BASELINE_PATH": 5.8
+    },
+    "medianBaselineKm": 7.45,
+    "medianScenarioKm": 7.45
+   },
+   "osmHospital": {
+    "originSnapMetres": 2000,
+    "similarMetres": 1000,
+    "peopleNoMappedRoadNearby": 1839332,
+    "peopleNoMappedRoadNearbyShare": 18.8,
+    "peopleWithRoad": 7941981,
+    "byCategory": {
+     "SIMILAR": 7328368,
+     "LONGER": 23193,
+     "DIFFERENT_FACILITY": 1761,
+     "DISCONNECTED": 129012,
+     "NO_BASELINE_PATH": 459646
+    },
+    "byCategoryShareOfRoadConnected": {
+     "SIMILAR": 92.3,
+     "LONGER": 0.3,
+     "DIFFERENT_FACILITY": 0.0,
+     "DISCONNECTED": 1.6,
+     "NO_BASELINE_PATH": 5.8
+    },
+    "medianBaselineKm": 4.43,
+    "medianScenarioKm": 4.43
+   },
+   "codClinical": {
+    "originSnapMetres": 2000,
+    "similarMetres": 1000,
+    "peopleNoMappedRoadNearby": 1839332,
+    "peopleNoMappedRoadNearbyShare": 18.8,
+    "peopleWithRoad": 7941981,
+    "byCategory": {
+     "SIMILAR": 7668789,
+     "LONGER": 0,
+     "DIFFERENT_FACILITY": 2795,
+     "DISCONNECTED": 26613,
+     "NO_BASELINE_PATH": 243783
+    },
+    "byCategoryShareOfRoadConnected": {
+     "SIMILAR": 96.6,
+     "LONGER": 0.0,
+     "DIFFERENT_FACILITY": 0.0,
+     "DISCONNECTED": 0.3,
+     "NO_BASELINE_PATH": 3.1
+    },
+    "medianBaselineKm": 2.4,
+    "medianScenarioKm": 2.4
+   }
+  },
+  "sensitivity": [
+   {
+    "originSnapMetres": 1000,
+    "similarMetres": 500,
+    "peopleWithRoad": 6964060,
+    "disrupted": 68737,
+    "disconnected": 43422
+   },
+   {
+    "originSnapMetres": 1000,
+    "similarMetres": 1000,
+    "peopleWithRoad": 6964060,
+    "disrupted": 68737,
+    "disconnected": 43422
+   },
+   {
+    "originSnapMetres": 1000,
+    "similarMetres": 2000,
+    "peopleWithRoad": 6964060,
+    "disrupted": 59087,
+    "disconnected": 43422
+   },
+   {
+    "originSnapMetres": 2000,
+    "similarMetres": 500,
+    "peopleWithRoad": 7941981,
+    "disrupted": 127964,
+    "disconnected": 85783
+   },
+   {
+    "originSnapMetres": 2000,
+    "similarMetres": 1000,
+    "peopleWithRoad": 7941981,
+    "disrupted": 127964,
+    "disconnected": 85783
+   },
+   {
+    "originSnapMetres": 2000,
+    "similarMetres": 2000,
+    "peopleWithRoad": 7941981,
+    "disrupted": 110173,
+    "disconnected": 85783
+   },
+   {
+    "originSnapMetres": 5000,
+    "similarMetres": 500,
+    "peopleWithRoad": 9138670,
+    "disrupted": 233245,
+    "disconnected": 179432
+   },
+   {
+    "originSnapMetres": 5000,
+    "similarMetres": 1000,
+    "peopleWithRoad": 9138670,
+    "disrupted": 233245,
+    "disconnected": 179432
+   },
+   {
+    "originSnapMetres": 5000,
+    "similarMetres": 2000,
+    "peopleWithRoad": 9138670,
+    "disrupted": 211504,
+    "disconnected": 179432
+   }
+  ],
+  "byDistrict": [
+   {
+    "district": "Bara",
+    "people": 405172,
+    "coverageShare": 0.622,
+    "peopleMmi7": 95074,
+    "noMappedRoadShare": 5.7,
+    "byCategory": {
+     "SIMILAR": 371162,
+     "LONGER": 0,
+     "DIFFERENT_FACILITY": 0,
+     "DISCONNECTED": 0,
+     "NO_BASELINE_PATH": 10880
+    },
+    "disruptedShare": 0.0,
+    "medianBaselineKm": 10.93,
+    "medianScenarioKm": 10.93
+   },
+   {
+    "district": "Bhaktapur",
+    "people": 330195,
+    "coverageShare": 1.0,
+    "peopleMmi7": 330195,
+    "noMappedRoadShare": 0.0,
+    "byCategory": {
+     "SIMILAR": 326792,
+     "LONGER": 0,
+     "DIFFERENT_FACILITY": 0,
+     "DISCONNECTED": 0,
+     "NO_BASELINE_PATH": 3403
+    },
+    "disruptedShare": 0.0,
+    "medianBaselineKm": 4.49,
+    "medianScenarioKm": 4.49
+   },
+   {
+    "district": "Chitawan",
+    "people": 553044,
+    "coverageShare": 1.0,
+    "peopleMmi7": 507779,
+    "noMappedRoadShare": 11.3,
+    "byCategory": {
+     "SIMILAR": 485164,
+     "LONGER": 0,
+     "DIFFERENT_FACILITY": 0,
+     "DISCONNECTED": 0,
+     "NO_BASELINE_PATH": 5608
+    },
+    "disruptedShare": 0.0,
+    "medianBaselineKm": 13.58,
+    "medianScenarioKm": 13.58
+   },
+   {
+    "district": "Dhading",
+    "people": 295045,
+    "coverageShare": 1.0,
+    "peopleMmi7": 295045,
+    "noMappedRoadShare": 49.1,
+    "byCategory": {
+     "SIMILAR": 133065,
+     "LONGER": 0,
+     "DIFFERENT_FACILITY": 0,
+     "DISCONNECTED": 53,
+     "NO_BASELINE_PATH": 16953
+    },
+    "disruptedShare": 0.0004,
+    "medianBaselineKm": 26.62,
+    "medianScenarioKm": 26.62
+   },
+   {
+    "district": "Dhanusa",
+    "people": 7907,
+    "coverageShare": 0.011,
+    "peopleMmi7": 7907,
+    "noMappedRoadShare": 83.8,
+    "byCategory": {
+     "SIMILAR": 0,
+     "LONGER": 0,
+     "DIFFERENT_FACILITY": 0,
+     "DISCONNECTED": 1285,
+     "NO_BASELINE_PATH": 0
+    },
+    "disruptedShare": 1.0,
+    "medianBaselineKm": null,
+    "medianScenarioKm": null
+   },
+   {
+    "district": "Dolakha",
+    "people": 159106,
+    "coverageShare": 1.0,
+    "peopleMmi7": 159093,
+    "noMappedRoadShare": 48.3,
+    "byCategory": {
+     "SIMILAR": 74445,
+     "LONGER": 0,
+     "DIFFERENT_FACILITY": 0,
+     "DISCONNECTED": 1808,
+     "NO_BASELINE_PATH": 6013
+    },
+    "disruptedShare": 0.022,
+    "medianBaselineKm": 19.91,
+    "medianScenarioKm": 19.91
+   },
+   {
+    "district": "Gorkha",
+    "people": 234076,
+    "coverageShare": 1.0,
+    "peopleMmi7": 234076,
+    "noMappedRoadShare": 61.0,
+    "byCategory": {
+     "SIMILAR": 84800,
+     "LONGER": 0,
+     "DIFFERENT_FACILITY": 0,
+     "DISCONNECTED": 28,
+     "NO_BASELINE_PATH": 6545
+    },
+    "disruptedShare": 0.0003,
+    "medianBaselineKm": 43.47,
+    "medianScenarioKm": 43.47
+   },
+   {
+    "district": "Kaski",
+    "people": 427997,
+    "coverageShare": 0.981,
+    "peopleMmi7": 22221,
+    "noMappedRoadShare": 8.3,
+    "byCategory": {
+     "SIMILAR": 377582,
+     "LONGER": 0,
+     "DIFFERENT_FACILITY": 0,
+     "DISCONNECTED": 0,
+     "NO_BASELINE_PATH": 14741
+    },
+    "disruptedShare": 0.0,
+    "medianBaselineKm": 4.02,
+    "medianScenarioKm": 4.02
+   },
+   {
+    "district": "Kathmandu",
+    "people": 2779012,
+    "coverageShare": 1.0,
+    "peopleMmi7": 2779012,
+    "noMappedRoadShare": 0.1,
+    "byCategory": {
+     "SIMILAR": 2739854,
+     "LONGER": 0,
+     "DIFFERENT_FACILITY": 0,
+     "DISCONNECTED": 0,
+     "NO_BASELINE_PATH": 37630
+    },
+    "disruptedShare": 0.0,
+    "medianBaselineKm": 2.81,
+    "medianScenarioKm": 2.81
+   },
+   {
+    "district": "Kavrepalanchok",
+    "people": 222171,
+    "coverageShare": 1.0,
+    "peopleMmi7": 222171,
+    "noMappedRoadShare": 21.7,
+    "byCategory": {
+     "SIMILAR": 139423,
+     "LONGER": 13867,
+     "DIFFERENT_FACILITY": 0,
+     "DISCONNECTED": 3030,
+     "NO_BASELINE_PATH": 17582
+    },
+    "disruptedShare": 0.0972,
+    "medianBaselineKm": 14.49,
+    "medianScenarioKm": 14.49
+   },
+   {
+    "district": "Khotang",
+    "people": 89533,
+    "coverageShare": 0.513,
+    "peopleMmi7": 0,
+    "noMappedRoadShare": 83.2,
+    "byCategory": {
+     "SIMILAR": 13411,
+     "LONGER": 0,
+     "DIFFERENT_FACILITY": 0,
+     "DISCONNECTED": 0,
+     "NO_BASELINE_PATH": 1671
+    },
+    "disruptedShare": 0.0,
+    "medianBaselineKm": 97.41,
+    "medianScenarioKm": 97.41
+   },
+   {
+    "district": "Lalitpur",
+    "people": 475235,
+    "coverageShare": 1.0,
+    "peopleMmi7": 475235,
+    "noMappedRoadShare": 1.5,
+    "byCategory": {
+     "SIMILAR": 457763,
+     "LONGER": 0,
+     "DIFFERENT_FACILITY": 0,
+     "DISCONNECTED": 0,
+     "NO_BASELINE_PATH": 10363
+    },
+    "disruptedShare": 0.0,
+    "medianBaselineKm": 2.95,
+    "medianScenarioKm": 2.95
+   },
+   {
+    "district": "Lamjung",
+    "people": 143496,
+    "coverageShare": 1.0,
+    "peopleMmi7": 142826,
+    "noMappedRoadShare": 61.9,
+    "byCategory": {
+     "SIMILAR": 52032,
+     "LONGER": 0,
+     "DIFFERENT_FACILITY": 0,
+     "DISCONNECTED": 0,
+     "NO_BASELINE_PATH": 2601
+    },
+    "disruptedShare": 0.0,
+    "medianBaselineKm": 13.96,
+    "medianScenarioKm": 13.96
+   },
+   {
+    "district": "Mahottari",
+    "people": 26687,
+    "coverageShare": 0.047,
+    "peopleMmi7": 26687,
+    "noMappedRoadShare": 67.7,
+    "byCategory": {
+     "SIMILAR": 5653,
+     "LONGER": 0,
+     "DIFFERENT_FACILITY": 0,
+     "DISCONNECTED": 2963,
+     "NO_BASELINE_PATH": 0
+    },
+    "disruptedShare": 0.3439,
+    "medianBaselineKm": 100.61,
+    "medianScenarioKm": 100.61
+   },
+   {
+    "district": "Makwanpur",
+    "people": 378031,
+    "coverageShare": 1.0,
+    "peopleMmi7": 378031,
+    "noMappedRoadShare": 27.0,
+    "byCategory": {
+     "SIMILAR": 233021,
+     "LONGER": 0,
+     "DIFFERENT_FACILITY": 0,
+     "DISCONNECTED": 0,
+     "NO_BASELINE_PATH": 42847
+    },
+    "disruptedShare": 0.0,
+    "medianBaselineKm": 11.14,
+    "medianScenarioKm": 11.14
+   },
+   {
+    "district": "Manang",
+    "people": 4588,
+    "coverageShare": 0.989,
+    "peopleMmi7": 1183,
+    "noMappedRoadShare": 67.8,
+    "byCategory": {
+     "SIMILAR": 98,
+     "LONGER": 0,
+     "DIFFERENT_FACILITY": 0,
+     "DISCONNECTED": 0,
+     "NO_BASELINE_PATH": 1382
+    },
+    "disruptedShare": 0.0,
+    "medianBaselineKm": 41.85,
+    "medianScenarioKm": 41.85
+   },
+   {
+    "district": "Mustang",
+    "people": 282,
+    "coverageShare": 0.026,
+    "peopleMmi7": 0,
+    "noMappedRoadShare": 100.0,
+    "byCategory": {
+     "SIMILAR": 0,
+     "LONGER": 0,
+     "DIFFERENT_FACILITY": 0,
+     "DISCONNECTED": 0,
+     "NO_BASELINE_PATH": 0
+    },
+    "disruptedShare": 0,
+    "medianBaselineKm": null,
+    "medianScenarioKm": null
+   },
+   {
+    "district": "Myagdi",
+    "people": 88,
+    "coverageShare": 0.001,
+    "peopleMmi7": 0,
+    "noMappedRoadShare": 100.0,
+    "byCategory": {
+     "SIMILAR": 0,
+     "LONGER": 0,
+     "DIFFERENT_FACILITY": 0,
+     "DISCONNECTED": 0,
+     "NO_BASELINE_PATH": 0
+    },
+    "disruptedShare": 0,
+    "medianBaselineKm": null,
+    "medianScenarioKm": null
+   },
+   {
+    "district": "Nawalparasi",
+    "people": 351858,
+    "coverageShare": 0.58,
+    "peopleMmi7": 80346,
+    "noMappedRoadShare": 17.2,
+    "byCategory": {
+     "SIMILAR": 219791,
+     "LONGER": 0,
+     "DIFFERENT_FACILITY": 0,
+     "DISCONNECTED": 0,
+     "NO_BASELINE_PATH": 71598
+    },
+    "disruptedShare": 0.0,
+    "medianBaselineKm": 14.07,
+    "medianScenarioKm": 14.07
+   },
+   {
+    "district": "Nuwakot",
+    "people": 239892,
+    "coverageShare": 1.0,
+    "peopleMmi7": 239892,
+    "noMappedRoadShare": 31.4,
+    "byCategory": {
+     "SIMILAR": 105598,
+     "LONGER": 13708,
+     "DIFFERENT_FACILITY": 10296,
+     "DISCONNECTED": 0,
+     "NO_BASELINE_PATH": 34885
+    },
+    "disruptedShare": 0.1459,
+    "medianBaselineKm": 22.42,
+    "medianScenarioKm": 22.43
+   },
+   {
+    "district": "Okhaldhunga",
+    "people": 127293,
+    "coverageShare": 1.0,
+    "peopleMmi7": 28190,
+    "noMappedRoadShare": 69.4,
+    "byCategory": {
+     "SIMILAR": 27701,
+     "LONGER": 3247,
+     "DIFFERENT_FACILITY": 0,
+     "DISCONNECTED": 6159,
+     "NO_BASELINE_PATH": 1791
+    },
+    "disruptedShare": 0.2418,
+    "medianBaselineKm": 16.24,
+    "medianScenarioKm": 16.56
+   },
+   {
+    "district": "Palpa",
+    "people": 49179,
+    "coverageShare": 0.216,
+    "peopleMmi7": 0,
+    "noMappedRoadShare": 68.6,
+    "byCategory": {
+     "SIMILAR": 12527,
+     "LONGER": 0,
+     "DIFFERENT_FACILITY": 0,
+     "DISCONNECTED": 0,
+     "NO_BASELINE_PATH": 2907
+    },
+    "disruptedShare": 0.0,
+    "medianBaselineKm": 70.19,
+    "medianScenarioKm": 70.19
+   },
+   {
+    "district": "Parbat",
+    "people": 216,
+    "coverageShare": 0.003,
+    "peopleMmi7": 0,
+    "noMappedRoadShare": 0.0,
+    "byCategory": {
+     "SIMILAR": 216,
+     "LONGER": 0,
+     "DIFFERENT_FACILITY": 0,
+     "DISCONNECTED": 0,
+     "NO_BASELINE_PATH": 0
+    },
+    "disruptedShare": 0.0,
+    "medianBaselineKm": 33.09,
+    "medianScenarioKm": 33.09
+   },
+   {
+    "district": "Parsa",
+    "people": 887921,
+    "coverageShare": 0.998,
+    "peopleMmi7": 64205,
+    "noMappedRoadShare": 9.7,
+    "byCategory": {
+     "SIMILAR": 772977,
+     "LONGER": 0,
+     "DIFFERENT_FACILITY": 0,
+     "DISCONNECTED": 0,
+     "NO_BASELINE_PATH": 28919
+    },
+    "disruptedShare": 0.0,
+    "medianBaselineKm": 18.77,
+    "medianScenarioKm": 18.77
+   },
+   {
+    "district": "Ramechhap",
+    "people": 175405,
+    "coverageShare": 1.0,
+    "peopleMmi7": 175157,
+    "noMappedRoadShare": 62.1,
+    "byCategory": {
+     "SIMILAR": 36352,
+     "LONGER": 1063,
+     "DIFFERENT_FACILITY": 0,
+     "DISCONNECTED": 7060,
+     "NO_BASELINE_PATH": 21974
+    },
+    "disruptedShare": 0.1222,
+    "medianBaselineKm": 46.38,
+    "medianScenarioKm": 46.38
+   },
+   {
+    "district": "Rasuwa",
+    "people": 38162,
+    "coverageShare": 1.0,
+    "peopleMmi7": 38162,
+    "noMappedRoadShare": 51.1,
+    "byCategory": {
+     "SIMILAR": 10813,
+     "LONGER": 0,
+     "DIFFERENT_FACILITY": 0,
+     "DISCONNECTED": 2888,
+     "NO_BASELINE_PATH": 4941
+    },
+    "disruptedShare": 0.1549,
+    "medianBaselineKm": 25.88,
+    "medianScenarioKm": 25.88
+   },
+   {
+    "district": "Rautahat",
+    "people": 173706,
+    "coverageShare": 0.264,
+    "peopleMmi7": 106063,
+    "noMappedRoadShare": 14.1,
+    "byCategory": {
+     "SIMILAR": 132864,
+     "LONGER": 0,
+     "DIFFERENT_FACILITY": 0,
+     "DISCONNECTED": 0,
+     "NO_BASELINE_PATH": 16365
+    },
+    "disruptedShare": 0.0,
+    "medianBaselineKm": 61.64,
+    "medianScenarioKm": 61.64
+   },
+   {
+    "district": "Sarlahi",
+    "people": 166304,
+    "coverageShare": 0.23,
+    "peopleMmi7": 164999,
+    "noMappedRoadShare": 29.8,
+    "byCategory": {
+     "SIMILAR": 116277,
+     "LONGER": 0,
+     "DIFFERENT_FACILITY": 0,
+     "DISCONNECTED": 0,
+     "NO_BASELINE_PATH": 450
+    },
+    "disruptedShare": 0.0,
+    "medianBaselineKm": 79.68,
+    "medianScenarioKm": 79.68
+   },
+   {
+    "district": "Sindhuli",
+    "people": 236714,
+    "coverageShare": 0.935,
+    "peopleMmi7": 186480,
+    "noMappedRoadShare": 67.4,
+    "byCategory": {
+     "SIMILAR": 12697,
+     "LONGER": 0,
+     "DIFFERENT_FACILITY": 0,
+     "DISCONNECTED": 54131,
+     "NO_BASELINE_PATH": 10439
+    },
+    "disruptedShare": 0.7006,
+    "medianBaselineKm": 67.08,
+    "medianScenarioKm": 67.08
+   },
+   {
+    "district": "Sindhupalchok",
+    "people": 255169,
+    "coverageShare": 1.0,
+    "peopleMmi7": 255169,
+    "noMappedRoadShare": 38.2,
+    "byCategory": {
+     "SIMILAR": 110444,
+     "LONGER": 0,
+     "DIFFERENT_FACILITY": 0,
+     "DISCONNECTED": 2425,
+     "NO_BASELINE_PATH": 44782
+    },
+    "disruptedShare": 0.0154,
+    "medianBaselineKm": 32.54,
+    "medianScenarioKm": 32.54
+   },
+   {
+    "district": "Solukhumbu",
+    "people": 41125,
+    "coverageShare": 0.86,
+    "peopleMmi7": 2844,
+    "noMappedRoadShare": 85.5,
+    "byCategory": {
+     "SIMILAR": 135,
+     "LONGER": 0,
+     "DIFFERENT_FACILITY": 0,
+     "DISCONNECTED": 3953,
+     "NO_BASELINE_PATH": 1873
+    },
+    "disruptedShare": 0.6631,
+    "medianBaselineKm": 45.49,
+    "medianScenarioKm": 45.49
+   },
+   {
+    "district": "Syangja",
+    "people": 133923,
+    "coverageShare": 0.528,
+    "peopleMmi7": 0,
+    "noMappedRoadShare": 14.4,
+    "byCategory": {
+     "SIMILAR": 85491,
+     "LONGER": 0,
+     "DIFFERENT_FACILITY": 0,
+     "DISCONNECTED": 0,
+     "NO_BASELINE_PATH": 29132
+    },
+    "disruptedShare": 0.0,
+    "medianBaselineKm": 21.38,
+    "medianScenarioKm": 21.38
+   },
+   {
+    "district": "Tanahu",
+    "people": 286655,
+    "coverageShare": 1.0,
+    "peopleMmi7": 225335,
+    "noMappedRoadShare": 23.0,
+    "byCategory": {
+     "SIMILAR": 209272,
+     "LONGER": 0,
+     "DIFFERENT_FACILITY": 0,
+     "DISCONNECTED": 0,
+     "NO_BASELINE_PATH": 11373
+    },
+    "disruptedShare": 0.0,
+    "medianBaselineKm": 19.5,
+    "medianScenarioKm": 19.5
+   },
+   {
+    "district": "Udayapur",
+    "people": 86126,
+    "coverageShare": 0.297,
+    "peopleMmi7": 0,
+    "noMappedRoadShare": 91.9,
+    "byCategory": {
+     "SIMILAR": 6952,
+     "LONGER": 0,
+     "DIFFERENT_FACILITY": 0,
+     "DISCONNECTED": 0,
+     "NO_BASELINE_PATH": 0
+    },
+    "disruptedShare": 0.0,
+    "medianBaselineKm": 67.01,
+    "medianScenarioKm": 67.01
+   }
+  ],
+  "pressure": {
+   "comparedDistricts": [
+    "Bhaktapur",
+    "Chitawan",
+    "Dhading",
+    "Dolakha",
+    "Gorkha",
+    "Kaski",
+    "Kathmandu",
+    "Kavrepalanchok",
+    "Lalitpur",
+    "Lamjung",
+    "Makwanpur",
+    "Manang",
+    "Nuwakot",
+    "Okhaldhunga",
+    "Parsa",
+    "Ramechhap",
+    "Rasuwa",
+    "Sindhuli",
+    "Sindhupalchok",
+    "Tanahu"
+   ],
+   "excludedForCoverage": [
+    {
+     "district": "Bara",
+     "coverageShare": 0.622
+    },
+    {
+     "district": "Dhanusa",
+     "coverageShare": 0.011
+    },
+    {
+     "district": "Khotang",
+     "coverageShare": 0.513
+    },
+    {
+     "district": "Mahottari",
+     "coverageShare": 0.047
+    },
+    {
+     "district": "Mustang",
+     "coverageShare": 0.026
+    },
+    {
+     "district": "Myagdi",
+     "coverageShare": 0.001
+    },
+    {
+     "district": "Nawalparasi",
+     "coverageShare": 0.58
+    },
+    {
+     "district": "Palpa",
+     "coverageShare": 0.216
+    },
+    {
+     "district": "Parbat",
+     "coverageShare": 0.003
+    },
+    {
+     "district": "Rautahat",
+     "coverageShare": 0.264
+    },
+    {
+     "district": "Sarlahi",
+     "coverageShare": 0.23
+    },
+    {
+     "district": "Solukhumbu",
+     "coverageShare": 0.86
+    },
+    {
+     "district": "Syangja",
+     "coverageShare": 0.528
+    },
+    {
+     "district": "Udayapur",
+     "coverageShare": 0.297
+    }
+   ],
+   "paretoFront": [
+    "Chitawan",
+    "Dhading",
+    "Gorkha",
+    "Kathmandu",
+    "Nuwakot",
+    "Sindhuli",
+    "Sindhupalchok"
+   ],
+   "weighting": {
+    "top": 5,
+    "rankings": [
+     {
+      "scheme": "equal",
+      "order": [
+       "Sindhuli",
+       "Kathmandu",
+       "Ramechhap",
+       "Gorkha",
+       "Manang",
+       "Nuwakot",
+       "Rasuwa",
+       "Sindhupalchok",
+       "Okhaldhunga",
+       "Dhading",
+       "Kavrepalanchok",
+       "Dolakha",
+       "Chitawan",
+       "Tanahu",
+       "Parsa",
+       "Makwanpur",
+       "Lamjung",
+       "Lalitpur",
+       "Bhaktapur",
+       "Kaski"
+      ]
+     },
+     {
+      "scheme": "exposure-led",
+      "order": [
+       "Sindhuli",
+       "Kathmandu",
+       "Ramechhap",
+       "Gorkha",
+       "Nuwakot",
+       "Sindhupalchok",
+       "Manang",
+       "Rasuwa",
+       "Dhading",
+       "Okhaldhunga",
+       "Chitawan",
+       "Kavrepalanchok",
+       "Tanahu",
+       "Dolakha",
+       "Makwanpur",
+       "Lalitpur",
+       "Parsa",
+       "Lamjung",
+       "Bhaktapur",
+       "Kaski"
+      ]
+     },
+     {
+      "scheme": "distance-led",
+      "order": [
+       "Sindhuli",
+       "Ramechhap",
+       "Gorkha",
+       "Manang",
+       "Sindhupalchok",
+       "Kathmandu",
+       "Rasuwa",
+       "Nuwakot",
+       "Dhading",
+       "Okhaldhunga",
+       "Dolakha",
+       "Tanahu",
+       "Kavrepalanchok",
+       "Parsa",
+       "Chitawan",
+       "Lamjung",
+       "Makwanpur",
+       "Lalitpur",
+       "Bhaktapur",
+       "Kaski"
+      ]
+     },
+     {
+      "scheme": "disruption-led",
+      "order": [
+       "Sindhuli",
+       "Ramechhap",
+       "Kathmandu",
+       "Okhaldhunga",
+       "Rasuwa",
+       "Nuwakot",
+       "Gorkha",
+       "Manang",
+       "Sindhupalchok",
+       "Kavrepalanchok",
+       "Dhading",
+       "Dolakha",
+       "Chitawan",
+       "Tanahu",
+       "Parsa",
+       "Makwanpur",
+       "Lamjung",
+       "Lalitpur",
+       "Bhaktapur",
+       "Kaski"
+      ]
+     }
+    ],
+    "perItem": [
+     {
+      "id": "Bhaktapur",
+      "ranks": {
+       "equal": 19,
+       "exposure-led": 19,
+       "distance-led": 19,
+       "disruption-led": 19
+      },
+      "bestRank": 19,
+      "worstRank": 19,
+      "inTopUnderEveryScheme": false,
+      "inTopUnderSomeScheme": false
+     },
+     {
+      "id": "Chitawan",
+      "ranks": {
+       "equal": 13,
+       "exposure-led": 11,
+       "distance-led": 15,
+       "disruption-led": 13
+      },
+      "bestRank": 11,
+      "worstRank": 15,
+      "inTopUnderEveryScheme": false,
+      "inTopUnderSomeScheme": false
+     },
+     {
+      "id": "Dhading",
+      "ranks": {
+       "equal": 10,
+       "exposure-led": 9,
+       "distance-led": 9,
+       "disruption-led": 11
+      },
+      "bestRank": 9,
+      "worstRank": 11,
+      "inTopUnderEveryScheme": false,
+      "inTopUnderSomeScheme": false
+     },
+     {
+      "id": "Dolakha",
+      "ranks": {
+       "equal": 12,
+       "exposure-led": 14,
+       "distance-led": 11,
+       "disruption-led": 12
+      },
+      "bestRank": 11,
+      "worstRank": 14,
+      "inTopUnderEveryScheme": false,
+      "inTopUnderSomeScheme": false
+     },
+     {
+      "id": "Gorkha",
+      "ranks": {
+       "equal": 4,
+       "exposure-led": 4,
+       "distance-led": 3,
+       "disruption-led": 7
+      },
+      "bestRank": 3,
+      "worstRank": 7,
+      "inTopUnderEveryScheme": false,
+      "inTopUnderSomeScheme": true
+     },
+     {
+      "id": "Kaski",
+      "ranks": {
+       "equal": 20,
+       "exposure-led": 20,
+       "distance-led": 20,
+       "disruption-led": 20
+      },
+      "bestRank": 20,
+      "worstRank": 20,
+      "inTopUnderEveryScheme": false,
+      "inTopUnderSomeScheme": false
+     },
+     {
+      "id": "Kathmandu",
+      "ranks": {
+       "equal": 2,
+       "exposure-led": 2,
+       "distance-led": 6,
+       "disruption-led": 3
+      },
+      "bestRank": 2,
+      "worstRank": 6,
+      "inTopUnderEveryScheme": false,
+      "inTopUnderSomeScheme": true
+     },
+     {
+      "id": "Kavrepalanchok",
+      "ranks": {
+       "equal": 11,
+       "exposure-led": 12,
+       "distance-led": 13,
+       "disruption-led": 10
+      },
+      "bestRank": 10,
+      "worstRank": 13,
+      "inTopUnderEveryScheme": false,
+      "inTopUnderSomeScheme": false
+     },
+     {
+      "id": "Lalitpur",
+      "ranks": {
+       "equal": 18,
+       "exposure-led": 16,
+       "distance-led": 18,
+       "disruption-led": 18
+      },
+      "bestRank": 16,
+      "worstRank": 18,
+      "inTopUnderEveryScheme": false,
+      "inTopUnderSomeScheme": false
+     },
+     {
+      "id": "Lamjung",
+      "ranks": {
+       "equal": 17,
+       "exposure-led": 18,
+       "distance-led": 16,
+       "disruption-led": 17
+      },
+      "bestRank": 16,
+      "worstRank": 18,
+      "inTopUnderEveryScheme": false,
+      "inTopUnderSomeScheme": false
+     },
+     {
+      "id": "Makwanpur",
+      "ranks": {
+       "equal": 16,
+       "exposure-led": 15,
+       "distance-led": 17,
+       "disruption-led": 16
+      },
+      "bestRank": 15,
+      "worstRank": 17,
+      "inTopUnderEveryScheme": false,
+      "inTopUnderSomeScheme": false
+     },
+     {
+      "id": "Manang",
+      "ranks": {
+       "equal": 5,
+       "exposure-led": 7,
+       "distance-led": 4,
+       "disruption-led": 8
+      },
+      "bestRank": 4,
+      "worstRank": 8,
+      "inTopUnderEveryScheme": false,
+      "inTopUnderSomeScheme": true
+     },
+     {
+      "id": "Nuwakot",
+      "ranks": {
+       "equal": 6,
+       "exposure-led": 5,
+       "distance-led": 8,
+       "disruption-led": 6
+      },
+      "bestRank": 5,
+      "worstRank": 8,
+      "inTopUnderEveryScheme": false,
+      "inTopUnderSomeScheme": true
+     },
+     {
+      "id": "Okhaldhunga",
+      "ranks": {
+       "equal": 9,
+       "exposure-led": 10,
+       "distance-led": 10,
+       "disruption-led": 4
+      },
+      "bestRank": 4,
+      "worstRank": 10,
+      "inTopUnderEveryScheme": false,
+      "inTopUnderSomeScheme": true
+     },
+     {
+      "id": "Parsa",
+      "ranks": {
+       "equal": 15,
+       "exposure-led": 17,
+       "distance-led": 14,
+       "disruption-led": 15
+      },
+      "bestRank": 14,
+      "worstRank": 17,
+      "inTopUnderEveryScheme": false,
+      "inTopUnderSomeScheme": false
+     },
+     {
+      "id": "Ramechhap",
+      "ranks": {
+       "equal": 3,
+       "exposure-led": 3,
+       "distance-led": 2,
+       "disruption-led": 2
+      },
+      "bestRank": 2,
+      "worstRank": 3,
+      "inTopUnderEveryScheme": true,
+      "inTopUnderSomeScheme": true
+     },
+     {
+      "id": "Rasuwa",
+      "ranks": {
+       "equal": 7,
+       "exposure-led": 8,
+       "distance-led": 7,
+       "disruption-led": 5
+      },
+      "bestRank": 5,
+      "worstRank": 8,
+      "inTopUnderEveryScheme": false,
+      "inTopUnderSomeScheme": true
+     },
+     {
+      "id": "Sindhuli",
+      "ranks": {
+       "equal": 1,
+       "exposure-led": 1,
+       "distance-led": 1,
+       "disruption-led": 1
+      },
+      "bestRank": 1,
+      "worstRank": 1,
+      "inTopUnderEveryScheme": true,
+      "inTopUnderSomeScheme": true
+     },
+     {
+      "id": "Sindhupalchok",
+      "ranks": {
+       "equal": 8,
+       "exposure-led": 6,
+       "distance-led": 5,
+       "disruption-led": 9
+      },
+      "bestRank": 5,
+      "worstRank": 9,
+      "inTopUnderEveryScheme": false,
+      "inTopUnderSomeScheme": true
+     },
+     {
+      "id": "Tanahu",
+      "ranks": {
+       "equal": 14,
+       "exposure-led": 13,
+       "distance-led": 12,
+       "disruption-led": 14
+      },
+      "bestRank": 12,
+      "worstRank": 14,
+      "inTopUnderEveryScheme": false,
+      "inTopUnderSomeScheme": false
+     }
+    ],
+    "stableTop": [
+     "Ramechhap",
+     "Sindhuli"
+    ],
+    "sometimesTop": [
+     "Gorkha",
+     "Kathmandu",
+     "Manang",
+     "Nuwakot",
+     "Okhaldhunga",
+     "Rasuwa",
+     "Sindhupalchok"
+    ]
+   }
+  },
+  "mostDisrupted": [
+   {
+    "district": "Sindhuli",
+    "disruptedShare": 0.7006,
+    "disruptedPercent": 70.1,
+    "disconnected": 54131
+   },
+   {
+    "district": "Okhaldhunga",
+    "disruptedShare": 0.2418,
+    "disruptedPercent": 24.2,
+    "disconnected": 6159
+   },
+   {
+    "district": "Rasuwa",
+    "disruptedShare": 0.1549,
+    "disruptedPercent": 15.5,
+    "disconnected": 2888
+   },
+   {
+    "district": "Nuwakot",
+    "disruptedShare": 0.1459,
+    "disruptedPercent": 14.6,
+    "disconnected": 0
+   },
+   {
+    "district": "Ramechhap",
+    "disruptedShare": 0.1222,
+    "disruptedPercent": 12.2,
+    "disconnected": 7060
+   }
+  ],
+  "mostDisruptedNames": [
+   "Sindhuli",
+   "Okhaldhunga",
+   "Rasuwa",
+   "Nuwakot",
+   "Ramechhap"
+  ],
+  "areaRoutes": [
+   {
+    "area": "Banepa",
+    "sites": 20,
+    "lon": 85.5194,
+    "lat": 27.63292,
+    "onNetwork": true,
+    "snapMetres": 47,
+    "category": "SIMILAR",
+    "baseline": {
+     "km": 1.49,
+     "hospital": {
+      "id": "dohs-1790",
+      "type": "Private Hospital",
+      "district": "Kavrepalanchok",
+      "vdc": "BanepaN.P.",
+      "lon": 85.52796,
+      "lat": 27.625783
+     }
+    },
+    "scenario": {
+     "km": 1.49,
+     "hospital": {
+      "id": "dohs-1790",
+      "type": "Private Hospital",
+      "district": "Kavrepalanchok",
+      "vdc": "BanepaN.P.",
+      "lon": 85.52796,
+      "lat": 27.625783
+     }
+    },
+    "blockagesOnBaselineRoute": 0
+   },
+   {
+    "area": "Bhaktapur",
+    "sites": 458,
+    "lon": 85.43304,
+    "lat": 27.67222,
+    "onNetwork": true,
+    "snapMetres": 46,
+    "category": "SIMILAR",
+    "baseline": {
+     "km": 1.92,
+     "hospital": {
+      "id": "dohs-663",
+      "type": "Hospital",
+      "district": "Bhaktapur",
+      "vdc": "BhaktapurN.P.",
+      "lon": 85.419863,
+      "lat": 27.674483
+     }
+    },
+    "scenario": {
+     "km": 1.92,
+     "hospital": {
+      "id": "dohs-663",
+      "type": "Hospital",
+      "district": "Bhaktapur",
+      "vdc": "BhaktapurN.P.",
+      "lon": 85.419863,
+      "lat": 27.674483
+     }
+    },
+    "blockagesOnBaselineRoute": 0
+   },
+   {
+    "area": "Chepe valley",
+    "sites": 267,
+    "lon": 84.53182,
+    "lat": 28.0892,
+    "onNetwork": true,
+    "snapMetres": 874,
+    "category": "SIMILAR",
+    "baseline": {
+     "km": 3.73,
+     "hospital": {
+      "id": "dohs-1361",
+      "type": "Hospital",
+      "district": "Gorkha",
+      "vdc": "Aanppipal",
+      "lon": 84.543906,
+      "lat": 28.064851
+     }
+    },
+    "scenario": {
+     "km": 3.73,
+     "hospital": {
+      "id": "dohs-1361",
+      "type": "Hospital",
+      "district": "Gorkha",
+      "vdc": "Aanppipal",
+      "lon": 84.543906,
+      "lat": 28.064851
+     }
+    },
+    "blockagesOnBaselineRoute": 0
+   },
+   {
+    "area": "Daraudi valley",
+    "sites": 651,
+    "lon": 84.7211,
+    "lat": 28.15977,
+    "onNetwork": true,
+    "snapMetres": 1687,
+    "category": "NO_BASELINE_PATH",
+    "baseline": {
+     "km": null,
+     "hospital": null
+    },
+    "scenario": {
+     "km": null,
+     "hospital": null
+    },
+    "blockagesOnBaselineRoute": 0
+   },
+   {
+    "area": "Epicenter South",
+    "sites": 54,
+    "lon": 84.50893,
+    "lat": 28.03644,
+    "onNetwork": true,
+    "snapMetres": 1343,
+    "category": "SIMILAR",
+    "baseline": {
+     "km": 49.14,
+     "hospital": {
+      "id": "dohs-4541",
+      "type": "Hospital",
+      "district": "Tanahu",
+      "vdc": "Bandipur",
+      "lon": 84.407021,
+      "lat": 27.938925
+     }
+    },
+    "scenario": {
+     "km": 49.14,
+     "hospital": {
+      "id": "dohs-4541",
+      "type": "Hospital",
+      "district": "Tanahu",
+      "vdc": "Bandipur",
+      "lon": 84.407021,
+      "lat": 27.938925
+     }
+    },
+    "blockagesOnBaselineRoute": 0
+   },
+   {
+    "area": "Kurintar Chitwan, Nepal",
+    "sites": 46,
+    "lon": 84.61949,
+    "lat": 27.87165,
+    "onNetwork": true,
+    "snapMetres": 527,
+    "category": "SIMILAR",
+    "baseline": {
+     "km": 36.73,
+     "hospital": {
+      "id": "dohs-4541",
+      "type": "Hospital",
+      "district": "Tanahu",
+      "vdc": "Bandipur",
+      "lon": 84.407021,
+      "lat": 27.938925
+     }
+    },
+    "scenario": {
+     "km": 36.73,
+     "hospital": {
+      "id": "dohs-4541",
+      "type": "Hospital",
+      "district": "Tanahu",
+      "vdc": "Bandipur",
+      "lon": 84.407021,
+      "lat": 27.938925
+     }
+    },
+    "blockagesOnBaselineRoute": 0
+   },
+   {
+    "area": "Manbu Area",
+    "sites": 1524,
+    "lon": 84.83157,
+    "lat": 28.03968,
+    "onNetwork": true,
+    "snapMetres": 1231,
+    "category": "NO_BASELINE_PATH",
+    "baseline": {
+     "km": null,
+     "hospital": null
+    },
+    "scenario": {
+     "km": null,
+     "hospital": null
+    },
+    "blockagesOnBaselineRoute": 0
+   },
+   {
+    "area": "Parkhalchaur",
+    "sites": 473,
+    "lon": 85.45061,
+    "lat": 27.59959,
+    "onNetwork": true,
+    "snapMetres": 233,
+    "category": "SIMILAR",
+    "baseline": {
+     "km": 13.7,
+     "hospital": {
+      "id": "dohs-663",
+      "type": "Hospital",
+      "district": "Bhaktapur",
+      "vdc": "BhaktapurN.P.",
+      "lon": 85.419863,
+      "lat": 27.674483
+     }
+    },
+    "scenario": {
+     "km": 13.7,
+     "hospital": {
+      "id": "dohs-663",
+      "type": "Hospital",
+      "district": "Bhaktapur",
+      "vdc": "BhaktapurN.P.",
+      "lon": 85.419863,
+      "lat": 27.674483
+     }
+    },
+    "blockagesOnBaselineRoute": 0
+   },
+   {
+    "area": "Sankhu",
+    "sites": 300,
+    "lon": 85.46351,
+    "lat": 27.72976,
+    "onNetwork": true,
+    "snapMetres": 127,
+    "category": "SIMILAR",
+    "baseline": {
+     "km": 14.59,
+     "hospital": {
+      "id": "dohs-4693",
+      "type": "Central Hospital",
+      "district": "Kathmandu",
+      "vdc": null,
+      "lon": 85.350387,
+      "lat": 27.705648
+     }
+    },
+    "scenario": {
+     "km": 14.59,
+     "hospital": {
+      "id": "dohs-4693",
+      "type": "Central Hospital",
+      "district": "Kathmandu",
+      "vdc": null,
+      "lon": 85.350387,
+      "lat": 27.705648
+     }
+    },
+    "blockagesOnBaselineRoute": 0
+   },
+   {
+    "area": "Sundar Bazar",
+    "sites": 250,
+    "lon": 84.41902,
+    "lat": 28.14705,
+    "onNetwork": false,
+    "category": null
+   },
+   {
+    "area": "Tuhure Pasal",
+    "sites": 86,
+    "lon": 84.44216,
+    "lat": 28.037,
+    "onNetwork": true,
+    "snapMetres": 1278,
+    "category": "SIMILAR",
+    "baseline": {
+     "km": 18.06,
+     "hospital": {
+      "id": "dohs-4541",
+      "type": "Hospital",
+      "district": "Tanahu",
+      "vdc": "Bandipur",
+      "lon": 84.407021,
+      "lat": 27.938925
+     }
+    },
+    "scenario": {
+     "km": 18.06,
+     "hospital": {
+      "id": "dohs-4541",
+      "type": "Hospital",
+      "district": "Tanahu",
+      "vdc": "Bandipur",
+      "lon": 84.407021,
+      "lat": 27.938925
+     }
+    },
+    "blockagesOnBaselineRoute": 0
+   }
+  ],
+  "areaRouteSummary": {
+   "minimumSites": 20,
+   "areas": 11,
+   "unchanged": 8,
+   "changed": 0,
+   "noBaselinePath": 2,
+   "offNetwork": 1
+  },
+  "exampleRoutes": {
+   "detourDistribution": {
+    "people": 42181,
+    "medianExtraKm": 3.65,
+    "maxExtraKm": 18.17
+   }
+  },
+  "bridgeWhatIf": [
+   {
+    "id": "bridge-0",
+    "lon": 86.43463,
+    "lat": 27.34119,
+    "matched": false,
+    "distanceMetres": null
+   },
+   {
+    "id": "bridge-1",
+    "lon": 85.78274,
+    "lat": 27.44397,
+    "matched": true,
+    "distanceMetres": 1,
+    "roadClass": "primary",
+    "taggedBridge": false,
+    "peopleLonger": 0,
+    "peopleCut": 14476
+   },
+   {
+    "id": "bridge-2",
+    "lon": 85.65188,
+    "lat": 27.93908,
+    "matched": false,
+    "distanceMetres": null
+   },
+   {
+    "id": "bridge-3",
+    "lon": 85.68713,
+    "lat": 27.98667,
+    "matched": false,
+    "distanceMetres": null
+   },
+   {
+    "id": "bridge-4",
+    "lon": 85.71658,
+    "lat": 27.62395,
+    "matched": true,
+    "distanceMetres": 9,
+    "roadClass": "road",
+    "taggedBridge": false,
+    "peopleLonger": 14930,
+    "peopleCut": 0
+   }
+  ],
+  "listAgreement": {
+   "envelope": [
+    83.8,
+    27,
+    86.8,
+    28.8
+   ],
+   "codCompiled": "2010-09-21",
+   "osmInstant": "2015-04-24T00:00:00Z",
+   "codHospitals": 38,
+   "osmHospitals": 343,
+   "codClinicalByTier": {
+    "HOSPITAL": 38,
+    "PRIMARY": 66,
+    "HEALTH_POST": 1348
+   },
+   "osmNearestCodHospital": [
+    {
+     "withinMetres": 500,
+     "count": 41,
+     "share": 12.0
+    },
+    {
+     "withinMetres": 1000,
+     "count": 90,
+     "share": 26.2
+    },
+    {
+     "withinMetres": 2000,
+     "count": 175,
+     "share": 51.0
+    },
+    {
+     "withinMetres": 5000,
+     "count": 287,
+     "share": 83.7
+    }
+   ],
+   "codNearestOsmHospital": [
+    {
+     "withinMetres": 500,
+     "count": 12,
+     "share": 31.6
+    },
+    {
+     "withinMetres": 1000,
+     "count": 13,
+     "share": 34.2
+    },
+    {
+     "withinMetres": 2000,
+     "count": 21,
+     "share": 55.3
+    },
+    {
+     "withinMetres": 5000,
+     "count": 25,
+     "share": 65.8
+    }
+   ],
+   "offNetwork": {
+    "codHospitals": 9,
+    "osmHospitals": 8,
+    "codClinical": 883
+   }
+  },
+  "airfields": {
+   "instant": "2015-04-24T00:00:00Z",
+   "aerodromeCount": 17,
+   "helipadCount": 45,
+   "aerodromes": [
+    {
+     "id": "node/1936298906",
+     "name": "Khanidanda Airport",
+     "lon": 86.77226,
+     "lat": 27.18034
+    },
+    {
+     "id": "node/2319501384",
+     "name": "Jiri Airport",
+     "lon": 86.23066,
+     "lat": 27.62585
+    },
+    {
+     "id": "node/303021935",
+     "name": "Tenzing-Hillary Airport",
+     "lon": 86.73198,
+     "lat": 27.68721
+    },
+    {
+     "id": "way/118505122",
+     "name": "त्रिभुवन अन्तर्राष्ट्रिय विमानस्थल",
+     "lon": 85.35925,
+     "lat": 27.69374
+    },
+    {
+     "id": "way/126708147",
+     "name": "Pokhara Airport",
+     "lon": 83.98116,
+     "lat": 28.2006
+    },
+    {
+     "id": "way/218939781",
+     "name": "Meghauli Airport",
+     "lon": 84.22913,
+     "lat": 27.57744
+    },
+    {
+     "id": "way/229167625",
+     "name": "Ramechhap Airport",
+     "lon": 86.05972,
+     "lat": 27.39294
+    },
+    {
+     "id": "way/235113119",
+     "name": "Simara airport",
+     "lon": 84.98005,
+     "lat": 27.16004
+    },
+    {
+     "id": "way/235805953",
+     "name": "Bharatpur Airport",
+     "lon": 84.42867,
+     "lat": 27.67691
+    },
+    {
+     "id": "way/275166951",
+     "name": "Manang Airport at Humde",
+     "lon": 84.08803,
+     "lat": 28.64112
+    },
+    {
+     "id": "way/291730712",
+     "name": "Gorkha Airport",
+     "lon": 84.46621,
+     "lat": 28.03842
+    },
+    {
+     "id": "way/312895324",
+     "name": "Syangboche Airfield",
+     "lon": 86.71236,
+     "lat": 27.81137
+    },
+    {
+     "id": "way/312966049",
+     "name": "Phaplu Airport",
+     "lon": 86.58518,
+     "lat": 27.51802
+    },
+    {
+     "id": "way/314619565",
+     "name": "Rumjatar Airport",
+     "lon": 86.55104,
+     "lat": 27.30256
+    },
+    {
+     "id": "way/314876719",
+     "name": "Lamidanda Airport",
+     "lon": 86.67246,
+     "lat": 27.25265
+    },
+    {
+     "id": "way/327552972",
+     "name": "Nepal airport",
+     "lon": 84.31097,
+     "lat": 27.63775
+    },
+    {
+     "id": "way/339901309",
+     "name": null,
+     "lon": 83.88799,
+     "lat": 27.41731
+    }
+   ],
+   "helipads": [
+    {
+     "id": "node/1046599248",
+     "name": null,
+     "lon": 84.3675,
+     "lat": 28.48824
+    },
+    {
+     "id": "node/1966017952",
+     "name": null,
+     "lon": 85.29064,
+     "lat": 27.74374
+    },
+    {
+     "id": "node/1979213340",
+     "name": null,
+     "lon": 84.43672,
+     "lat": 27.71031
+    },
+    {
+     "id": "node/2255935724",
+     "name": null,
+     "lon": 84.43193,
+     "lat": 27.99378
+    },
+    {
+     "id": "node/2263128846",
+     "name": null,
+     "lon": 83.96384,
+     "lat": 28.01254
+    },
+    {
+     "id": "node/2272931262",
+     "name": null,
+     "lon": 84.48634,
+     "lat": 27.63687
+    },
+    {
+     "id": "node/2297964899",
+     "name": null,
+     "lon": 83.97651,
+     "lat": 28.19745
+    },
+    {
+     "id": "node/2315887958",
+     "name": "Namche Bazar Helipad",
+     "lon": 86.70628,
+     "lat": 27.80352
+    },
+    {
+     "id": "node/2315910483",
+     "name": null,
+     "lon": 84.88079,
+     "lat": 27.01596
+    },
+    {
+     "id": "node/2316139307",
+     "name": null,
+     "lon": 84.85273,
+     "lat": 27.02464
+    },
+    {
+     "id": "node/2416912063",
+     "name": null,
+     "lon": 85.04081,
+     "lat": 27.45971
+    },
+    {
+     "id": "node/2419986776",
+     "name": null,
+     "lon": 85.13496,
+     "lat": 27.53982
+    },
+    {
+     "id": "node/2425657468",
+     "name": null,
+     "lon": 84.89401,
+     "lat": 27.46895
+    },
+    {
+     "id": "node/2437098282",
+     "name": null,
+     "lon": 85.59296,
+     "lat": 27.06301
+    },
+    {
+     "id": "node/2560776061",
+     "name": null,
+     "lon": 85.56807,
+     "lat": 28.21152
+    },
+    {
+     "id": "node/3188798590",
+     "name": null,
+     "lon": 86.58428,
+     "lat": 27.51715
+    },
+    {
+     "id": "node/3204216965",
+     "name": null,
+     "lon": 85.13554,
+     "lat": 27.64669
+    },
+    {
+     "id": "node/3234842092",
+     "name": null,
+     "lon": 86.11041,
+     "lat": 27.48276
+    },
+    {
+     "id": "node/3234842390",
+     "name": null,
+     "lon": 86.10728,
+     "lat": 27.48683
+    },
+    {
+     "id": "node/3238640703",
+     "name": null,
+     "lon": 86.06077,
+     "lat": 27.38129
+    },
+    {
+     "id": "node/3448171227",
+     "name": null,
+     "lon": 84.72783,
+     "lat": 27.57507
+    },
+    {
+     "id": "way/155195639",
+     "name": null,
+     "lon": 86.73054,
+     "lat": 27.68767
+    },
+    {
+     "id": "way/184884802",
+     "name": null,
+     "lon": 85.32175,
+     "lat": 27.71651
+    },
+    {
+     "id": "way/184884803",
+     "name": null,
+     "lon": 85.32195,
+     "lat": 27.71695
+    },
+    {
+     "id": "way/185408109",
+     "name": null,
+     "lon": 85.36226,
+     "lat": 27.69766
+    },
+    {
+     "id": "way/188452510",
+     "name": null,
+     "lon": 84.41176,
+     "lat": 27.72651
+    },
+    {
+     "id": "way/189326442",
+     "name": null,
+     "lon": 85.32973,
+     "lat": 27.72654
+    },
+    {
+     "id": "way/222136598",
+     "name": null,
+     "lon": 85.29818,
+     "lat": 27.68446
+    },
+    {
+     "id": "way/228710145",
+     "name": "Proposed Helipad",
+     "lon": 85.63166,
+     "lat": 27.6531
+    },
+    {
+     "id": "way/228710272",
+     "name": "Existing Helipad 15m dia",
+     "lon": 85.63164,
+     "lat": 27.65554
+    },
+    {
+     "id": "way/229364026",
+     "name": null,
+     "lon": 85.25213,
+     "lat": 27.68944
+    },
+    {
+     "id": "way/249485807",
+     "name": null,
+     "lon": 85.50304,
+     "lat": 28.21554
+    },
+    {
+     "id": "way/265006463",
+     "name": null,
+     "lon": 85.29459,
+     "lat": 28.11147
+    },
+    {
+     "id": "way/277795957",
+     "name": null,
+     "lon": 85.46044,
+     "lat": 28.20053
+    },
+    {
+     "id": "way/278988770",
+     "name": null,
+     "lon": 85.34207,
+     "lat": 27.78824
+    },
+    {
+     "id": "way/291296342",
+     "name": null,
+     "lon": 84.62805,
+     "lat": 28.00451
+    },
+    {
+     "id": "way/298464454",
+     "name": null,
+     "lon": 85.13319,
+     "lat": 27.88704
+    },
+    {
+     "id": "way/299232293",
+     "name": null,
+     "lon": 84.56486,
+     "lat": 27.68483
+    },
+    {
+     "id": "way/299287081",
+     "name": null,
+     "lon": 86.71141,
+     "lat": 27.73572
+    },
+    {
+     "id": "way/300465732",
+     "name": null,
+     "lon": 86.17014,
+     "lat": 27.55024
+    },
+    {
+     "id": "way/303116446",
+     "name": null,
+     "lon": 84.62241,
+     "lat": 27.99939
+    },
+    {
+     "id": "way/312966029",
+     "name": null,
+     "lon": 86.5875,
+     "lat": 27.50485
+    },
+    {
+     "id": "way/314363677",
+     "name": null,
+     "lon": 85.13805,
+     "lat": 27.65067
+    },
+    {
+     "id": "way/314363678",
+     "name": null,
+     "lon": 85.13554,
+     "lat": 27.64668
+    },
+    {
+     "id": "way/326872248",
+     "name": null,
+     "lon": 85.28893,
+     "lat": 27.67115
+    }
+   ]
+  },
+  "dataGaps": [
+   {
+    "gap": "Road speeds and surface condition for April 2015",
+    "consequence": "Distances only; no travel time, isochrone or response time.",
+    "couldBeFilledBy": "A contemporaneous Department of Roads inventory; not found in open form."
+   },
+   {
+    "gap": "Hospital capacity: beds, theatres, staff, damage to the hospital itself",
+    "consequence": "A nearer hospital is not a better one. Nothing here ranks hospitals.",
+    "couldBeFilledBy": "The 2015 Health Cluster facility-status reporting; not published as open data."
+   },
+   {
+    "gap": "A facility list current in April 2015",
+    "consequence": "The 2010 government list may include closed facilities and miss new ones; OpenStreetMap is run alongside it to show the difference.",
+    "couldBeFilledBy": "The DoHS Health Facility Registry for 2015; not openly downloadable."
+   },
+   {
+    "gap": "Air access: helicopter tasking and landing sites in use",
+    "consequence": "Road distance understates access where helicopters were the actual route.",
+    "couldBeFilledBy": "Logistics Cluster helicopter flight logs; not published as open data."
+   },
+   {
+    "gap": "When each blockage cleared",
+    "consequence": "The damaged network is one snapshot with every blockage present.",
+    "couldBeFilledBy": "Logistics Cluster access constraint updates; not machine-readable."
+   }
+  ]
+ }
+}

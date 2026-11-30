@@ -13,9 +13,10 @@ line-for-line Python copy that gives the same answers.
     k_shortest_paths(graph, a, b, k)  Yen's algorithm: the k best loop-free routes
     betweenness(graph)                Brandes: how often a junction lies on shortest paths
 
-The same results come from networkx (nx.connected_components, nx.dijkstra_path_length,
-nx.shortest_simple_paths, nx.betweenness_centrality); see the check in
-layer6_road_network/road_network.py.
+A standard library agrees: layer6_road_network/road_network.py checks the component
+count against networkx (nx.number_connected_components) and
+layer7_relief_supply_chain/relief_routes.py checks every route distance against
+nx.dijkstra_path_length.
 """
 
 import heapq

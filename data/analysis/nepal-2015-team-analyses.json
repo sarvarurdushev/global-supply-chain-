@@ -1,0 +1,1647 @@
+{
+ "schemaVersion": 1,
+ "artefact": "team-analyses",
+ "generatedAt": "2026-11-30",
+ "dataClass": "DERIVED",
+ "statement": "The four teammates' analyses, re-run as documented Python in professor_code/, and the result of checking every app analysis against an independent Python re-implementation.",
+ "team": {
+  "shakhriyor": {
+   "name": "Shakhriyor",
+   "role": "Damage data preparation"
+  },
+  "sardorbek": {
+   "name": "Madaminov Sardorbek",
+   "role": "Sources, geographic checks, independent audit, pixel exposure"
+  },
+  "aziz": {
+   "name": "Ismailov Aziz",
+   "role": "Hypothesis H1: shaking vs damage"
+  },
+  "azizbek": {
+   "name": "Mirzabdullaev Azizbek",
+   "role": "Machine learning: damage classifier"
+  }
+ },
+ "verification": {
+  "checks": [
+   {
+    "check": "layer1 earthquake sequence",
+    "status": "PASS",
+    "valuesCompared": 1074,
+    "valuesDiffering": 0,
+    "pythonScript": "layer1_earthquake/earthquake_analysis.py",
+    "appFile": "data/analysis/nepal-2015-seismic-analysis.json"
+   },
+   {
+    "check": "layer2 exposure (contours)",
+    "status": "PASS",
+    "valuesCompared": 1816,
+    "valuesDiffering": 0,
+    "pythonScript": "layer2_population_exposure/exposure_contours.py",
+    "appFile": "data/analysis/nepal-2015-population-exposure.json"
+   },
+   {
+    "check": "layer2 OCHA comparison",
+    "status": "PASS",
+    "valuesCompared": 623,
+    "valuesDiffering": 0,
+    "pythonScript": "layer2_population_exposure/exposure_contours.py",
+    "appFile": "data/analysis/nepal-2015-population-exposure.json"
+   },
+   {
+    "check": "layer3 satellite damage",
+    "status": "PASS",
+    "valuesCompared": 2996,
+    "valuesDiffering": 0,
+    "pythonScript": "layer3_satellite_damage/satellite_damage.py",
+    "appFile": "data/analysis/nepal-2015-damage-analysis.json"
+   },
+   {
+    "check": "layer3 damage near people",
+    "status": "PASS",
+    "valuesCompared": 399,
+    "valuesDiffering": 0,
+    "pythonScript": "layer3_satellite_damage/damage_and_population.py",
+    "appFile": "data/analysis/nepal-2015-damage-population.json"
+   },
+   {
+    "check": "layer4 damage mix by contour",
+    "status": "PASS",
+    "valuesCompared": 97,
+    "valuesDiffering": 0,
+    "pythonScript": "layer4_shaking_vs_damage/damage_by_intensity.py",
+    "appFile": "data/analysis/nepal-2015-damage-analysis.json"
+   },
+   {
+    "check": "layer6 road network",
+    "status": "PASS",
+    "valuesCompared": 925,
+    "valuesDiffering": 0,
+    "pythonScript": "layer6_road_network/road_network.py",
+    "appFile": "data/analysis/nepal-2015-infrastructure-analysis.json"
+   },
+   {
+    "check": "layer7 relief routes",
+    "status": "PASS",
+    "valuesCompared": 512,
+    "valuesDiffering": 0,
+    "pythonScript": "layer7_relief_supply_chain/relief_routes.py",
+    "appFile": "data/analysis/nepal-2015-infrastructure-analysis.json"
+   },
+   {
+    "check": "layer8 health access",
+    "status": "PASS",
+    "valuesCompared": 1484,
+    "valuesDiffering": 0,
+    "pythonScript": "layer8_health_access/health_access.py",
+    "appFile": "data/analysis/nepal-2015-health-access.json"
+   }
+  ],
+  "checksPassing": 9,
+  "checksTotal": 9,
+  "valuesCompared": 9926,
+  "valuesDiffering": 0,
+  "presentationFactsMatching": 104,
+  "presentationFactsTotal": 110,
+  "bugsFound": [
+   {
+    "where": "pipelines/analyse/damage.mjs, Copernicus dose-response",
+    "what": "The chi-square test read band.graded after the rows had been renamed to structuresGraded, so the table held NaN and the test reported chi-square 0 and p = 1.",
+    "foundBy": "professor_code/layer3_satellite_damage/satellite_damage.py",
+    "fixed": "The pipeline now reads structuresGraded; chi-square 797.4, p about 7e-174. No scene displayed the old value."
+   }
+  ]
+ },
+ "findings": [
+  {
+   "layer": 0,
+   "name": "Data & quality",
+   "finding": "4,583 UNOSAT sites read, 4,488 kept after excluding 'Possible Damage'; the independent audit ran 36 checks with 0 failures."
+  },
+  {
+   "layer": 1,
+   "name": "Earthquake",
+   "finding": "M7.8 main shock at 8.22 km depth; 316 events in the catalogue; Gutenberg-Richter b = 0.799."
+  },
+  {
+   "layer": 2,
+   "name": "Population exposure",
+   "finding": "13,835,518 people inside the MMI VI contour and 7,453,534 inside MMI VII (app method); the team's pixel method gives 5,838,922 at MMI VII on the 2017 grid."
+  },
+  {
+   "layer": 3,
+   "name": "Satellite damage",
+   "finding": "4,583 UNOSAT sites reproduced exactly; damage is far more concentrated than people (Gini 0.99 vs 0.84)."
+  },
+  {
+   "layer": 4,
+   "name": "Shaking vs damage",
+   "finding": "Destroyed share differs by band (chi-square 255, V 0.17); at cell level Spearman rho = 0.30: H1 partially supported."
+  },
+  {
+   "layer": 5,
+   "name": "Machine learning",
+   "finding": "A depth-7 decision tree on PGA/PGV/MMI reaches Macro-F1 0.402 vs 0.244 for the baseline; shaking alone cannot separate the damage classes."
+  },
+  {
+   "layer": 6,
+   "name": "Road network",
+   "finding": "Only 21 of 184 blockages sit on the 2015 strategic network; 70 have no mapped road within 600 m."
+  },
+  {
+   "layer": 7,
+   "name": "Relief supply chain",
+   "finding": "From Kathmandu to 14 districts: 8 unchanged, 1 detour (+9.16 km), 0 severed, 5 with no route on the 2015 map."
+  },
+  {
+   "layer": 8,
+   "name": "Health access",
+   "finding": "85,783 road-connected people lost every road route to a hospital; median distance stays 7.45 km; Pareto front: Chitawan, Dhading, Gorkha, Kathmandu, Nuwakot, Sindhuli, Sindhupalchok."
+  }
+ ],
+ "dataPreparation": {
+  "author": "shakhriyor",
+  "script": "professor_code/layer0_data_quality/clean_damage_sites.py",
+  "originalSites": 4583,
+  "excludedPossible": 95,
+  "cleanSites": 4488,
+  "byClass": {
+   "Destroyed": 2084,
+   "Severe Damage": 1347,
+   "Moderate Damage": 1057
+  },
+  "gridPoints": 79765,
+  "cells": 71,
+  "matchDistanceKm": {
+   "min": 0.027,
+   "mean": 1.167,
+   "max": 2.437
+  },
+  "sitesPerCell": {
+   "median": 18.0,
+   "max": 452
+  },
+  "shakemap": {
+   "event_id": "20150425061125",
+   "version": "5",
+   "processed": "2017-03-21T20:20:02Z",
+   "nlon": 301,
+   "nlat": 265
+  }
+ },
+ "audit": {
+  "author": "sardorbek",
+  "script": "professor_code/layer0_data_quality/audit_damage_sites.py",
+  "checks": 36,
+  "pass": 28,
+  "info": 8,
+  "fail": 0,
+  "verdict": "PASS",
+  "checkList": [
+   {
+    "check_id": 1,
+    "part": "A. damage",
+    "check": "rows traced to UNOSAT_Damage_Sites.shp (same coordinates and same label)",
+    "status": "PASS"
+   },
+   {
+    "check_id": 2,
+    "part": "A. damage",
+    "check": "original count: Destroyed",
+    "status": "PASS"
+   },
+   {
+    "check_id": 3,
+    "part": "A. damage",
+    "check": "original count: Severe Damage",
+    "status": "PASS"
+   },
+   {
+    "check_id": 4,
+    "part": "A. damage",
+    "check": "original count: Moderate Damage",
+    "status": "PASS"
+   },
+   {
+    "check_id": 5,
+    "part": "A. damage",
+    "check": "original count: Possible Damage",
+    "status": "PASS"
+   },
+   {
+    "check_id": 6,
+    "part": "A. damage",
+    "check": "original total",
+    "status": "PASS"
+   },
+   {
+    "check_id": 7,
+    "part": "A. damage",
+    "check": "Possible Damage excluded from the primary dataset",
+    "status": "PASS"
+   },
+   {
+    "check_id": 8,
+    "part": "A. damage",
+    "check": "retained observations",
+    "status": "PASS"
+   },
+   {
+    "check_id": 9,
+    "part": "A. damage",
+    "check": "retained count equals original: Destroyed",
+    "status": "PASS"
+   },
+   {
+    "check_id": 10,
+    "part": "A. damage",
+    "check": "retained count equals original: Severe Damage",
+    "status": "PASS"
+   },
+   {
+    "check_id": 11,
+    "part": "A. damage",
+    "check": "retained count equals original: Moderate Damage",
+    "status": "PASS"
+   },
+   {
+    "check_id": 12,
+    "part": "A. damage",
+    "check": "missing values (all columns)",
+    "status": "PASS"
+   },
+   {
+    "check_id": 13,
+    "part": "A. damage",
+    "check": "unexpected damage labels",
+    "status": "PASS"
+   },
+   {
+    "check_id": 14,
+    "part": "A. damage",
+    "check": "duplicate site_id values",
+    "status": "PASS"
+   },
+   {
+    "check_id": 15,
+    "part": "A. damage",
+    "check": "duplicate coordinates",
+    "status": "PASS"
+   },
+   {
+    "check_id": 16,
+    "part": "A. damage",
+    "check": "original SiteID field usable as an identifier?",
+    "status": "INFO"
+   },
+   {
+    "check_id": 17,
+    "part": "A. damage",
+    "check": "coordinates inside the original UNOSAT extent",
+    "status": "PASS"
+   },
+   {
+    "check_id": 18,
+    "part": "A. damage",
+    "check": "sites inside Nepal's district polygons",
+    "status": "PASS"
+   },
+   {
+    "check_id": 19,
+    "part": "A. damage",
+    "check": "districts covered by the damage sites",
+    "status": "INFO"
+   },
+   {
+    "check_id": 20,
+    "part": "A. damage",
+    "check": "field validation status (original file)",
+    "status": "INFO"
+   },
+   {
+    "check_id": 21,
+    "part": "A. damage",
+    "check": "analyst confidence (original file)",
+    "status": "INFO"
+   },
+   {
+    "check_id": 22,
+    "part": "A. damage",
+    "check": "satellite image dates (original file)",
+    "status": "INFO"
+   },
+   {
+    "check_id": 23,
+    "part": "B. shaking",
+    "check": "grid.xml is the USGS ShakeMap for event 20150425061125",
+    "status": "PASS"
+   },
+   {
+    "check_id": 24,
+    "part": "B. shaking",
+    "check": "shaking_cell_id equals my independent nearest grid point",
+    "status": "PASS"
+   },
+   {
+    "check_id": 25,
+    "part": "B. shaking",
+    "check": "MMI equals the USGS value at the nearest grid point",
+    "status": "PASS"
+   },
+   {
+    "check_id": 26,
+    "part": "B. shaking",
+    "check": "PGA equals the USGS value at the nearest grid point",
+    "status": "PASS"
+   },
+   {
+    "check_id": 27,
+    "part": "B. shaking",
+    "check": "PGV equals the USGS value at the nearest grid point",
+    "status": "PASS"
+   },
+   {
+    "check_id": 28,
+    "part": "B. shaking",
+    "check": "PGA / PGV units",
+    "status": "PASS"
+   },
+   {
+    "check_id": 29,
+    "part": "B. shaking",
+    "check": "missing shaking values",
+    "status": "PASS"
+   },
+   {
+    "check_id": 30,
+    "part": "B. shaking",
+    "check": "match distance min / mean / max (km)",
+    "status": "INFO"
+   },
+   {
+    "check_id": 31,
+    "part": "B. shaking",
+    "check": "his distances equal my recomputed distances",
+    "status": "PASS"
+   },
+   {
+    "check_id": 32,
+    "part": "B. shaking",
+    "check": "unusually distant matches (> half cell diagonal)",
+    "status": "PASS"
+   },
+   {
+    "check_id": 33,
+    "part": "B. shaking",
+    "check": "sites outside the ShakeMap coverage",
+    "status": "PASS"
+   },
+   {
+    "check_id": 34,
+    "part": "B. shaking",
+    "check": "unique shaking_cell_id values",
+    "status": "INFO"
+   },
+   {
+    "check_id": 35,
+    "part": "B. shaking",
+    "check": "MMI range at damage sites",
+    "status": "INFO"
+   },
+   {
+    "check_id": 36,
+    "part": "B. shaking",
+    "check": "visual inspection of a random sample of 40 matches",
+    "status": "PASS"
+   }
+  ],
+  "sitesByDistrict": {
+   "Gorkha": 1798,
+   "Dhading": 926,
+   "Bhaktapur": 458,
+   "Kavrepalanchok": 420,
+   "Lamjung": 420,
+   "Kathmandu": 300,
+   "Tanahu": 93,
+   "Lalitpur": 73
+  },
+  "districtsCovered": 8
+ },
+ "sources": {
+  "author": "sardorbek",
+  "script": "professor_code/layer0_data_quality/data_sources_and_checks.py",
+  "count": 16,
+  "table": [
+   {
+    "dataset": "Nepal Subnational Administrative Boundaries (COD-AB), ADM2",
+    "publisher": "UN OCHA Field Information Services Section",
+    "licence": "CC BY-IGO 3.0",
+    "redistribution": "SHARE_ALIKE"
+   },
+   {
+    "dataset": "Copernicus EMS EMSR125 grading points, Nepal earthquake 2015",
+    "publisher": "Copernicus Emergency Management Service, distributed in the UNOSAT package",
+    "licence": "CC BY-NC-SA 3.0 (HDX license_other for this dataset)",
+    "redistribution": "NON_COMMERCIAL"
+   },
+   {
+    "dataset": "Nepal health facilities (npl_hltfac_DoH_WHO_wgs84)",
+    "publisher": "Department of Health Services (Government of Nepal) and WHO, with the Survey Department of Nepal; distributed by OCHA Nepal as a Common Operational Dataset on HDX",
+    "licence": "HumanitarianResponse.info legacy Terms of Use, as carried by HDX for datasets migrated from the COD registry: download and copying for non-commercial use without any right to resell; compilations and derivative works must credit the source",
+    "redistribution": "NON_COMMERCIAL"
+   },
+   {
+    "dataset": "NGA observed infrastructure damage, Nepal earthquake 2015",
+    "publisher": "U.S. National Geospatial-Intelligence Agency, distributed in the UNOSAT package",
+    "licence": "CC BY-NC-SA 3.0 (HDX license_other for this dataset)",
+    "redistribution": "NON_COMMERCIAL"
+   },
+   {
+    "dataset": "Estimated Population Exposed to Nepal Earthquake shaking",
+    "publisher": "UN OCHA, Needs Assessment and Analysis Section",
+    "licence": "CC BY-IGO 3.0",
+    "redistribution": "SHARE_ALIKE"
+   },
+   {
+    "dataset": "OpenStreetMap health facilities, airfields and motorable roads, central Nepal, as at 2015-04-24",
+    "publisher": "OpenStreetMap contributors, served by the Overpass API",
+    "licence": "Open Database License (ODbL) 1.0",
+    "redistribution": "SHARE_ALIKE"
+   },
+   {
+    "dataset": "OpenStreetMap roads of every class beneath the observed blockages, as at 2015-04-24",
+    "publisher": "OpenStreetMap contributors, served by the Overpass API",
+    "licence": "Open Database License (ODbL) 1.0",
+    "redistribution": "SHARE_ALIKE"
+   },
+   {
+    "dataset": "OpenStreetMap strategic road network, Nepal study area, as at 2015-04-24",
+    "publisher": "OpenStreetMap contributors, served by the Overpass API",
+    "licence": "Open Database License (ODbL) 1.0",
+    "redistribution": "SHARE_ALIKE"
+   },
+   {
+    "dataset": "UNOSAT satellite-detected damage sites, Nepal earthquake 2015",
+    "publisher": "UNITAR/UNOSAT (package), with Copernicus EMS and NGA products inside it",
+    "licence": "CC BY-NC-SA 3.0 (HDX license_other for this dataset)",
+    "redistribution": "NON_COMMERCIAL"
+   },
+   {
+    "dataset": "USGS FDSN event query — Nepal 2015 sequence",
+    "publisher": "U.S. Geological Survey, Earthquake Hazards Program",
+    "licence": "US Government public domain (17 U.S.C. §105)",
+    "redistribution": "OPEN"
+   },
+   {
+    "dataset": "USGS ShakeMap MMI contours, Gorkha earthquake 2015",
+    "publisher": "U.S. Geological Survey",
+    "licence": "US Government public domain (17 U.S.C. §105)",
+    "redistribution": "OPEN"
+   },
+   {
+    "dataset": "WorldPop Global Project Population Data, Nepal 2015, UN-adjusted",
+    "publisher": "WorldPop, University of Southampton",
+    "licence": "CC BY 4.0",
+    "redistribution": "SHARE_ALIKE"
+   },
+   {
+    "dataset": "UNOSAT / Copernicus EMS / NGA damage package (29 map layers) - the original damage sites",
+    "publisher": "see URL",
+    "licence": "CC BY-NC-SA 3.0 (UNITAR/UNOSAT; Copernicus EMS EMSR125; U.S. NGA)",
+    "redistribution": "downloaded on demand, not committed"
+   },
+   {
+    "dataset": "USGS ShakeMap Atlas v5 grid (2017), 0.033 deg - the grid the team's analyses use",
+    "publisher": "see URL",
+    "licence": "US Government public domain",
+    "redistribution": "downloaded on demand, not committed"
+   },
+   {
+    "dataset": "USGS ShakeMap 4.0 atlas grid (2020), 0.0167 deg - the model behind the app's contours",
+    "publisher": "see URL",
+    "licence": "US Government public domain",
+    "redistribution": "downloaded on demand, not committed"
+   },
+   {
+    "dataset": "WorldPop 2015 people per ~100 m cell, UN-adjusted - Sardorbek's exposure method",
+    "publisher": "see URL",
+    "licence": "CC BY 4.0 (WorldPop, www.worldpop.org)",
+    "redistribution": "downloaded on demand, not committed"
+   }
+  ]
+ },
+ "exposureTwoWays": {
+  "author": "sardorbek",
+  "script": "professor_code/layer2_population_exposure/compare_methods.py",
+  "pixelMethod2017": {
+   "byBand": {
+    "below6": 14254967,
+    "6_7": 6755392,
+    "7_8": 5399990,
+    "8plus": 438932,
+    "no_shaking_data": 115955
+   },
+   "mmi6plus": 12594314,
+   "mmi7plus": 5838922,
+   "mmi8plus": 438932,
+   "noShakingData": {
+    "people": 115955,
+    "districts": [
+     "Dadeldhura",
+     "Kanchanpur"
+    ]
+   }
+  },
+  "rows": [
+   {
+    "row": "A",
+    "shakemap": "2017 grid",
+    "population": "100 m",
+    "lookup": "nearest grid point",
+    "mmi6plus": 12594314,
+    "mmi7plus": 5838922,
+    "mmi8plus": 438932
+   },
+   {
+    "row": "B",
+    "shakemap": "2017 grid",
+    "population": "1 km",
+    "lookup": "nearest grid point",
+    "mmi6plus": 12621249,
+    "mmi7plus": 5836504,
+    "mmi8plus": 441345
+   },
+   {
+    "row": "C",
+    "shakemap": "2020 grid",
+    "population": "100 m",
+    "lookup": "nearest grid point",
+    "mmi6plus": 14085169,
+    "mmi7plus": 7657978,
+    "mmi8plus": 400295
+   },
+   {
+    "row": "D",
+    "shakemap": "2020 grid",
+    "population": "1 km",
+    "lookup": "nearest grid point",
+    "mmi6plus": 14104705,
+    "mmi7plus": 7691984,
+    "mmi8plus": 402585
+   },
+   {
+    "row": "E",
+    "shakemap": "2020 contours",
+    "population": "1 km",
+    "lookup": "inside the contour line",
+    "mmi6plus": 13835518,
+    "mmi7plus": 7453534,
+    "mmi8plus": 235116
+   }
+  ],
+  "effectsMmi7": {
+   "version (C - A, 100 m)": 1819056,
+   "version (D - B, 1 km)": 1855480,
+   "resolution (B - A, 2017)": -2418,
+   "resolution (D - C, 2020)": 34006,
+   "contour vs grid (E - D)": -238450,
+   "total (E - A)": 1614612
+  },
+  "biggestEffect": "version (D - B, 1 km)"
+ },
+ "h1": {
+  "author": "aziz",
+  "script": "professor_code/layer4_shaking_vs_damage/h1_cell_level.py",
+  "hypothesis": "Stronger shaking is associated with more severe mapped damage in surveyed locations",
+  "verdict": "partially supported",
+  "buildings": 4488,
+  "cells": 71,
+  "bands": [
+   {
+    "band": "6.5-7.0",
+    "moderate": 29.3,
+    "severe": 42.2,
+    "destroyed": 28.4,
+    "buildings": 116,
+    "cells": 6
+   },
+   {
+    "band": "7.0-7.5",
+    "moderate": 26.6,
+    "severe": 36.5,
+    "destroyed": 36.9,
+    "buildings": 1470,
+    "cells": 20
+   },
+   {
+    "band": "7.5-8.0",
+    "moderate": 35.0,
+    "severe": 27.0,
+    "destroyed": 37.9,
+    "buildings": 488,
+    "cells": 26
+   },
+   {
+    "band": "8.0-8.5",
+    "moderate": 22.5,
+    "severe": 26.7,
+    "destroyed": 50.7,
+    "buildings": 1616,
+    "cells": 15
+   },
+   {
+    "band": "8.5-9.0",
+    "moderate": 12.2,
+    "severe": 24.8,
+    "destroyed": 63.0,
+    "buildings": 798,
+    "cells": 4
+   }
+  ],
+  "chiSquare": {
+   "statistic": 218.1,
+   "p": 9.5e-43,
+   "cramersV": 0.156,
+   "trusted": false,
+   "why": "buildings in one cell share the same shaking values, so they are not independent"
+  },
+  "cellLevel": [
+   {
+    "cells": "all cells",
+    "n_cells": 71,
+    "measure": "MMI",
+    "rho": 0.296,
+    "p": 0.0123
+   },
+   {
+    "cells": "all cells",
+    "n_cells": 71,
+    "measure": "PGA",
+    "rho": 0.382,
+    "p": 0.001
+   },
+   {
+    "cells": "all cells",
+    "n_cells": 71,
+    "measure": "PGV",
+    "rho": 0.277,
+    "p": 0.0195
+   },
+   {
+    "cells": "10+ buildings",
+    "n_cells": 47,
+    "measure": "MMI",
+    "rho": 0.382,
+    "p": 0.008
+   },
+   {
+    "cells": "10+ buildings",
+    "n_cells": 47,
+    "measure": "PGA",
+    "rho": 0.428,
+    "p": 0.0027
+   },
+   {
+    "cells": "10+ buildings",
+    "n_cells": 47,
+    "measure": "PGV",
+    "rho": 0.398,
+    "p": 0.0056
+   }
+  ],
+  "thirds": [
+   {
+    "group": "weakest third",
+    "cells": 24,
+    "buildings": 1556,
+    "mmiFrom": 6.76,
+    "mmiTo": 7.45,
+    "medianDestroyed": 30.0
+   },
+   {
+    "group": "middle third",
+    "cells": 24,
+    "buildings": 428,
+    "mmiFrom": 7.48,
+    "mmiTo": 7.72,
+    "medianDestroyed": 40.0
+   },
+   {
+    "group": "strongest third",
+    "cells": 23,
+    "buildings": 2504,
+    "mmiFrom": 7.74,
+    "mmiTo": 8.58,
+    "medianDestroyed": 50.0
+   }
+  ],
+  "cellSizes": {
+   "median": 18.0,
+   "max": 452,
+   "biggestCell": "cell_31461",
+   "biggestShare": 10.1,
+   "fiveBiggestShare": 35.8,
+   "singletons": 4
+  },
+  "robustness": {
+   "all": {
+    "buildings": 4488,
+    "cells": 71,
+    "cramersV": 0.156,
+    "rho": 0.296,
+    "p": 0.0123
+   },
+   "withoutBiggest": {
+    "buildings": 4036,
+    "cells": 70,
+    "cramersV": 0.147,
+    "rho": 0.291,
+    "p": 0.0145
+   },
+   "biggestCell": "cell_31461"
+  },
+  "mixed": {
+   "mixedCells": 63,
+   "cells": 71,
+   "mixedBuildings": 4472,
+   "mixedShare": 99.6,
+   "allThreeCells": 52,
+   "allThreeBuildings": 4387
+  },
+  "coverageGap": {
+   "unsurveyedTop10": 4,
+   "peopleAtMmi8InUnsurveyed": 269327,
+   "unsurveyedNames": [
+    "Chitawan",
+    "Sindhupalchok",
+    "Nuwakot",
+    "Makwanpur"
+   ]
+  },
+  "cellPoints": [
+   {
+    "mmi": 7.51,
+    "pctDestroyed": 100.0,
+    "n": 1
+   },
+   {
+    "mmi": 8.22,
+    "pctDestroyed": 20.0,
+    "n": 15
+   },
+   {
+    "mmi": 6.97,
+    "pctDestroyed": 40.0,
+    "n": 5
+   },
+   {
+    "mmi": 6.76,
+    "pctDestroyed": 40.0,
+    "n": 10
+   },
+   {
+    "mmi": 6.86,
+    "pctDestroyed": 10.9,
+    "n": 64
+   },
+   {
+    "mmi": 7.08,
+    "pctDestroyed": 0.0,
+    "n": 9
+   },
+   {
+    "mmi": 7.45,
+    "pctDestroyed": 22.2,
+    "n": 36
+   },
+   {
+    "mmi": 8.1,
+    "pctDestroyed": 22.3,
+    "n": 94
+   },
+   {
+    "mmi": 8.34,
+    "pctDestroyed": 51.7,
+    "n": 147
+   },
+   {
+    "mmi": 8.35,
+    "pctDestroyed": 66.5,
+    "n": 155
+   },
+   {
+    "mmi": 8.58,
+    "pctDestroyed": 77.4,
+    "n": 399
+   },
+   {
+    "mmi": 7.34,
+    "pctDestroyed": 20.0,
+    "n": 110
+   },
+   {
+    "mmi": 7.16,
+    "pctDestroyed": 19.1,
+    "n": 47
+   },
+   {
+    "mmi": 7.27,
+    "pctDestroyed": 40.0,
+    "n": 5
+   },
+   {
+    "mmi": 7.27,
+    "pctDestroyed": 0.0,
+    "n": 3
+   },
+   {
+    "mmi": 7.44,
+    "pctDestroyed": 0.0,
+    "n": 2
+   },
+   {
+    "mmi": 8.29,
+    "pctDestroyed": 52.4,
+    "n": 42
+   },
+   {
+    "mmi": 8.35,
+    "pctDestroyed": 67.5,
+    "n": 40
+   },
+   {
+    "mmi": 8.47,
+    "pctDestroyed": 44.4,
+    "n": 133
+   },
+   {
+    "mmi": 8.57,
+    "pctDestroyed": 54.1,
+    "n": 61
+   },
+   {
+    "mmi": 7.38,
+    "pctDestroyed": 33.3,
+    "n": 3
+   },
+   {
+    "mmi": 7.35,
+    "pctDestroyed": 10.7,
+    "n": 75
+   },
+   {
+    "mmi": 7.72,
+    "pctDestroyed": 15.5,
+    "n": 58
+   },
+   {
+    "mmi": 7.51,
+    "pctDestroyed": 11.1,
+    "n": 27
+   },
+   {
+    "mmi": 8.21,
+    "pctDestroyed": 37.5,
+    "n": 8
+   },
+   {
+    "mmi": 8.51,
+    "pctDestroyed": 41.3,
+    "n": 218
+   },
+   {
+    "mmi": 7.11,
+    "pctDestroyed": 36.4,
+    "n": 22
+   },
+   {
+    "mmi": 7.5,
+    "pctDestroyed": 35.7,
+    "n": 14
+   },
+   {
+    "mmi": 7.48,
+    "pctDestroyed": 25.0,
+    "n": 16
+   },
+   {
+    "mmi": 7.7,
+    "pctDestroyed": 0.0,
+    "n": 19
+   },
+   {
+    "mmi": 7.55,
+    "pctDestroyed": 15.6,
+    "n": 77
+   },
+   {
+    "mmi": 8.18,
+    "pctDestroyed": 44.9,
+    "n": 49
+   },
+   {
+    "mmi": 8.47,
+    "pctDestroyed": 45.9,
+    "n": 170
+   },
+   {
+    "mmi": 7.54,
+    "pctDestroyed": 40.0,
+    "n": 25
+   },
+   {
+    "mmi": 7.72,
+    "pctDestroyed": 50.0,
+    "n": 22
+   },
+   {
+    "mmi": 7.85,
+    "pctDestroyed": 33.3,
+    "n": 6
+   },
+   {
+    "mmi": 7.69,
+    "pctDestroyed": 20.0,
+    "n": 5
+   },
+   {
+    "mmi": 7.68,
+    "pctDestroyed": 100.0,
+    "n": 1
+   },
+   {
+    "mmi": 7.68,
+    "pctDestroyed": 75.0,
+    "n": 8
+   },
+   {
+    "mmi": 8.14,
+    "pctDestroyed": 34.1,
+    "n": 173
+   },
+   {
+    "mmi": 8.39,
+    "pctDestroyed": 57.5,
+    "n": 228
+   },
+   {
+    "mmi": 8.58,
+    "pctDestroyed": 59.2,
+    "n": 120
+   },
+   {
+    "mmi": 7.55,
+    "pctDestroyed": 40.0,
+    "n": 5
+   },
+   {
+    "mmi": 7.68,
+    "pctDestroyed": 15.4,
+    "n": 13
+   },
+   {
+    "mmi": 7.69,
+    "pctDestroyed": 50.0,
+    "n": 2
+   },
+   {
+    "mmi": 7.68,
+    "pctDestroyed": 100.0,
+    "n": 3
+   },
+   {
+    "mmi": 7.64,
+    "pctDestroyed": 73.7,
+    "n": 19
+   },
+   {
+    "mmi": 7.82,
+    "pctDestroyed": 66.7,
+    "n": 81
+   },
+   {
+    "mmi": 8.43,
+    "pctDestroyed": 47.1,
+    "n": 119
+   },
+   {
+    "mmi": 8.42,
+    "pctDestroyed": 66.8,
+    "n": 229
+   },
+   {
+    "mmi": 7.75,
+    "pctDestroyed": 50.0,
+    "n": 2
+   },
+   {
+    "mmi": 7.69,
+    "pctDestroyed": 100.0,
+    "n": 1
+   },
+   {
+    "mmi": 7.74,
+    "pctDestroyed": 100.0,
+    "n": 1
+   },
+   {
+    "mmi": 7.51,
+    "pctDestroyed": 22.2,
+    "n": 9
+   },
+   {
+    "mmi": 7.7,
+    "pctDestroyed": 35.3,
+    "n": 17
+   },
+   {
+    "mmi": 8.13,
+    "pctDestroyed": 50.0,
+    "n": 14
+   },
+   {
+    "mmi": 7.07,
+    "pctDestroyed": 55.3,
+    "n": 300
+   },
+   {
+    "mmi": 7.31,
+    "pctDestroyed": 0.0,
+    "n": 6
+   },
+   {
+    "mmi": 7.37,
+    "pctDestroyed": 25.4,
+    "n": 452
+   },
+   {
+    "mmi": 6.98,
+    "pctDestroyed": 100.0,
+    "n": 4
+   },
+   {
+    "mmi": 6.83,
+    "pctDestroyed": 60.0,
+    "n": 15
+   },
+   {
+    "mmi": 7.2,
+    "pctDestroyed": 26.7,
+    "n": 15
+   },
+   {
+    "mmi": 7.67,
+    "pctDestroyed": 23.5,
+    "n": 17
+   },
+   {
+    "mmi": 7.4,
+    "pctDestroyed": 16.7,
+    "n": 12
+   },
+   {
+    "mmi": 6.79,
+    "pctDestroyed": 38.9,
+    "n": 18
+   },
+   {
+    "mmi": 7.03,
+    "pctDestroyed": 55.4,
+    "n": 184
+   },
+   {
+    "mmi": 7.28,
+    "pctDestroyed": 54.2,
+    "n": 155
+   },
+   {
+    "mmi": 7.65,
+    "pctDestroyed": 56.7,
+    "n": 60
+   },
+   {
+    "mmi": 7.1,
+    "pctDestroyed": 75.0,
+    "n": 4
+   },
+   {
+    "mmi": 7.59,
+    "pctDestroyed": 50.0,
+    "n": 4
+   },
+   {
+    "mmi": 7.64,
+    "pctDestroyed": 40.0,
+    "n": 5
+   }
+  ]
+ },
+ "classifier": {
+  "author": "azizbek",
+  "script": "professor_code/layer5_machine_learning/damage_classifier.py",
+  "model": {
+   "type": "DecisionTreeClassifier",
+   "max_depth": 7,
+   "min_samples_leaf": 10,
+   "random_state": 42
+  },
+  "split": {
+   "developmentBuildings": 3262,
+   "developmentCells": 56,
+   "testBuildings": 1226,
+   "testCells": 15
+  },
+  "crossValidation": {
+   "dummyMean": 0.1967,
+   "treeMean": 0.2998,
+   "treeFolds": [
+    0.2313,
+    0.3176,
+    0.2939,
+    0.3067,
+    0.3497
+   ]
+  },
+  "geographicBlocks": {
+   "dummyMean": 0.1713,
+   "treeMean": 0.2163
+  },
+  "importance": {
+   "PGA": 0.568,
+   "PGV": 0.278,
+   "MMI": 0.154
+  },
+  "identicalInputs": {
+   "combinations": 56,
+   "mixedCombinations": 49,
+   "buildingsInMixed": 3247,
+   "inSampleCeiling": 0.4985
+  },
+  "test": {
+   "baselineAccuracy": 0.5783,
+   "baselineMacroF1": 0.2443,
+   "treeAccuracy": 0.6003,
+   "treeMacroF1": 0.4023,
+   "recallPct": {
+    "Moderate Damage": 14.6,
+    "Severe Damage": 17.5,
+    "Destroyed": 91.8
+   },
+   "correct": {
+    "Moderate Damage": 27,
+    "Severe Damage": 58,
+    "Destroyed": 651
+   },
+   "support": {
+    "Moderate Damage": 185,
+    "Severe Damage": 332,
+    "Destroyed": 709
+   },
+   "confusionMatrix": [
+    [
+     27,
+     37,
+     121
+    ],
+    [
+     29,
+     58,
+     245
+    ],
+    [
+     42,
+     16,
+     651
+    ]
+   ]
+  },
+  "cells": [
+   {
+    "cell": "cell_26620",
+    "lon": 84.60523,
+    "lat": 28.19187,
+    "split": "test"
+   },
+   {
+    "cell": "cell_26621",
+    "lon": 84.63558,
+    "lat": 28.18612,
+    "split": "development"
+   },
+   {
+    "cell": "cell_26914",
+    "lon": 84.37934,
+    "lat": 28.15291,
+    "split": "development"
+   },
+   {
+    "cell": "cell_26915",
+    "lon": 84.39442,
+    "lat": 28.15685,
+    "split": "development"
+   },
+   {
+    "cell": "cell_26916",
+    "lon": 84.43825,
+    "lat": 28.15572,
+    "split": "test"
+   },
+   {
+    "cell": "cell_26917",
+    "lon": 84.45101,
+    "lat": 28.15968,
+    "split": "test"
+   },
+   {
+    "cell": "cell_26921",
+    "lon": 84.60141,
+    "lat": 28.16977,
+    "split": "development"
+   },
+   {
+    "cell": "cell_26922",
+    "lon": 84.62513,
+    "lat": 28.16925,
+    "split": "development"
+   },
+   {
+    "cell": "cell_26923",
+    "lon": 84.66433,
+    "lat": 28.15812,
+    "split": "development"
+   },
+   {
+    "cell": "cell_26924",
+    "lon": 84.69725,
+    "lat": 28.16377,
+    "split": "test"
+   },
+   {
+    "cell": "cell_26925",
+    "lon": 84.72343,
+    "lat": 28.16736,
+    "split": "test"
+   },
+   {
+    "cell": "cell_27216",
+    "lon": 84.39979,
+    "lat": 28.14208,
+    "split": "development"
+   },
+   {
+    "cell": "cell_27217",
+    "lon": 84.43781,
+    "lat": 28.14198,
+    "split": "test"
+   },
+   {
+    "cell": "cell_27218",
+    "lon": 84.45047,
+    "lat": 28.14491,
+    "split": "development"
+   },
+   {
+    "cell": "cell_27219",
+    "lon": 84.50316,
+    "lat": 28.11741,
+    "split": "development"
+   },
+   {
+    "cell": "cell_27220",
+    "lon": 84.5271,
+    "lat": 28.11761,
+    "split": "development"
+   },
+   {
+    "cell": "cell_27224",
+    "lon": 84.66443,
+    "lat": 28.14257,
+    "split": "development"
+   },
+   {
+    "cell": "cell_27225",
+    "lon": 84.69649,
+    "lat": 28.13657,
+    "split": "development"
+   },
+   {
+    "cell": "cell_27226",
+    "lon": 84.72816,
+    "lat": 28.13846,
+    "split": "test"
+   },
+   {
+    "cell": "cell_27229",
+    "lon": 84.83013,
+    "lat": 28.12232,
+    "split": "development"
+   },
+   {
+    "cell": "cell_27519",
+    "lon": 84.47785,
+    "lat": 28.09815,
+    "split": "development"
+   },
+   {
+    "cell": "cell_27520",
+    "lon": 84.50774,
+    "lat": 28.09759,
+    "split": "development"
+   },
+   {
+    "cell": "cell_27521",
+    "lon": 84.52988,
+    "lat": 28.09939,
+    "split": "test"
+   },
+   {
+    "cell": "cell_27522",
+    "lon": 84.55466,
+    "lat": 28.09268,
+    "split": "development"
+   },
+   {
+    "cell": "cell_27529",
+    "lon": 84.81337,
+    "lat": 28.10981,
+    "split": "development"
+   },
+   {
+    "cell": "cell_27530",
+    "lon": 84.8292,
+    "lat": 28.10108,
+    "split": "development"
+   },
+   {
+    "cell": "cell_27819",
+    "lon": 84.43354,
+    "lat": 28.05284,
+    "split": "development"
+   },
+   {
+    "cell": "cell_27820",
+    "lon": 84.45668,
+    "lat": 28.05321,
+    "split": "development"
+   },
+   {
+    "cell": "cell_27821",
+    "lon": 84.49318,
+    "lat": 28.06554,
+    "split": "development"
+   },
+   {
+    "cell": "cell_27822",
+    "lon": 84.54185,
+    "lat": 28.06842,
+    "split": "development"
+   },
+   {
+    "cell": "cell_27823",
+    "lon": 84.55767,
+    "lat": 28.075,
+    "split": "development"
+   },
+   {
+    "cell": "cell_27830",
+    "lon": 84.81273,
+    "lat": 28.05506,
+    "split": "test"
+   },
+   {
+    "cell": "cell_27831",
+    "lon": 84.82346,
+    "lat": 28.06351,
+    "split": "development"
+   },
+   {
+    "cell": "cell_28120",
+    "lon": 84.43525,
+    "lat": 28.03612,
+    "split": "test"
+   },
+   {
+    "cell": "cell_28121",
+    "lon": 84.45931,
+    "lat": 28.03795,
+    "split": "development"
+   },
+   {
+    "cell": "cell_28122",
+    "lon": 84.48971,
+    "lat": 28.04442,
+    "split": "development"
+   },
+   {
+    "cell": "cell_28123",
+    "lon": 84.53209,
+    "lat": 28.03453,
+    "split": "development"
+   },
+   {
+    "cell": "cell_28124",
+    "lon": 84.55226,
+    "lat": 28.03973,
+    "split": "development"
+   },
+   {
+    "cell": "cell_28130",
+    "lon": 84.77432,
+    "lat": 28.03272,
+    "split": "development"
+   },
+   {
+    "cell": "cell_28131",
+    "lon": 84.80881,
+    "lat": 28.03942,
+    "split": "development"
+   },
+   {
+    "cell": "cell_28132",
+    "lon": 84.82839,
+    "lat": 28.03226,
+    "split": "development"
+   },
+   {
+    "cell": "cell_28133",
+    "lon": 84.86622,
+    "lat": 28.0312,
+    "split": "development"
+   },
+   {
+    "cell": "cell_28421",
+    "lon": 84.44131,
+    "lat": 28.01118,
+    "split": "development"
+   },
+   {
+    "cell": "cell_28422",
+    "lon": 84.45586,
+    "lat": 28.01048,
+    "split": "development"
+   },
+   {
+    "cell": "cell_28423",
+    "lon": 84.50058,
+    "lat": 27.99913,
+    "split": "development"
+   },
+   {
+    "cell": "cell_28424",
+    "lon": 84.54156,
+    "lat": 28.00017,
+    "split": "development"
+   },
+   {
+    "cell": "cell_28431",
+    "lon": 84.77777,
+    "lat": 28.00977,
+    "split": "test"
+   },
+   {
+    "cell": "cell_28432",
+    "lon": 84.80711,
+    "lat": 27.99851,
+    "split": "development"
+   },
+   {
+    "cell": "cell_28433",
+    "lon": 84.82848,
+    "lat": 28.00244,
+    "split": "development"
+   },
+   {
+    "cell": "cell_28434",
+    "lon": 84.86313,
+    "lat": 27.99781,
+    "split": "test"
+   },
+   {
+    "cell": "cell_28724",
+    "lon": 84.5059,
+    "lat": 27.97988,
+    "split": "development"
+   },
+   {
+    "cell": "cell_28725",
+    "lon": 84.52782,
+    "lat": 27.9789,
+    "split": "development"
+   },
+   {
+    "cell": "cell_28732",
+    "lon": 84.77381,
+    "lat": 27.98143,
+    "split": "development"
+   },
+   {
+    "cell": "cell_28733",
+    "lon": 84.79916,
+    "lat": 27.96771,
+    "split": "test"
+   },
+   {
+    "cell": "cell_28734",
+    "lon": 84.8366,
+    "lat": 27.9626,
+    "split": "development"
+   },
+   {
+    "cell": "cell_28735",
+    "lon": 84.86134,
+    "lat": 27.96489,
+    "split": "test"
+   },
+   {
+    "cell": "cell_30860",
+    "lon": 85.46351,
+    "lat": 27.72976,
+    "split": "development"
+   },
+   {
+    "cell": "cell_31460",
+    "lon": 85.4124,
+    "lat": 27.67269,
+    "split": "development"
+   },
+   {
+    "cell": "cell_31461",
+    "lon": 85.43331,
+    "lat": 27.67221,
+    "split": "development"
+   },
+   {
+    "cell": "cell_31761",
+    "lon": 85.41252,
+    "lat": 27.61632,
+    "split": "development"
+   },
+   {
+    "cell": "cell_31762",
+    "lon": 85.42959,
+    "lat": 27.6178,
+    "split": "development"
+   },
+   {
+    "cell": "cell_31763",
+    "lon": 85.46219,
+    "lat": 27.61909,
+    "split": "test"
+   },
+   {
+    "cell": "cell_31764",
+    "lon": 85.5006,
+    "lat": 27.62398,
+    "split": "development"
+   },
+   {
+    "cell": "cell_31765",
+    "lon": 85.52493,
+    "lat": 27.63507,
+    "split": "development"
+   },
+   {
+    "cell": "cell_32062",
+    "lon": 85.41183,
+    "lat": 27.60244,
+    "split": "development"
+   },
+   {
+    "cell": "cell_32063",
+    "lon": 85.42983,
+    "lat": 27.6003,
+    "split": "development"
+   },
+   {
+    "cell": "cell_32064",
+    "lon": 85.46355,
+    "lat": 27.59473,
+    "split": "development"
+   },
+   {
+    "cell": "cell_32065",
+    "lon": 85.48777,
+    "lat": 27.60007,
+    "split": "development"
+   },
+   {
+    "cell": "cell_32364",
+    "lon": 85.44411,
+    "lat": 27.57891,
+    "split": "development"
+   },
+   {
+    "cell": "cell_32365",
+    "lon": 85.46487,
+    "lat": 27.5802,
+    "split": "development"
+   },
+   {
+    "cell": "cell_32366",
+    "lon": 85.48745,
+    "lat": 27.57919,
+    "split": "development"
+   }
+  ]
+ }
+}

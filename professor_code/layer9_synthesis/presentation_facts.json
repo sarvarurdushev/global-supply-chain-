@@ -1,0 +1,1409 @@
+{
+ "note": "Every number the presentation shows: the fact id, the analysis file it is read from and the path inside it. Exported from src/nepal/briefing/facts.js by run_all.py (node); synthesis.py recomputes each one from the Python outputs.",
+ "facts": [
+  {
+   "id": "quake.magnitude",
+   "artefact": "seismic",
+   "path": [
+    "results",
+    "mainShock",
+    "magnitude"
+   ],
+   "source": "USGS",
+   "cls": "OBSERVED",
+   "record": "seismic-magnitude-distribution"
+  },
+  {
+   "id": "quake.magType",
+   "artefact": "seismic",
+   "path": [
+    "results",
+    "mainShock",
+    "magType"
+   ],
+   "source": "USGS",
+   "cls": "OBSERVED",
+   "record": null
+  },
+  {
+   "id": "quake.depthKm",
+   "artefact": "seismic",
+   "path": [
+    "results",
+    "mainShock",
+    "depthKm"
+   ],
+   "source": "USGS",
+   "cls": "OBSERVED",
+   "record": "seismic-depth-distribution"
+  },
+  {
+   "id": "quake.time",
+   "artefact": "seismic",
+   "path": [
+    "results",
+    "mainShock",
+    "time"
+   ],
+   "source": "USGS",
+   "cls": "OBSERVED",
+   "record": null
+  },
+  {
+   "id": "quake.place",
+   "artefact": "seismic",
+   "path": [
+    "results",
+    "mainShock",
+    "place"
+   ],
+   "source": "USGS",
+   "cls": "OBSERVED",
+   "record": null
+  },
+  {
+   "id": "quake.lon",
+   "artefact": "seismic",
+   "path": [
+    "results",
+    "mainShock",
+    "longitude"
+   ],
+   "source": "USGS",
+   "cls": "OBSERVED",
+   "record": null
+  },
+  {
+   "id": "quake.lat",
+   "artefact": "seismic",
+   "path": [
+    "results",
+    "mainShock",
+    "latitude"
+   ],
+   "source": "USGS",
+   "cls": "OBSERVED",
+   "record": null
+  },
+  {
+   "id": "quake.id",
+   "artefact": "seismic",
+   "path": [
+    "results",
+    "mainShock",
+    "id"
+   ],
+   "source": "USGS",
+   "cls": "OBSERVED",
+   "record": null
+  },
+  {
+   "id": "seq.total",
+   "artefact": "seismic",
+   "path": [
+    "results",
+    "counts",
+    "total"
+   ],
+   "source": "USGS",
+   "cls": "OBSERVED",
+   "record": "seismic-temporal-series"
+  },
+  {
+   "id": "seq.firstDay",
+   "artefact": "seismic",
+   "path": [
+    "results",
+    "temporal",
+    "firstDayCount"
+   ],
+   "source": "USGS",
+   "cls": "OBSERVED",
+   "record": "seismic-temporal-series"
+  },
+  {
+   "id": "seq.firstWeek",
+   "artefact": "seismic",
+   "path": [
+    "results",
+    "temporal",
+    "firstWeekCount"
+   ],
+   "source": "USGS",
+   "cls": "OBSERVED",
+   "record": "seismic-temporal-series"
+  },
+  {
+   "id": "seq.hourly",
+   "artefact": "seismic",
+   "path": [
+    "results",
+    "temporal",
+    "firstThreeDaysHourly"
+   ],
+   "source": "USGS",
+   "cls": "OBSERVED",
+   "record": "seismic-temporal-series"
+  },
+  {
+   "id": "seq.daily",
+   "artefact": "seismic",
+   "path": [
+    "results",
+    "omori",
+    "whole",
+    "points"
+   ],
+   "source": "USGS",
+   "cls": "OBSERVED",
+   "record": "seismic-temporal-series"
+  },
+  {
+   "id": "seq.largest",
+   "artefact": "seismic",
+   "path": [
+    "results",
+    "largestEvents"
+   ],
+   "source": "USGS",
+   "cls": "OBSERVED",
+   "record": null
+  },
+  {
+   "id": "seq.extentKm",
+   "artefact": "seismic",
+   "path": [
+    "results",
+    "spatial",
+    "extentEastWestKm"
+   ],
+   "source": "USGS",
+   "cls": "OBSERVED",
+   "record": "seismic-spatial-distribution"
+  },
+  {
+   "id": "seq.bands",
+   "artefact": "seismic",
+   "path": [
+    "results",
+    "magnitude",
+    "bands"
+   ],
+   "source": "USGS",
+   "cls": "OBSERVED",
+   "record": "seismic-magnitude-distribution"
+  },
+  {
+   "id": "seq.secondary",
+   "artefact": "seismic",
+   "path": [
+    "results",
+    "omori",
+    "secondary"
+   ],
+   "source": "USGS",
+   "cls": "OBSERVED",
+   "record": null
+  },
+  {
+   "id": "omori.whole",
+   "artefact": "seismic",
+   "path": [
+    "results",
+    "omori",
+    "whole"
+   ],
+   "source": "USGS · OMORI FIT",
+   "cls": "MODEL_FIT",
+   "record": "seismic-omori-decay"
+  },
+  {
+   "id": "omori.before",
+   "artefact": "seismic",
+   "path": [
+    "results",
+    "omori",
+    "beforeSecondary"
+   ],
+   "source": "USGS · OMORI FIT",
+   "cls": "MODEL_FIT",
+   "record": "seismic-omori-decay"
+  },
+  {
+   "id": "omori.after",
+   "artefact": "seismic",
+   "path": [
+    "results",
+    "omori",
+    "afterSecondary"
+   ],
+   "source": "USGS · OMORI FIT",
+   "cls": "MODEL_FIT",
+   "record": "seismic-omori-decay"
+  },
+  {
+   "id": "exposure.bands",
+   "artefact": "exposure",
+   "path": [
+    "results",
+    "intensity",
+    "bands"
+   ],
+   "source": "USGS SHAKEMAP × WORLDPOP",
+   "cls": "DERIVED",
+   "record": "exposure-population-by-intensity"
+  },
+  {
+   "id": "exposure.mmi6",
+   "artefact": "exposure",
+   "path": [
+    "results",
+    "exposureTotalsByThreshold",
+    "6",
+    "totalExposed"
+   ],
+   "source": "USGS SHAKEMAP × WORLDPOP",
+   "cls": "DERIVED",
+   "record": "exposure-population-by-intensity"
+  },
+  {
+   "id": "exposure.mmi7",
+   "artefact": "exposure",
+   "path": [
+    "results",
+    "exposureTotalsByThreshold",
+    "7",
+    "totalExposed"
+   ],
+   "source": "USGS SHAKEMAP × WORLDPOP",
+   "cls": "DERIVED",
+   "record": "exposure-population-by-intensity"
+  },
+  {
+   "id": "exposure.mmi8",
+   "artefact": "exposure",
+   "path": [
+    "results",
+    "exposureTotalsByThreshold",
+    "8",
+    "totalExposed"
+   ],
+   "source": "USGS SHAKEMAP × WORLDPOP",
+   "cls": "DERIVED",
+   "record": "exposure-population-by-intensity"
+  },
+  {
+   "id": "exposure.districts",
+   "artefact": "exposure",
+   "path": [
+    "results",
+    "exposureAtHeadlineThreshold",
+    "districts"
+   ],
+   "source": "USGS SHAKEMAP × WORLDPOP",
+   "cls": "DERIVED",
+   "record": "exposure-by-district"
+  },
+  {
+   "id": "exposure.quadrants",
+   "artefact": "exposure",
+   "path": [
+    "results",
+    "populationIntensityQuadrants"
+   ],
+   "source": "USGS SHAKEMAP × WORLDPOP",
+   "cls": "DERIVED",
+   "record": "exposure-population-intensity-quadrants"
+  },
+  {
+   "id": "damage.total",
+   "artefact": "damage",
+   "path": [
+    "results",
+    "unosat",
+    "reproduction",
+    "total"
+   ],
+   "source": "UNOSAT",
+   "cls": "OBSERVED",
+   "record": "damage-unosat-counts"
+  },
+  {
+   "id": "damage.counts",
+   "artefact": "damage",
+   "path": [
+    "results",
+    "unosat",
+    "reproduction",
+    "observed"
+   ],
+   "source": "UNOSAT",
+   "cls": "OBSERVED",
+   "record": "damage-unosat-counts"
+  },
+  {
+   "id": "damage.shares",
+   "artefact": "damage",
+   "path": [
+    "results",
+    "unosat",
+    "composition",
+    "shares"
+   ],
+   "source": "UNOSAT",
+   "cls": "STATISTIC",
+   "record": "damage-unosat-counts"
+  },
+  {
+   "id": "damage.bySensorDate",
+   "artefact": "damage",
+   "path": [
+    "results",
+    "unosat",
+    "bySensorDate"
+   ],
+   "source": "UNOSAT",
+   "cls": "OBSERVED",
+   "record": "damage-unosat-counts"
+  },
+  {
+   "id": "damage.byArea",
+   "artefact": "damage",
+   "path": [
+    "results",
+    "unosat",
+    "byAnalysisArea"
+   ],
+   "source": "UNOSAT",
+   "cls": "OBSERVED",
+   "record": "damage-unosat-counts"
+  },
+  {
+   "id": "damage.byDistrict",
+   "artefact": "damage",
+   "path": [
+    "results",
+    "unosat",
+    "byDistrict"
+   ],
+   "source": "UNOSAT",
+   "cls": "OBSERVED",
+   "record": "damage-unosat-counts"
+  },
+  {
+   "id": "damage.byIntensity",
+   "artefact": "damage",
+   "path": [
+    "results",
+    "damageByIntensity",
+    "bands"
+   ],
+   "source": "UNOSAT × USGS SHAKEMAP",
+   "cls": "STATISTIC",
+   "record": "damage-by-intensity"
+  },
+  {
+   "id": "damage.independence",
+   "artefact": "damage",
+   "path": [
+    "results",
+    "damageByIntensity",
+    "independenceTest"
+   ],
+   "source": "UNOSAT × USGS SHAKEMAP",
+   "cls": "STATISTIC",
+   "record": "damage-by-intensity"
+  },
+  {
+   "id": "damage.withinArea",
+   "artefact": "damage",
+   "path": [
+    "results",
+    "damageByIntensity",
+    "withinAnalysisArea"
+   ],
+   "source": "UNOSAT × USGS SHAKEMAP",
+   "cls": "STATISTIC",
+   "record": "damage-by-intensity"
+  },
+  {
+   "id": "damage.withinAreaVerdict",
+   "artefact": "damage",
+   "path": [
+    "results",
+    "damageByIntensity",
+    "withinAreaVerdict"
+   ],
+   "source": "UNOSAT × USGS SHAKEMAP",
+   "cls": "STATISTIC",
+   "record": "damage-by-intensity"
+  },
+  {
+   "id": "damage.selectionWarning",
+   "artefact": "damage",
+   "path": [
+    "results",
+    "damageByIntensity",
+    "selectionWarning"
+   ],
+   "source": "UNOSAT × USGS SHAKEMAP",
+   "cls": "STATISTIC",
+   "record": "damage-by-intensity"
+  },
+  {
+   "id": "damage.grid1km",
+   "artefact": "damage",
+   "path": [
+    "results",
+    "spatialDistribution",
+    "grids",
+    0
+   ],
+   "source": "UNOSAT",
+   "cls": "STATISTIC",
+   "record": "damage-spatial-concentration"
+  },
+  {
+   "id": "damage.destroyed",
+   "artefact": "damage",
+   "path": [
+    "results",
+    "unosat",
+    "reproduction",
+    "observed",
+    "Destroyed"
+   ],
+   "source": "UNOSAT",
+   "cls": "OBSERVED",
+   "record": "damage-unosat-counts"
+  },
+  {
+   "id": "damage.severe",
+   "artefact": "damage",
+   "path": [
+    "results",
+    "unosat",
+    "reproduction",
+    "observed",
+    "Severe Damage"
+   ],
+   "source": "UNOSAT",
+   "cls": "OBSERVED",
+   "record": "damage-unosat-counts"
+  },
+  {
+   "id": "damage.moderate",
+   "artefact": "damage",
+   "path": [
+    "results",
+    "unosat",
+    "reproduction",
+    "observed",
+    "Moderate Damage"
+   ],
+   "source": "UNOSAT",
+   "cls": "OBSERVED",
+   "record": "damage-unosat-counts"
+  },
+  {
+   "id": "damage.possible",
+   "artefact": "damage",
+   "path": [
+    "results",
+    "unosat",
+    "reproduction",
+    "observed",
+    "Possible Damage"
+   ],
+   "source": "UNOSAT",
+   "cls": "OBSERVED",
+   "record": "damage-unosat-counts"
+  },
+  {
+   "id": "damage.shareDestroyed",
+   "artefact": "damage",
+   "path": [
+    "results",
+    "unosat",
+    "composition",
+    "shares",
+    "Destroyed"
+   ],
+   "source": "UNOSAT",
+   "cls": "STATISTIC",
+   "record": "damage-unosat-counts"
+  },
+  {
+   "id": "damage.shareSevere",
+   "artefact": "damage",
+   "path": [
+    "results",
+    "unosat",
+    "composition",
+    "shares",
+    "Severe Damage"
+   ],
+   "source": "UNOSAT",
+   "cls": "STATISTIC",
+   "record": "damage-unosat-counts"
+  },
+  {
+   "id": "damage.shareModerate",
+   "artefact": "damage",
+   "path": [
+    "results",
+    "unosat",
+    "composition",
+    "shares",
+    "Moderate Damage"
+   ],
+   "source": "UNOSAT",
+   "cls": "STATISTIC",
+   "record": "damage-unosat-counts"
+  },
+  {
+   "id": "damage.sharePossible",
+   "artefact": "damage",
+   "path": [
+    "results",
+    "unosat",
+    "composition",
+    "shares",
+    "Possible Damage"
+   ],
+   "source": "UNOSAT",
+   "cls": "STATISTIC",
+   "record": "damage-unosat-counts"
+  },
+  {
+   "id": "damage.areaManbu",
+   "artefact": "damage",
+   "path": [
+    "results",
+    "unosat",
+    "byAnalysisArea",
+    "Manbu Area"
+   ],
+   "source": "UNOSAT",
+   "cls": "OBSERVED",
+   "record": "damage-unosat-counts"
+  },
+  {
+   "id": "damage.manbu",
+   "artefact": "damage",
+   "path": [
+    "results",
+    "damageByIntensity",
+    "withinAnalysisArea",
+    {
+     "find": {
+      "area": "Manbu Area"
+     }
+    }
+   ],
+   "source": "UNOSAT × USGS SHAKEMAP",
+   "cls": "STATISTIC",
+   "record": "damage-by-intensity"
+  },
+  {
+   "id": "damage.sundarBazar",
+   "artefact": "damage",
+   "path": [
+    "results",
+    "damageByIntensity",
+    "withinAnalysisArea",
+    {
+     "find": {
+      "area": "Sundar Bazar"
+     }
+    }
+   ],
+   "source": "UNOSAT × USGS SHAKEMAP",
+   "cls": "STATISTIC",
+   "record": "damage-by-intensity"
+  },
+  {
+   "id": "exposure.kathmandu",
+   "artefact": "exposure",
+   "path": [
+    "results",
+    "exposureAtHeadlineThreshold",
+    "districts",
+    {
+     "find": {
+      "districtKey": "kathmandu"
+     }
+    }
+   ],
+   "source": "USGS SHAKEMAP × WORLDPOP",
+   "cls": "DERIVED",
+   "record": "exposure-by-district"
+  },
+  {
+   "id": "geo.districtCount",
+   "artefact": "geometry",
+   "path": [
+    "counts",
+    "districts"
+   ],
+   "source": "OCHA COD-AB",
+   "cls": "OFFICIAL",
+   "record": null
+  },
+  {
+   "id": "exposure.highHigh",
+   "artefact": "exposure",
+   "path": [
+    "results",
+    "populationIntensityQuadrants",
+    "quadrants",
+    {
+     "find": {
+      "id": "HIGH_INTENSITY_HIGH_DENSITY"
+     }
+    }
+   ],
+   "source": "USGS SHAKEMAP × WORLDPOP",
+   "cls": "DERIVED",
+   "record": "exposure-population-intensity-quadrants"
+  },
+  {
+   "id": "exposure.quadrantParams",
+   "artefact": "exposure",
+   "path": [
+    "results",
+    "populationIntensityQuadrants",
+    "parameters"
+   ],
+   "source": "USGS SHAKEMAP × WORLDPOP",
+   "cls": "DERIVED",
+   "record": "exposure-population-intensity-quadrants"
+  },
+  {
+   "id": "damage.gridHalf",
+   "artefact": "damage",
+   "path": [
+    "results",
+    "spatialDistribution",
+    "grids",
+    0,
+    "concentration",
+    "curve",
+    "points",
+    {
+     "find": {
+      "share": 0.5
+     }
+    }
+   ],
+   "source": "UNOSAT",
+   "cls": "STATISTIC",
+   "record": "damage-spatial-concentration"
+  },
+  {
+   "id": "damage.gridEighty",
+   "artefact": "damage",
+   "path": [
+    "results",
+    "spatialDistribution",
+    "grids",
+    0,
+    "concentration",
+    "curve",
+    "points",
+    {
+     "find": {
+      "share": 0.8
+     }
+    }
+   ],
+   "source": "UNOSAT",
+   "cls": "STATISTIC",
+   "record": "damage-spatial-concentration"
+  },
+  {
+   "id": "coverage.unrecorded",
+   "artefact": "damagePopulation",
+   "path": [
+    "results",
+    "quadrants",
+    "byPresence",
+    "quadrants",
+    "HIGH_POPULATION_LOW_DAMAGE"
+   ],
+   "source": "WORLDPOP × UNOSAT",
+   "cls": "DATA GAP",
+   "record": "damage-population-quadrants"
+  },
+  {
+   "id": "coverage.recorded",
+   "artefact": "damagePopulation",
+   "path": [
+    "results",
+    "quadrants",
+    "byPresence",
+    "quadrants",
+    "HIGH_POPULATION_HIGH_DAMAGE"
+   ],
+   "source": "WORLDPOP × UNOSAT",
+   "cls": "DERIVED",
+   "record": "damage-population-quadrants"
+  },
+  {
+   "id": "coverage.universe",
+   "artefact": "damagePopulation",
+   "path": [
+    "results",
+    "concentration",
+    "universe"
+   ],
+   "source": "WORLDPOP × UNOSAT",
+   "cls": "DERIVED",
+   "record": "damage-population-concentration"
+  },
+  {
+   "id": "infra.baseline",
+   "artefact": "infrastructure",
+   "path": [
+    "results",
+    "network",
+    "baseline"
+   ],
+   "source": "OSM 2015 MAJOR ROADS",
+   "cls": "OBSERVED",
+   "record": "infrastructure-network-disruption"
+  },
+  {
+   "id": "infra.damaged",
+   "artefact": "infrastructure",
+   "path": [
+    "results",
+    "network",
+    "damaged"
+   ],
+   "source": "OSM 2015 × NGA",
+   "cls": "SCENARIO",
+   "record": "infrastructure-network-disruption"
+  },
+  {
+   "id": "infra.routes",
+   "artefact": "infrastructure",
+   "path": [
+    "results",
+    "network",
+    "routes"
+   ],
+   "source": "OSM 2015 × NGA",
+   "cls": "SCENARIO",
+   "record": "infrastructure-network-disruption"
+  },
+  {
+   "id": "infra.destinations",
+   "artefact": "infrastructure",
+   "path": [
+    "results",
+    "network",
+    "destinations"
+   ],
+   "source": "OCHA COD-AB",
+   "cls": "DERIVED",
+   "record": "infrastructure-network-disruption"
+  },
+  {
+   "id": "infra.detour",
+   "artefact": "infrastructure",
+   "path": [
+    "results",
+    "network",
+    "routes",
+    "routes",
+    {
+     "find": {
+      "outcome": "DETOUR"
+     }
+    }
+   ],
+   "source": "OSM 2015 × NGA",
+   "cls": "SCENARIO",
+   "record": "infrastructure-network-disruption"
+  },
+  {
+   "id": "infra.gaps",
+   "artefact": "infrastructure",
+   "path": [
+    "results",
+    "dataGaps"
+   ],
+   "source": "STAGE 5",
+   "cls": "DATA GAP",
+   "record": null
+  },
+  {
+   "id": "access.gaps",
+   "artefact": "access",
+   "path": [
+    "results",
+    "dataGaps"
+   ],
+   "source": "STAGE 9",
+   "cls": "DATA GAP",
+   "record": null
+  },
+  {
+   "id": "seq.depthBands",
+   "artefact": "seismic",
+   "path": [
+    "results",
+    "depth",
+    "bands"
+   ],
+   "source": "USGS",
+   "cls": "OBSERVED",
+   "record": "seismic-depth-distribution"
+  },
+  {
+   "id": "seq.gr",
+   "artefact": "seismic",
+   "path": [
+    "results",
+    "gutenbergRichter"
+   ],
+   "source": "USGS · GUTENBERG–RICHTER FIT",
+   "cls": "MODEL_FIT",
+   "record": "seismic-magnitude-distribution"
+  },
+  {
+   "id": "seq.completeness",
+   "artefact": "seismic",
+   "path": [
+    "results",
+    "completeness"
+   ],
+   "source": "USGS",
+   "cls": "STATISTIC",
+   "record": "seismic-magnitude-distribution"
+  },
+  {
+   "id": "seq.threshold",
+   "artefact": "seismic",
+   "path": [
+    "results",
+    "reportingThreshold"
+   ],
+   "source": "USGS",
+   "cls": "STATISTIC",
+   "record": "seismic-magnitude-distribution"
+  },
+  {
+   "id": "seq.catalogue",
+   "artefact": "seismic",
+   "path": [
+    "methodology",
+    {
+     "find": {
+      "id": "seismic-magnitude-distribution"
+     }
+    },
+    "inputs",
+    0,
+    "role"
+   ],
+   "source": "USGS",
+   "cls": "OBSERVED",
+   "record": "seismic-magnitude-distribution"
+  },
+  {
+   "id": "exposure.total",
+   "artefact": "exposure",
+   "path": [
+    "results",
+    "intensity",
+    "totalPopulationConsidered"
+   ],
+   "source": "WORLDPOP 2015",
+   "cls": "DERIVED",
+   "record": "exposure-population-by-intensity"
+  },
+  {
+   "id": "damage.byDate",
+   "artefact": "damage",
+   "path": [
+    "results",
+    "unosat",
+    "bySensorDate"
+   ],
+   "source": "UNOSAT",
+   "cls": "OBSERVED",
+   "record": "damage-unosat-counts"
+  },
+  {
+   "id": "damage.lags",
+   "artefact": "damage",
+   "path": [
+    "results",
+    "observationTimeline",
+    "lags"
+   ],
+   "source": "UNOSAT × NGA × COPERNICUS",
+   "cls": "STATISTIC",
+   "record": "damage-observation-timeline"
+  },
+  {
+   "id": "damage.event",
+   "artefact": "damage",
+   "path": [
+    "results",
+    "observationTimeline",
+    "event"
+   ],
+   "source": "USGS",
+   "cls": "OBSERVED",
+   "record": null
+  },
+  {
+   "id": "copernicus.totals",
+   "artefact": "damage",
+   "path": [
+    "results",
+    "copernicus",
+    "totals"
+   ],
+   "source": "COPERNICUS EMSR125",
+   "cls": "OBSERVED",
+   "record": "damage-copernicus-grading"
+  },
+  {
+   "id": "copernicus.grades",
+   "artefact": "damage",
+   "path": [
+    "results",
+    "copernicus",
+    "grades"
+   ],
+   "source": "COPERNICUS EMSR125",
+   "cls": "OBSERVED",
+   "record": "damage-copernicus-grading"
+  },
+  {
+   "id": "copernicus.kathmandu",
+   "artefact": "damage",
+   "path": [
+    "results",
+    "copernicus",
+    "grades",
+    {
+     "find": {
+      "aoi": "KATHMANDU"
+     }
+    }
+   ],
+   "source": "COPERNICUS EMSR125",
+   "cls": "OBSERVED",
+   "record": "damage-copernicus-grading"
+  },
+  {
+   "id": "copernicus.bharatpur",
+   "artefact": "damage",
+   "path": [
+    "results",
+    "copernicus",
+    "grades",
+    {
+     "find": {
+      "aoi": "BHARATPUR"
+     }
+    }
+   ],
+   "source": "COPERNICUS EMSR125",
+   "cls": "OBSERVED",
+   "record": "damage-copernicus-grading"
+  },
+  {
+   "id": "infra.geometry",
+   "artefact": "infrastructure",
+   "path": [
+    "results",
+    "geometry",
+    "blockedRoads"
+   ],
+   "source": "NGA",
+   "cls": "OBSERVED",
+   "record": "infrastructure-geometry-check"
+  },
+  {
+   "id": "infra.association",
+   "artefact": "infrastructure",
+   "path": [
+    "results",
+    "landslideRoadAssociation",
+    "headline"
+   ],
+   "source": "NGA",
+   "cls": "DERIVED",
+   "record": "infrastructure-road-landslide-association"
+  },
+  {
+   "id": "infra.landslides",
+   "artefact": "infrastructure",
+   "path": [
+    "results",
+    "landslides"
+   ],
+   "source": "NGA",
+   "cls": "OBSERVED",
+   "record": "infrastructure-geometry-check"
+  },
+  {
+   "id": "infra.slideOnRoad",
+   "artefact": "infrastructure",
+   "path": [
+    "results",
+    "landslides",
+    {
+     "find": {
+      "nearestBlockedRoadMetres": 0
+     }
+    }
+   ],
+   "source": "NGA",
+   "cls": "DERIVED",
+   "record": "infrastructure-road-landslide-association"
+  },
+  {
+   "id": "infra.bridges",
+   "artefact": "infrastructure",
+   "path": [
+    "results",
+    "bridges"
+   ],
+   "source": "NGA",
+   "cls": "OBSERVED",
+   "record": "infrastructure-network-disruption"
+  },
+  {
+   "id": "dp.gorkha",
+   "artefact": "damagePopulation",
+   "path": [
+    "results",
+    "byDistrict",
+    {
+     "find": {
+      "district": "Gorkha"
+     }
+    }
+   ],
+   "source": "UNOSAT × WORLDPOP",
+   "cls": "DERIVED",
+   "record": "damage-population-quadrants"
+  },
+  {
+   "id": "access.airfields",
+   "artefact": "access",
+   "path": [
+    "results",
+    "airfields"
+   ],
+   "source": "OPENSTREETMAP · 24 APR 2015",
+   "cls": "OBSERVED",
+   "record": "access-hospital-distance"
+  },
+  {
+   "id": "access.display",
+   "artefact": "access",
+   "path": [
+    "results",
+    "display"
+   ],
+   "source": "OSM 2015 × DOHS 2010 × NGA",
+   "cls": "SCENARIO",
+   "record": "access-hospital-distance"
+  },
+  {
+   "id": "access.params",
+   "artefact": "access",
+   "path": [
+    "parameters"
+   ],
+   "source": "THIS ANALYSIS",
+   "cls": "DERIVED",
+   "record": "access-hospital-distance"
+  },
+  {
+   "id": "access.network",
+   "artefact": "access",
+   "path": [
+    "results",
+    "network"
+   ],
+   "source": "OSM 2015-04-24",
+   "cls": "OBSERVED",
+   "record": "access-hospital-distance"
+  },
+  {
+   "id": "access.study",
+   "artefact": "access",
+   "path": [
+    "results",
+    "studyPopulation"
+   ],
+   "source": "WORLDPOP 2015",
+   "cls": "DERIVED",
+   "record": "access-hospital-distance"
+  },
+  {
+   "id": "access.hospital",
+   "artefact": "access",
+   "path": [
+    "results",
+    "headline",
+    "codHospital"
+   ],
+   "source": "OSM 2015 × DOHS 2010 × NGA",
+   "cls": "SCENARIO",
+   "record": "access-hospital-distance"
+  },
+  {
+   "id": "access.matching",
+   "artefact": "access",
+   "path": [
+    "results",
+    "blockageMatching"
+   ],
+   "source": "NGA × OSM 2015",
+   "cls": "DERIVED",
+   "record": "access-blockage-matching-full-network"
+  },
+  {
+   "id": "access.lists",
+   "artefact": "access",
+   "path": [
+    "results",
+    "listAgreement"
+   ],
+   "source": "DOHS 2010 × OSM 2015",
+   "cls": "DERIVED",
+   "record": "access-facility-list-agreement"
+  },
+  {
+   "id": "access.codNearOsm500",
+   "artefact": "access",
+   "path": [
+    "results",
+    "listAgreement",
+    "codNearestOsmHospital",
+    {
+     "find": {
+      "withinMetres": 500
+     }
+    }
+   ],
+   "source": "DOHS 2010 × OSM 2015",
+   "cls": "DERIVED",
+   "record": "access-facility-list-agreement"
+  },
+  {
+   "id": "access.detour",
+   "artefact": "access",
+   "path": [
+    "results",
+    "exampleRoutes",
+    "detour"
+   ],
+   "source": "OSM 2015 × DOHS 2010 × NGA",
+   "cls": "SCENARIO",
+   "record": "access-example-route"
+  },
+  {
+   "id": "access.cut",
+   "artefact": "access",
+   "path": [
+    "results",
+    "exampleRoutes",
+    "cut"
+   ],
+   "source": "OSM 2015 × DOHS 2010 × NGA",
+   "cls": "SCENARIO",
+   "record": "access-example-route"
+  },
+  {
+   "id": "access.detours",
+   "artefact": "access",
+   "path": [
+    "results",
+    "exampleRoutes",
+    "detourDistribution"
+   ],
+   "source": "OSM 2015 × DOHS 2010 × NGA",
+   "cls": "SCENARIO",
+   "record": "access-hospital-distance"
+  },
+  {
+   "id": "access.areaRoutes",
+   "artefact": "access",
+   "path": [
+    "results",
+    "areaRoutes"
+   ],
+   "source": "UNOSAT × OSM 2015 × NGA",
+   "cls": "SCENARIO",
+   "record": "access-example-route"
+  },
+  {
+   "id": "access.areaSummary",
+   "artefact": "access",
+   "path": [
+    "results",
+    "areaRouteSummary"
+   ],
+   "source": "UNOSAT × OSM 2015 × NGA",
+   "cls": "SCENARIO",
+   "record": "access-example-route"
+  },
+  {
+   "id": "access.manbu",
+   "artefact": "access",
+   "path": [
+    "results",
+    "areaRoutes",
+    {
+     "find": {
+      "area": "Manbu Area"
+     }
+    }
+   ],
+   "source": "UNOSAT × OSM 2015",
+   "cls": "DERIVED",
+   "record": "access-example-route"
+  },
+  {
+   "id": "access.gorkha",
+   "artefact": "access",
+   "path": [
+    "results",
+    "byDistrict",
+    {
+     "find": {
+      "district": "Gorkha"
+     }
+    }
+   ],
+   "source": "OSM 2015 × WORLDPOP",
+   "cls": "DERIVED",
+   "record": "access-hospital-distance"
+  },
+  {
+   "id": "access.mostDisrupted",
+   "artefact": "access",
+   "path": [
+    "results",
+    "mostDisrupted"
+   ],
+   "source": "OSM 2015 × DOHS 2010 × NGA",
+   "cls": "SCENARIO",
+   "record": "access-hospital-distance"
+  },
+  {
+   "id": "access.mostDisruptedNames",
+   "artefact": "access",
+   "path": [
+    "results",
+    "mostDisruptedNames"
+   ],
+   "source": "OSM 2015 × DOHS 2010 × NGA",
+   "cls": "SCENARIO",
+   "record": "access-hospital-distance"
+  },
+  {
+   "id": "access.pressure",
+   "artefact": "access",
+   "path": [
+    "results",
+    "pressure"
+   ],
+   "source": "THIS ANALYSIS",
+   "cls": "DERIVED",
+   "record": "access-pressure-pareto"
+  },
+  {
+   "id": "access.bridges",
+   "artefact": "access",
+   "path": [
+    "results",
+    "bridgeWhatIf"
+   ],
+   "source": "OSM 2015 × DOHS 2010 × NGA",
+   "cls": "SCENARIO",
+   "record": "access-hospital-distance"
+  },
+  {
+   "id": "access.pareto",
+   "artefact": "access",
+   "path": [
+    "results",
+    "pressure",
+    "paretoFront"
+   ],
+   "source": "THIS ANALYSIS",
+   "cls": "DERIVED",
+   "record": "access-pressure-pareto"
+  },
+  {
+   "id": "access.stableTop",
+   "artefact": "access",
+   "path": [
+    "results",
+    "pressure",
+    "weighting",
+    "stableTop"
+   ],
+   "source": "THIS ANALYSIS",
+   "cls": "DERIVED",
+   "record": "access-pressure-pareto"
+  },
+  {
+   "id": "geo.epicentreDistrict",
+   "artefact": "geometry",
+   "path": [
+    "places",
+    "epicentre",
+    "district"
+   ],
+   "source": "USGS × COD-AB",
+   "cls": "DERIVED",
+   "record": null
+  },
+  {
+   "id": "summary.shaking",
+   "artefact": "geometry",
+   "path": [
+    "summary",
+    "strongestShaking"
+   ],
+   "source": "USGS SHAKEMAP × COD-AB",
+   "cls": "DERIVED",
+   "record": "exposure-by-district"
+  },
+  {
+   "id": "summary.damageAreas",
+   "artefact": "geometry",
+   "path": [
+    "summary",
+    "damageAreas"
+   ],
+   "source": "UNOSAT",
+   "cls": "OBSERVED",
+   "record": "damage-unosat-counts"
+  },
+  {
+   "id": "summary.nga",
+   "artefact": "geometry",
+   "path": [
+    "summary",
+    "ngaObservations"
+   ],
+   "source": "NGA",
+   "cls": "OBSERVED",
+   "record": "infrastructure-geometry-check"
+  }
+ ]
+}
